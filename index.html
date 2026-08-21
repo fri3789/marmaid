@@ -8,8 +8,8 @@
     <meta name="description" content="千葉県八千代市勝田台で活動するソフトバレーボールチームマーメイド。障がい者と健常者が一緒に楽しむインクルーシブな練習会を毎月開催。見学・参加随時受付中！">
     <meta name="keywords" content="チームマーメイド,ソフトバレーボール,千葉県,八千代市,勝田台,障がい者スポーツ,インクルーシブ">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
     <style>
-        /* === 元の完全なスタイル（一切変更なし）=== */
         :root {
             --primary-color: #0284c7;
             --secondary-color: #1e40af;
@@ -33,6 +33,7 @@
         }
 
         *{box-sizing:border-box;margin:0;padding:0}
+
         body{
             font-family:'Poppins',sans-serif;
             background:linear-gradient(135deg,var(--bg-light),var(--bg-light));
@@ -51,6 +52,7 @@
             box-shadow:var(--shadow);
             overflow:hidden;
         }
+
         header::before{
             content:'';
             position:absolute;
@@ -59,27 +61,32 @@
             z-index:1;
             animation:glowPulse 5s ease infinite;
         }
+
         @keyframes glowPulse {
             0%{opacity:0.3}
             50%{opacity:0.7}
             100%{opacity:0.3}
         }
+
         .header-content{
             position:relative;
             z-index:2;
             animation:float 4s ease infinite;
         }
+
         @keyframes float {
             0%{transform:translateY(0px)}
             50%{transform:translateY(-10px)}
             100%{transform:translateY(0px)}
         }
+
         h1{
             font-size:clamp(2rem,6vw,3rem);
             color:#fff;
             text-shadow:0 0 20px rgba(255,255,255,0.5);
             animation:pulse 3s infinite;
         }
+
         @keyframes pulse{
             0%,100%{text-shadow:0 0 20px rgba(255,255,255,0.5)}
             50%{text-shadow:0 0 40px rgba(255,255,255,0.8)}
@@ -94,6 +101,7 @@
             box-shadow:var(--shadow);
             backdrop-filter:blur(10px);
         }
+
         nav ul{
             list-style:none;
             display:flex;
@@ -101,6 +109,7 @@
             gap:3vw;
             flex-wrap:wrap;
         }
+
         nav a{
             color:var(--text-color);
             text-decoration:none;
@@ -114,6 +123,7 @@
             min-height:44px;
             line-height:44px;
         }
+
         nav a::after{
             content:'';
             position:absolute;
@@ -124,8 +134,10 @@
             background:var(--primary-color);
             transition:var(--transition);
         }
+
         nav a:hover::after{width:100%}
         nav a:hover{color:var(--primary-color)}
+
         .nav-toggle{
             display:none;
             font-size:2rem;
@@ -141,9 +153,11 @@
             min-height:44px;
             touch-action:manipulation
         }
+
         .nav-toggle:hover{transform:rotate(90deg)}
 
         main{max-width:90vw;margin:5vw auto;padding:0 2vw}
+
         section{
             background:var(--bg-card);
             padding:4vw;
@@ -154,14 +168,21 @@
             opacity:0;
             animation:slideUp .7s ease-out forwards;
         }
-        @keyframes slideUp{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+
+        @keyframes slideUp{
+            from{opacity:0;transform:translateY(15px)}
+            to{opacity:1;transform:translateY(0)}
+        }
+
         section.visible{opacity:1}
+
         h2{
             font-size:clamp(1.5rem,4.5vw,2.5rem);
             color:var(--primary-color);
             margin:0 0 2vw;
             position:relative;
         }
+
         h2::after{
             content:'';
             position:absolute;
@@ -174,12 +195,15 @@
         }
 
         .event-item{margin-bottom:4vw}
+
         .event-item h3{
             font-size:clamp(1.6rem,4vw,2rem);
             color:var(--primary-color);
             margin-bottom:1vw
         }
+
         .event-item p{margin-bottom:1vw}
+
         .event-item img{
             width:clamp(20vw,30vw,30rem);
             height:auto;
@@ -190,12 +214,21 @@
             margin:2vw auto;
             border:.2vw solid var(--primary-color)
         }
+
         .event-item img:hover{
             transform:perspective(500px) rotateX(5deg) scale(1.05);
             box-shadow:0 0 15px rgba(14,165,233,.5)
         }
+
         .event-item.past h3,.event-item.past p{color:#999!important}
-        .event-item.past img{opacity:.6;filter:grayscale(80%);cursor:not-allowed;pointer-events:none}
+
+        .event-item.past img{
+            opacity:.6;
+            filter:grayscale(80%);
+            cursor:not-allowed;
+            pointer-events:none
+        }
+
         .event-item .event-button {
             width:clamp(20vw,30vw,30rem);
             padding:1rem;
@@ -211,16 +244,19 @@
             margin:2vw auto;
             text-align:center;
         }
+
         .event-item .event-button:hover {
             transform:scale(1.05);
             box-shadow:0 0 15px rgba(14,165,233,.5);
         }
+
         .event-item.past .event-button {
             opacity:.6;
             filter:grayscale(80%);
             cursor:not-allowed;
             pointer-events:none;
         }
+
         .event-notes {
             background:#f0f9ff;
             border-left:4px solid var(--primary-color);
@@ -248,8 +284,10 @@
             justify-content:center;
             touch-action:manipulation
         }
+
         .archive-toggle:hover{background:var(--bg-card)}
         .archive-toggle:active{background:var(--border-color)}
+
         #archive-container{display:none;margin-top:2rem}
         #archive-container.show{display:block;animation:slideUp .5s}
 
@@ -259,6 +297,7 @@
             gap:2vw;
             margin-top:2vw;
         }
+
         .gallery-item{
             position:relative;
             overflow:hidden;
@@ -270,15 +309,18 @@
             cursor:pointer;
             aspect-ratio:1/1;
         }
+
         .gallery-item.visible{
             opacity:1;
             transform:translateY(0);
         }
+
         .gallery-item:hover{
             transform:scale(1.03) translateY(-5px);
             box-shadow:0 15px 30px rgba(0,0,0,0.3);
             z-index:5;
         }
+
         .gallery-item img{
             width:100%;
             height:100%;
@@ -286,9 +328,9 @@
             transition:transform 0.5s;
             display:block;
         }
-        .gallery-item:hover img{
-            transform:scale(1.1);
-        }
+
+        .gallery-item:hover img{transform:scale(1.1)}
+
         .gallery-caption{
             position:absolute;
             bottom:0;
@@ -303,6 +345,7 @@
             text-align:center;
             backdrop-filter:blur(5px);
         }
+
         .gallery-item:hover .gallery-caption{
             transform:translateY(0);
         }
@@ -320,12 +363,15 @@
             z-index:3000;
             backdrop-filter:blur(10px);
         }
+
         .lightbox.active{display:flex}
+
         .lightbox-content{
             position:relative;
             max-width:90vw;
             max-height:80vh;
         }
+
         .lightbox img{
             max-width:100%;
             max-height:80vh;
@@ -333,10 +379,12 @@
             box-shadow:0 0 30px rgba(0,0,0,0.5);
             animation:lightboxFadeIn 0.3s;
         }
+
         @keyframes lightboxFadeIn{
             from{opacity:0;transform:scale(0.9)}
             to{opacity:1;transform:scale(1)}
         }
+
         .lightbox-close{
             position:absolute;
             top:2vw;
@@ -356,11 +404,14 @@
             touch-action:manipulation;
             transition:var(--transition);
         }
+
         .lightbox-close:hover{
             color:var(--primary-color);
             transform:scale(1.1) rotate(180deg);
         }
+
         .lightbox-close:active{transform:scale(0.95) rotate(180deg)}
+
         .lightbox-prev, .lightbox-next{
             position:absolute;
             top:50%;
@@ -380,13 +431,19 @@
             z-index:3001;
             touch-action:manipulation;
         }
+
         .lightbox-prev{left:2vw}
         .lightbox-next{right:2vw}
+
         .lightbox-prev:hover, .lightbox-next:hover{
             background:rgba(0,0,0,0.8);
             transform:translateY(-50%) scale(1.1);
         }
-        .lightbox-prev:active, .lightbox-next:active{transform:translateY(-50%) scale(0.95)}
+
+        .lightbox-prev:active, .lightbox-next:active{
+            transform:translateY(-50%) scale(0.95)
+        }
+
         .lightbox-counter{
             position:absolute;
             bottom:2vw;
@@ -400,7 +457,12 @@
             backdrop-filter:blur(5px);
         }
 
-        .contact-form,.event-form{display:flex;flex-direction:column;gap:1.5vw}
+        .contact-form,.event-form{
+            display:flex;
+            flex-direction:column;
+            gap:1.5vw
+        }
+
         .contact-form input,.contact-form textarea,.event-form input,.event-form select{
             width:100%;
             padding:1rem;
@@ -412,12 +474,18 @@
             color:var(--text-color);
             min-height:44px;
         }
+
         .contact-form input:focus,.contact-form textarea:focus,.event-form input:focus,.event-form select:focus{
             border-color:var(--primary-color);
             box-shadow:0 0 0 3px rgba(2,132,199,0.1);
             outline:none
         }
-        .contact-form textarea{min-height:100px;resize:vertical}
+
+        .contact-form textarea{
+            min-height:100px;
+            resize:vertical
+        }
+
         .contact-form button,.event-form button,.status-btn{
             padding:1.2vw 4vw;
             border:none;
@@ -434,8 +502,14 @@
             justify-content:center;
             touch-action:manipulation
         }
-        .contact-form button:hover,.event-form button:hover,.status-btn:hover{transform:scale(1.05) translateY(-2px)}
-        .contact-form button:active,.event-form button:active,.status-btn:active{transform:scale(0.98)}
+
+        .contact-form button:hover,.event-form button:hover,.status-btn:hover{
+            transform:scale(1.05) translateY(-2px)
+        }
+
+        .contact-form button:active,.event-form button:active,.status-btn:active{
+            transform:scale(0.98)
+        }
 
         .terms{background:var(--bg-light);color:var(--text-color)}
         .terms h2,.terms h3{color:var(--primary-color)}
@@ -448,6 +522,7 @@
             font-size:clamp(.8rem,.95vw,1rem);
             position:relative;
         }
+
         footer::before{
             content:'';
             position:absolute;
@@ -458,10 +533,33 @@
             background:linear-gradient(45deg,rgba(255,255,255,.1),transparent);
             z-index:0;
         }
+
         footer p{position:relative;z-index:1}
 
-        .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:2000;backdrop-filter:blur(5px)}
-        .modal-content{background:var(--bg-card);margin:10% auto;padding:2vw;width:80%;max-width:clamp(20rem,30vw,30rem);border-radius:var(--border-radius);box-shadow:var(--shadow);text-align:center;color:var(--text-color)}
+        .modal{
+            display:none;
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,.7);
+            z-index:2000;
+            backdrop-filter:blur(5px)
+        }
+
+        .modal-content{
+            background:var(--bg-card);
+            margin:10% auto;
+            padding:2vw;
+            width:80%;
+            max-width:clamp(20rem,30vw,30rem);
+            border-radius:var(--border-radius);
+            box-shadow:var(--shadow);
+            text-align:center;
+            color:var(--text-color)
+        }
+
         .modal-close{
             position:absolute;
             top:2vw;
@@ -480,17 +578,39 @@
             justify-content:center;
             touch-action:manipulation
         }
-        .modal-close:hover{color:var(--primary-color);transform:scale(1.1) rotate(180deg)}
-        .modal-close:active{transform:scale(0.95) rotate(180deg)}
+
+        .modal-close:hover{
+            color:var(--primary-color);
+            transform:scale(1.1) rotate(180deg)
+        }
+
+        .modal-close:active{
+            transform:scale(0.95) rotate(180deg)
+        }
+
         .status-btn{margin:0.5rem;min-width:100px}
 
         @media(max-width:768px){
             .nav-toggle{display:block}
-            nav ul{display:none;flex-direction:column;align-items:center;background:var(--nav-bg);position:absolute;top:4vw;left:0;width:100%;padding:2vw 0;box-shadow:var(--shadow)}
+
+            nav ul{
+                display:none;
+                flex-direction:column;
+                align-items:center;
+                background:var(--nav-bg);
+                position:absolute;
+                top:4vw;
+                left:0;
+                width:100%;
+                padding:2vw 0;
+                box-shadow:var(--shadow)
+            }
+
             nav ul.active{display:flex}
             nav a{font-size:var(--font-size-mobile);padding:2vw}
             .gallery{grid-template-columns:1fr 1fr}
         }
+
         @media(max-width:480px){
             .gallery{grid-template-columns:1fr}
         }
@@ -504,6 +624,7 @@
             overflow: hidden;
             margin-bottom: 2rem;
         }
+
         .agreement-header::before {
             content: '';
             position: absolute;
@@ -513,6 +634,7 @@
             bottom: 0;
             background: radial-gradient(circle at 20% 80%, rgba(255,255,255,0.1) 0%, transparent 50%);
         }
+
         .agreement-notice {
             background: linear-gradient(135deg, #34c759, #30d158);
             color: white;
@@ -522,12 +644,14 @@
             margin: 1rem 0 2rem;
             box-shadow: 0 8px 24px rgba(52,199,89,0.3);
         }
+
         .doc-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 2rem;
             margin: 2rem 0;
         }
+
         .doc-card {
             background: white;
             border-radius: 16px;
@@ -538,10 +662,12 @@
             overflow: hidden;
             border: 1px solid rgba(0,0,0,0.05);
         }
+
         .doc-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 12px 30px rgba(0,0,0,0.15);
         }
+
         .doc-card::before {
             content: '';
             position: absolute;
@@ -551,6 +677,7 @@
             height: 5px;
             background: linear-gradient(90deg, #007aff, #5856d6, #af52de);
         }
+
         .doc-icon {
             width: 60px;
             height: 60px;
@@ -563,21 +690,25 @@
             font-size: 1.8rem;
             color: white;
         }
+
         .doc-card h3 {
             font-size: 1.5rem;
             font-weight: 700;
             margin-bottom: 1rem;
             color: var(--text-color);
         }
+
         .doc-card p {
             color: #666;
             margin-bottom: 1.5rem;
             font-size: 1rem;
         }
+
         .btn-group {
             display: flex;
             gap: 1rem;
         }
+
         .doc-btn {
             display: inline-flex;
             align-items: center;
@@ -596,21 +727,24 @@
             touch-action: manipulation;
             min-height: 48px;
         }
+
         .doc-btn.view {
             background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
             color: white;
         }
+
         .doc-btn.pdf {
             background: linear-gradient(135deg, #ff3b30, #d70015);
             color: white;
         }
+
         .doc-btn:hover {
             transform: translateY(-2px);
             box-shadow: 0 4px 12px rgba(0,0,0,0.2);
         }
-        .doc-btn:active {
-            transform: scale(0.98);
-        }
+
+        .doc-btn:active {transform: scale(0.98)}
+
         .agreement-modal {
             display: none;
             position: fixed;
@@ -625,9 +759,9 @@
             padding: 1rem;
             backdrop-filter: blur(10px);
         }
-        .agreement-modal.active {
-            display: flex;
-        }
+
+        .agreement-modal.active {display: flex}
+
         .agreement-modal-content {
             background: white;
             border-radius: 20px;
@@ -639,6 +773,7 @@
             display: flex;
             flex-direction: column;
         }
+
         .agreement-modal-header {
             padding: 1.5rem 2rem;
             border-bottom: 1px solid rgba(0,0,0,0.1);
@@ -648,11 +783,13 @@
             background: #f8f9fa;
             flex-shrink: 0;
         }
+
         .agreement-modal-header h3 {
             font-size: 1.5rem;
             font-weight: 700;
             color: var(--text-color);
         }
+
         .agreement-close-btn {
             background: none;
             border: none;
@@ -670,13 +807,16 @@
             -webkit-tap-highlight-color: transparent;
             touch-action: manipulation;
         }
+
         .agreement-close-btn:hover {
             background: rgba(0,0,0,0.05);
         }
+
         .agreement-close-btn:active {
             background: rgba(0,0,0,0.1);
             transform: scale(0.95);
         }
+
         .agreement-modal-body {
             padding: 2rem;
             overflow-y: auto;
@@ -684,6 +824,7 @@
             -webkit-overflow-scrolling: touch;
             flex: 1;
         }
+
         .agreement-modal-body h4 {
             font-size: 1.2rem;
             font-weight: 600;
@@ -692,26 +833,30 @@
             padding-left: 0.5rem;
             border-left: 4px solid var(--primary-color);
         }
+
         .agreement-modal-body p {
             margin-bottom: 1rem;
             color: #666;
             line-height: 1.7;
         }
-        .agreement-modal-body ul {
+
+        .agreement-modal-body ul,
+        .agreement-modal-body ol {
             margin-left: 1.5rem;
             margin-bottom: 1.5rem;
         }
+
         .agreement-modal-body li {
             margin-bottom: 0.5rem;
             color: #666;
         }
 
-        /* モバイルで規約モーダルが切れる問題の修正 */
         @media (max-width: 768px) {
             .agreement-modal-content {
                 height: 90vh;
                 max-height: 90vh;
             }
+
             .agreement-modal-body {
                 max-height: none;
             }
@@ -733,13 +878,14 @@
             min-height: 48px;
             touch-action: manipulation;
         }
+
         .back-to-home:hover {
             background: rgba(0,122,255,0.2);
             gap: 1rem;
         }
-        .back-to-home:active {
-            transform: scale(0.98);
-        }
+
+        .back-to-home:active {transform: scale(0.98)}
+
         .pdf-container {
             display: none;
             position: fixed;
@@ -752,9 +898,9 @@
             overflow: auto;
             -webkit-overflow-scrolling: touch;
         }
-        .pdf-container.active {
-            display: block;
-        }
+
+        .pdf-container.active {display: block}
+
         .pdf-toolbar {
             position: sticky;
             top: 0;
@@ -767,15 +913,18 @@
             z-index: 4001;
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
+
         .pdf-toolbar h3 {
             margin: 0;
             font-size: 1.2rem;
             font-weight: 500;
         }
+
         .pdf-actions {
             display: flex;
             gap: 0.5rem;
         }
+
         .pdf-action-btn {
             background: rgba(255,255,255,0.2);
             color: white;
@@ -793,22 +942,26 @@
             min-height: 48px;
             min-width: 48px;
         }
-        .pdf-action-btn:hover {
-            background: rgba(255,255,255,0.3);
-        }
+
+        .pdf-action-btn:hover {background: rgba(255,255,255,0.3)}
+
         .pdf-action-btn:active {
             transform: scale(0.95);
             background: rgba(255,255,255,0.4);
         }
+
         .pdf-action-btn.download {
             background: linear-gradient(135deg, #34c759, #30d158);
         }
+
         .pdf-action-btn.print {
             background: linear-gradient(135deg, #007aff, #5856d6);
         }
+
         .pdf-action-btn.close-pdf {
             background: linear-gradient(135deg, #ff3b30, #d70015);
         }
+
         .mobile-pdf-actions {
             display: none;
             position: fixed;
@@ -823,9 +976,9 @@
             gap: 1rem;
             border-top: 1px solid #e5e7eb;
         }
-        .mobile-pdf-actions.active {
-            display: flex;
-        }
+
+        .mobile-pdf-actions.active {display: flex}
+
         .mobile-pdf-actions .pdf-action-btn {
             flex: 1;
             justify-content: center;
@@ -836,6 +989,7 @@
             box-shadow: 0 2px 8px rgba(0,0,0,0.1);
             min-height: 52px;
         }
+
         .pdf-content {
             padding: 2rem;
             max-width: 800px;
@@ -845,9 +999,9 @@
             color: #374151;
             padding-bottom: 80px;
         }
-        .pdf-download-link {
-            display: none;
-        }
+
+        .pdf-download-link {display: none}
+
         .important-rule {
             border-left: 4px solid #d32f2f;
             background: #ffebee;
@@ -855,15 +1009,18 @@
             margin: 1rem 0;
             border-radius: 0 8px 8px 0;
         }
+
         .important-rule p {
             color: #b71c1c;
             font-weight: 500;
         }
+
         .required-mark {
             color: #d32f2f;
             margin-left: 0.3rem;
             font-size: 0.9rem;
         }
+
         .notice-box {
             background: #f0f9ff;
             border-left: 4px solid var(--primary-color);
@@ -871,9 +1028,9 @@
             margin: 1rem 0;
             border-radius: 8px;
         }
-        .notice-box p {
-            margin: 0.3rem 0;
-        }
+
+        .notice-box p {margin: 0.3rem 0}
+
         .participation-form {
             background: linear-gradient(135deg, #ffffff, #f5f5f5);
             border: 2px solid var(--primary-color);
@@ -882,22 +1039,26 @@
             margin: 2rem 0;
             box-shadow: var(--shadow);
         }
+
         .participation-form h3 {
             color: var(--primary-color);
             font-size: 1.8rem;
             margin-bottom: 1.5rem;
             text-align: center;
         }
-        .form-group {
-            margin-bottom: 1.5rem;
-        }
+
+        .form-group {margin-bottom: 1.5rem}
+
         .form-group label {
             display: block;
             font-weight: 600;
             margin-bottom: 0.5rem;
             color: var(--text-color);
         }
-        .form-group input, .form-group textarea, .form-group select {
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
             width: 100%;
             padding: 1rem;
             border: 2px solid #bfdbfe;
@@ -907,15 +1068,20 @@
             background: white;
             min-height: 44px;
         }
-        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
             border-color: var(--primary-color);
             box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.1);
             outline: none;
         }
+
         .form-group textarea {
             min-height: 100px;
             resize: vertical;
         }
+
         .simple-send-box {
             background: #e8f5e9;
             border: 2px solid #4caf50;
@@ -924,6 +1090,7 @@
             margin: 1.5rem 0;
             text-align: center;
         }
+
         .simple-send-btn {
             background: #4caf50;
             color: white;
@@ -939,20 +1106,24 @@
             min-height: 56px;
             touch-action: manipulation;
         }
+
         .simple-send-btn:hover {
             background: #45a049;
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
         }
+
         .simple-send-btn:active {
             transform: scale(0.98);
             background: #3d8b40;
         }
+
         .simple-note {
             color: #666;
             font-size: 0.9rem;
             margin: 0.5rem 0;
         }
+
         .success-message {
             background: #4caf50;
             color: white;
@@ -962,14 +1133,17 @@
             text-align: center;
             display: none;
         }
+
         .success-message.show {
             display: block;
             animation: fadeIn 0.5s;
         }
+
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(-10px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {opacity: 0; transform: translateY(-10px)}
+            to {opacity: 1; transform: translateY(0)}
         }
+
         .agreement-checkbox {
             background: #f9f9f9;
             padding: 1.2rem;
@@ -980,6 +1154,7 @@
             align-items: flex-start;
             gap: 0.8rem;
         }
+
         .agreement-checkbox input[type="checkbox"] {
             width: 22px;
             height: 22px;
@@ -987,20 +1162,24 @@
             flex-shrink: 0;
             accent-color: var(--primary-color);
         }
+
         .agreement-checkbox label {
             font-size: 0.95rem;
             line-height: 1.5;
             color: #333;
         }
+
         .agreement-checkbox label strong {
             color: var(--primary-color);
         }
+
         .required-check {
             color: #d32f2f;
             font-weight: 600;
             font-size: 0.9rem;
             margin-left: 0.5rem;
         }
+
         .error-message {
             color: #d32f2f;
             font-size: 0.9rem;
@@ -1011,6 +1190,7 @@
             border-left: 4px solid #d32f2f;
             display: none;
         }
+
         .manual-email-area {
             background: #fff3e0;
             border: 2px solid #ff9800;
@@ -1019,9 +1199,9 @@
             margin: 1.5rem 0;
             display: none;
         }
-        .manual-email-area.show {
-            display: block;
-        }
+
+        .manual-email-area.show {display: block}
+
         .manual-email-area textarea {
             width: 100%;
             padding: 1rem;
@@ -1032,6 +1212,7 @@
             margin: 1rem 0;
             resize: vertical;
         }
+
         .copy-btn {
             background: #ff9800;
             color: white;
@@ -1044,12 +1225,10 @@
             transition: var(--transition);
             touch-action: manipulation;
         }
-        .copy-btn:hover {
-            background: #f57c00;
-        }
-        .copy-btn:active {
-            transform: scale(0.98);
-        }
+
+        .copy-btn:hover {background: #f57c00}
+        .copy-btn:active {transform: scale(0.98)}
+
         .contact-note {
             font-size: 0.85rem;
             color: #666;
@@ -1058,22 +1237,25 @@
             border-top: 1px dashed #ccc;
             padding-top: 0.8rem;
         }
+
         .contact-note a {
             color: var(--primary-color);
             text-decoration: none;
             font-weight: 500;
         }
-        .contact-note a:hover {
-            text-decoration: underline;
-        }
+
+        .contact-note a:hover {text-decoration: underline}
+
         .qr-code {
             text-align: center;
             margin-top: 2rem;
         }
+
         .qr-code img {
             max-width: 150px;
             height: auto;
         }
+
         .reply-required-note {
             background: #fff3cd;
             border-left: 4px solid #ffc107;
@@ -1083,9 +1265,9 @@
             font-size: 0.9rem;
             color: #856404;
         }
-        .reply-required-note strong {
-            color: #d32f2f;
-        }
+
+        .reply-required-note strong {color: #d32f2f}
+
         .important-note {
             background: #ffebee;
             border-left: 4px solid #d32f2f;
@@ -1097,768 +1279,2632 @@
         }
     </style>
 </head>
+
 <body>
-    <!-- ヘッダー -->
-    <header>
-        <div class="header-content">
-            <h1>チームマーメイド<br>Soft Volleyball Mermaid</h1>
-        </div>
-    </header>
 
-    <!-- ナビゲーション -->
-    <nav>
-        <button class="nav-toggle" aria-label="メニューを開く" onclick="toggleNav()">☰</button>
-        <ul id="nav-menu">
-            <li><a href="#" onclick="showHome(); return false;">ホーム</a></li>
-            <li><a href="#gallery" onclick="showSection('gallery'); return false;">ギャラリー</a></li>
-            <li><a href="#events" onclick="showSection('events'); return false;">イベント</a></li>
-            <li><a href="#contact" onclick="showSection('contact'); return false;">連絡先</a></li>
-            <li><a href="#" onclick="showAgreementPage(); return false;">規約と同意書</a></li>
+<header>
+    <div class="header-content">
+        <h1>チームマーメイド<br>Soft Volleyball Mermaid</h1>
+    </div>
+</header>
+
+<nav>
+    <button class="nav-toggle" aria-label="メニューを開く" onclick="toggleNav()">☰</button>
+    <ul id="nav-menu">
+        <li><a href="#" onclick="showHome(); return false;">ホーム</a></li>
+        <li><a href="#gallery" onclick="showSection('gallery'); return false;">ギャラリー</a></li>
+        <li><a href="#events" onclick="showSection('events'); return false;">イベント</a></li>
+        <li><a href="#contact" onclick="showSection('contact'); return false;">連絡先</a></li>
+        <li><a href="#" onclick="showAgreementPage(); return false;">規約と同意書</a></li>
+    </ul>
+</nav>
+
+<main id="main-content">
+
+<section id="home" style="display:block;">
+
+    <div style="background:var(--bg-card);padding:3rem 4vw;margin:2rem auto 4rem;border-radius:1rem;box-shadow:var(--shadow);text-align:center;">
+        <p style="font-size:1.3rem;line-height:1.9;color:var(--text-color);font-weight:600;">
+            障がい者と健常者がソフトバレーを通じて心身を健康にし、<br class="sp-only">
+            相互理解と地域貢献を目指します。<br>
+            障がい者スポーツの普及を推進することを目的としたチームです！
+        </p>
+    </div>
+
+    <div class="participation-form">
+        <h3>📝 参加申込フォーム</h3>
+
+        <div class="reply-required-note">
+            <strong>⚠️ 重要：参加登録の完了について</strong><br>
+            フォーム送信後、自動返信メールが届きます。その返信メールに対して、
+            <strong>「参加同意」の旨を必ずご返信ください。</strong><br>
+            返信がない場合、参加同意とみなされず、登録は完了しません。必ず返信をお願いいたします。
+        </div>
+
+        <div class="success-message" id="successMessage">
+            ✅ 送信準備が完了しました。メールアプリで送信してください。<br>
+            <strong>【重要】送信後、自動返信メールが届きます。また、幹事もしくは副幹事から詳細に対しての返信が届きます。必ず返信をお願いします。返信がない場合は参加登録が完了しません。</strong>
+        </div>
+
+        <form id="participation-form">
+
+            <div class="form-group">
+                <label>お名前（本名） <span class="required-mark">必須</span></label>
+                <input type="text" id="name" required placeholder="例：山田 太郎">
+            </div>
+
+            <div class="form-group">
+                <label>ご住所 <span class="required-mark">必須</span></label>
+                <input type="text" id="address" required placeholder="例：千葉県八千代市勝田台1-1-1">
+            </div>
+
+            <div class="form-group">
+                <label>メールアドレス <span class="required-mark">必須</span></label>
+                <input type="email" id="email" required placeholder="example@email.com">
+            </div>
+
+            <div class="form-group">
+                <label>電話番号 <span class="required-mark">必須</span></label>
+                <input type="tel" id="phone" required placeholder="090-1234-5678">
+            </div>
+
+            <div class="form-group">
+                <label>緊急連絡先（ご家族など） <span class="required-mark">必須</span></label>
+                <input type="text" id="emergency" required placeholder="名前/続柄/電話番号">
+            </div>
+
+            <div class="form-group">
+                <label>生年月日 <span class="required-mark">必須</span></label>
+                <input type="text" id="birth" required placeholder="例：1990年1月1日">
+            </div>
+
+            <div class="form-group">
+                <label>健康状態・アレルギー等（任意）</label>
+                <textarea id="health" placeholder="特記事項があれば記入してください"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>参加希望日 <span class="required-mark">必須</span></label>
+                <input type="text" id="event-date" required placeholder="例：2026年3月21日">
+            </div>
+
+            <div class="form-group">
+                <label>参加状況 <span class="required-mark">必須</span></label>
+                <select id="status" required>
+                    <option value="">選択してください</option>
+                    <option value="参加">参加</option>
+                    <option value="不参加">不参加</option>
+                    <option value="未定">未定</option>
+                </select>
+            </div>
+
+            <p style="color:#d32f2f;font-size:0.9rem;margin:1rem 0;text-align:center;">
+                ※重要事項について故意の虚偽申告が確認された場合、参加停止・除名等の対象となる場合があります
+            </p>
+
+            <div class="agreement-checkbox">
+                <input type="checkbox" id="agree-all" required>
+                <label for="agree-all">
+                    私はチームマーメイドの<strong>利用規約</strong>、
+                    <strong>1日保険加入＆同意書</strong>、
+                    <strong>団体スポーツ保険加入同意書</strong>の内容を全て読み、理解し、同意します。
+                    <span class="required-check">【必須】</span>
+                </label>
+            </div>
+
+            <div id="agree-error" class="error-message">
+                ※規約・同意書への同意が必要です。チェックを入れてください。
+            </div>
+
+            <div class="simple-send-box">
+                <button type="submit" class="simple-send-btn">
+                    <span>📧</span> 送信準備（メールアプリを開く）
+                </button>
+
+                <p class="simple-note">
+                    ※メールアプリが自動的に開きます。内容をご確認の上、送信してください。<br>
+                    <strong>【重要】送信後、自動返信メールが届きます。また、幹事もしくは副幹事から詳細に対しての返信が届きます。必ず返信をお願いします。返信がない場合は参加登録が完了しません。</strong><br>
+                    内容を変更した場合は、再度フォームから送信し直してください。
+                </p>
+            </div>
+
+        </form>
+
+        <div id="manualEmailArea" class="manual-email-area">
+
+            <p style="font-weight:600;margin-bottom:0.5rem;">
+                📋 メールアプリが自動的に開かない場合は、以下の内容をご利用ください
+            </p>
+
+            <p><strong>宛先:</strong> mermaidnomail1125@gmail.com (Bcc: zznjip@gmail.com)</p>
+
+            <p><strong>件名:</strong> <span id="manualSubject"></span></p>
+
+            <textarea id="manualBody" rows="8" readonly></textarea>
+
+            <button class="copy-btn" onclick="copyManualBody()">内容をコピー</button>
+
+            <p style="font-size:0.85rem;margin-top:0.5rem;color:#d32f2f;">
+                ※内容を変更せずに、そのままメールアプリで送信してください。<br>
+                変更した場合は、再度フォームから送信し直してください。<br>
+                <strong>【重要】送信後、自動返信メールが届きます。また、幹事もしくは副幹事から詳細に対しての返信が届きます。必ず返信をお願いします。返信がない場合は参加登録が完了しません。</strong>
+            </p>
+
+        </div>
+
+    </div>
+
+    <section id="gallery" class="animate-on-scroll">
+        <h2>ギャラリー</h2>
+        <div class="gallery" id="gallery-grid"></div>
+    </section>
+
+    <section id="events" class="animate-on-scroll">
+
+        <h2>イベント情報</h2>
+
+        <div id="event-list"></div>
+
+        <div class="archive-toggle"
+             onclick="document.getElementById('archive-container').classList.toggle('show')">
+            過去の練習会アーカイブを見る（クリックで開閉）
+        </div>
+
+        <div id="archive-container">
+            <div id="past-events"></div>
+        </div>
+
+    </section>
+
+    <section id="contact" class="animate-on-scroll">
+
+        <h2>連絡先</h2>
+
+        <p>
+            Email:
+            <a href="mailto:mermaidnomail1125@gmail.com">
+                mermaidnomail1125@gmail.com
+            </a>
+        </p>
+
+        <h2>問い合わせフォーム</h2>
+
+        <form class="contact-form" id="contact-form" onsubmit="return false;">
+
+            <input type="text"
+                   name="name"
+                   id="contact-name"
+                   placeholder="お名前"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   id="contact-email"
+                   placeholder="メールアドレス"
+                   required>
+
+            <textarea name="message"
+                      id="contact-message"
+                      placeholder="メッセージ"
+                      required></textarea>
+
+            <button type="button" onclick="sendContactMail()">送信</button>
+
+        </form>
+
+        <div id="contact-error"
+             style="color:#d32f2f;font-size:0.9rem;margin-top:0.5rem;display:none;">
+        </div>
+
+        <div class="contact-note">
+            もしメールアプリが開かない場合は、
+            <a href="mailto:mermaidnomail1125@gmail.com">
+                mermaidnomail1125@gmail.com
+            </a>
+            まで直接ご連絡ください。
+        </div>
+
+        <div class="qr-code">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?data=https://fri3789.github.io/marmaid/&size=150x150"
+                 alt="サイトQRコード">
+            <p>サイトにアクセス</p>
+        </div>
+
+    </section>
+
+    <section id="terms" class="animate-on-scroll terms">
+
+        <h2>チームマーメイド利用規約</h2>
+
+        <p>制定日: 2026年4月1日　最終改訂日: 2026年8月21日</p>
+
+        <div class="important-rule">
+            <p>
+                ⚠️ 本規約は、本規約に同意してチーム活動へ参加する会員・参加者に適用されます。
+            </p>
+        </div>
+
+        <div class="notice-box">
+            <p>📌 参加にはフォームからの事前登録が必要です</p>
+            <p>📌 会場利用・緊急時対応等のため、氏名・住所・連絡先等の正確な情報提供をお願いします</p>
+            <p>📌 会費・大会参加費・物品代その他の費用は、指定された期限までにお支払いください</p>
+            <p>📌 発注済みのチームウェア等については、原則として代金の支払義務が発生します</p>
+            <p>📌 未払いが継続した場合、参加停止・除名とは別に、必要に応じて民事上の請求手続を行う場合があります</p>
+            <p>📌 フォーム送信後、自動返信メールに対して「参加同意」の返信が必要です</p>
+        </div>
+
+        <div style="text-align:center;margin:2rem 0;padding:1.5rem;background:#fff;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);">
+
+            <p style="margin-bottom:1rem;font-weight:600;color:#1e40af;">
+                活動参加には以下の規約・同意書への同意が必要です
+            </p>
+
+            <button onclick="showAgreementPage()"
+                    style="display:inline-flex;align-items:center;gap:0.5rem;padding:1rem 2rem;background:linear-gradient(135deg,#007aff,#5856d6);color:white;border:none;border-radius:10px;font-weight:600;cursor:pointer;font-size:1rem;min-height:48px;touch-action:manipulation;">
+                <span>規約と同意書を確認</span>
+                <span>→</span>
+            </button>
+
+        </div>
+
+
+        <h3>第1条（目的）</h3>
+
+        <p>
+            本チームは、障がい者と健常者がソフトバレーボールを通じて心身の健康を図り、
+            相互理解及び地域交流を促進するとともに、
+            障がい者スポーツ及びインクルーシブスポーツの普及に寄与することを目的とする。
+        </p>
+
+
+        <h3>第2条（チーム概要）</h3>
+
+        <ol>
+            <li>名称：マーメイド</li>
+            <li>設立：2025年1月12日</li>
+            <li>活動拠点：千葉県内（詳細な活動場所は必要に応じて登録者へ通知する）</li>
+            <li>競技種目：ソフトバレーボール（男女混合）</li>
+        </ol>
+
+
+        <h3>第3条（会員資格及び参加登録）</h3>
+
+        <h4>1. 加入・参加条件</h4>
+
+        <ul>
+            <li>
+                18歳未満の参加者については、
+                親権者その他責任を負うことのできる保護者等の同意及び必要に応じた同伴を求める。
+            </li>
+
+            <li>
+                本チームの目的を理解し、ソフトバレーボールを安全に楽しむ意思があること。
+            </li>
+
+            <li>
+                <strong>
+                    本規約及び必要な同意書を確認し、
+                    所定の参加登録手続きを完了していること。
+                </strong>
+            </li>
+
+            <li>
+                安全確保に必要な指示及び連絡内容を理解し、
+                必要な意思疎通ができること。
+            </li>
+
+            <li>
+                <strong>
+                    氏名、現住所、連絡先その他登録上必要な事項について、
+                    正確な情報を提供すること。
+                </strong>
+            </li>
         </ul>
-    </nav>
 
-    <main id="main-content">
-        <section id="home" style="display: block;">
-            <div style="background:var(--bg-card);padding:3rem 4vw;margin:2rem auto 4rem;border-radius:1rem;box-shadow:var(--shadow);text-align:center;">
-                <p style="font-size:1.3rem;line-height:1.9;color:var(--text-color);font-weight:600;">
-                    障がい者と健常者がソフトバレーを通じて心身を健康にし、<br class="sp-only">
-                    相互理解と地域貢献を目指します。<br>
-                    障がい者スポーツの普及を推進することを目的としたチームです！
+
+        <h4>2. 入会・参加手続</h4>
+
+        <ul>
+            <li>所定のフォームに必要事項を入力して送信すること。</li>
+
+            <li>
+                <strong>
+                    フォーム送信後の自動返信メール又は幹事・副幹事からの案内に従い、
+                    必要な参加同意の返信を行うこと。
+                </strong>
+            </li>
+
+            <li>
+                本人確認、安全管理、保険手続その他合理的な必要がある場合、
+                本人確認書類等の提示を求める場合がある。
+            </li>
+        </ul>
+
+
+        <h4>3. 退会</h4>
+
+        <ul>
+            <li>退会を希望する場合は、幹事又は副幹事へ通知するものとする。</li>
+
+            <li>
+                <strong>
+                    退会以前に発生した会費、参加費、物品代、施設利用料、
+                    立替金その他の支払義務は、退会によって消滅しない。
+                </strong>
+            </li>
+        </ul>
+
+
+        <h3>第4条（活動内容及び会場情報）</h3>
+
+        <h4>1. 練習</h4>
+
+        <ul>
+            <li>日程：随時決定し、ウェブサイト、メールその他所定の方法で案内する。</li>
+
+            <li>
+                場所：千葉県内を中心として随時決定する。
+                必要に応じて登録者へ詳細を通知する。
+            </li>
+
+            <li>
+                <strong>
+                    非公開として案内された会場情報、個人情報その他の情報を、
+                    正当な理由なく第三者へ公開してはならない。
+                </strong>
+            </li>
+
+            <li>内容：基本練習、試合形式、交流活動その他チームが定める活動。</li>
+        </ul>
+
+
+        <h4>2. 大会・交流試合</h4>
+
+        <p>
+            大会、交流試合その他の対外活動は、
+            開催時に参加条件、費用その他必要事項を別途定める。
+        </p>
+
+
+        <h3>第5条（会費・参加費・物品代その他の金銭負担）</h3>
+
+        <h4>1. 会費</h4>
+
+        <ul>
+            <li>
+                通常練習の会費は原則として1回400円とする。
+                ただし、施設利用料、保険料その他必要経費の変動により変更する場合がある。
+            </li>
+
+            <li>
+                支払方法及び支払時期は、
+                幹事又は副幹事が指定する方法による。
+            </li>
+        </ul>
+
+
+        <h4>2. 支払対象</h4>
+
+        <ul>
+            <li>会費</li>
+            <li>大会参加費</li>
+            <li>イベント参加費</li>
+            <li>施設利用料</li>
+            <li>保険料</li>
+            <li>備品代</li>
+            <li>チームウェア、ユニフォーム、Tシャツその他の物品代</li>
+            <li>本人の依頼又は承諾に基づいてチーム又は運営者が立て替えた費用</li>
+            <li>その他、本人が負担することについて事前に合意した費用</li>
+        </ul>
+
+
+        <h4>3. 支払義務</h4>
+
+        <div class="important-rule">
+            <p>
+                会員は、会費、参加費、物品代、施設利用料その他
+                チームに対して負担することとなった金銭について、
+                指定された期限までに支払わなければならない。
+            </p>
+        </div>
+
+        <ul>
+            <li>
+                支払方法は、現金、銀行振込その他幹事又は副幹事が指定する方法とする。
+            </li>
+
+            <li>
+                銀行振込等に手数料が発生する場合は、
+                別段の定めがない限り支払者本人の負担とする。
+            </li>
+
+            <li>
+                <strong>
+                    「持参を忘れた」「振込を忘れた」その他これらに類する事情のみをもって、
+                    支払義務又は支払期限が当然に免除又は延期されるものではない。
+                </strong>
+            </li>
+
+            <li>
+                支払いが困難となるやむを得ない事情がある場合は、
+                原則として支払期限前に幹事又は副幹事へ申し出るものとする。
+            </li>
+        </ul>
+
+
+        <h4>4. 支払遅延及び未払い</h4>
+
+        <div class="important-rule">
+            <p>
+                支払期限を経過し、
+                幹事又は副幹事から督促を行った後も支払いが確認できない場合、
+                幹事会は、当該会員について、
+                練習、大会、イベントその他チーム活動への参加を停止又は制限することができる。
+            </p>
+        </div>
+
+        <ul>
+            <li>
+                未払い金が存在する場合、
+                完済するまで新たな大会申込み、物品注文その他
+                新たな金銭負担を伴う手続を受け付けないことができる。
+            </li>
+
+            <li>
+                <strong>
+                    正当な理由なく複数回の督促に応じない場合、
+                    又は故意に支払いを拒否していると幹事会が合理的に判断した場合は、
+                    会員資格停止又は除名処分の対象とすることができる。
+                </strong>
+            </li>
+
+            <li>
+                支払義務、支払期限及び督促の事実を確認するため、
+                メール、LINE、振込記録、申込記録その他必要な記録を保存することがある。
+            </li>
+        </ul>
+
+
+        <h4>5. チームウェア・ユニフォーム・Tシャツ等</h4>
+
+        <div class="important-rule">
+
+            <p>
+                本人の注文、申込み又は承諾に基づき、
+                チームがチームウェア、ユニフォーム、Tシャツその他の物品を
+                発注又は購入した後は、
+                本人都合によるキャンセルを原則として認めない。
+            </p>
+
+            <p>
+                発注後に本人都合で受領しない場合であっても、
+                チーム側に当該費用が実際に発生している場合、
+                原則としてその代金を負担するものとする。
+            </p>
+
+        </div>
+
+        <ul>
+            <li>
+                サイズ、数量、名入れ等の注文内容は、
+                原則として発注前に本人が確認するものとする。
+            </li>
+
+            <li>
+                本人が確認又は指定した内容に基づき発注した後の
+                サイズ変更、数量変更、返品、交換等は原則として認めない。
+            </li>
+
+            <li>
+                製品不良、チーム側の発注誤りその他本人の責任によらない事情がある場合は、
+                個別に対応する。
+            </li>
+
+            <li>
+                未払いの物品代が存在する場合、
+                完済するまで新たな物品の注文を受け付けないことができる。
+            </li>
+        </ul>
+
+
+        <h4>6. 大会・イベント等のキャンセル</h4>
+
+        <ul>
+            <li>
+                本人の参加申込みに基づき、
+                チームが主催者等へ参加費その他の費用を支払った後に
+                本人都合でキャンセルした場合、
+                チーム側に返金されない費用については本人に負担を求めることができる。
+            </li>
+        </ul>
+
+
+        <h4>7. 返金</h4>
+
+        <ul>
+            <li>
+                既に第三者への支払い又は発注等が完了し、
+                チームに実費が発生している費用については、
+                本人都合による欠席、退会又はキャンセルの場合、
+                原則として返金しない。
+            </li>
+
+            <li>
+                ただし、返金可能な事情がある場合又は幹事会が相当と認めた場合はこの限りでない。
+            </li>
+        </ul>
+
+
+        <h3>第6条（組織及び役割）</h3>
+
+        <h4>1. 運営体制</h4>
+
+        <ul>
+            <li>幹事</li>
+            <li>副幹事</li>
+            <li>その他、必要に応じて担当者を置くことができる。</li>
+        </ul>
+
+
+        <h4>2. 連絡体制</h4>
+
+        <ul>
+            <li><strong>メールを主要な公式連絡手段とする。</strong></li>
+            <li>LINE等を補助的な連絡手段として使用する場合がある。</li>
+            <li>電話は必要に応じた補助的手段とする。</li>
+        </ul>
+
+
+        <h4>3. 運営上の指示</h4>
+
+        <ul>
+            <li>
+                幹事及び副幹事は、安全管理、施設利用、会計管理、
+                試合運営その他チーム活動に必要な指示を行うことができる。
+            </li>
+
+            <li>
+                会員は、安全確保及び円滑な運営のため合理的に必要な指示に従うものとする。
+            </li>
+        </ul>
+
+
+        <h3>第7条（ルール及びマナー）</h3>
+
+        <h4>1. 基本ルール</h4>
+
+        <ul>
+            <li>遅刻・欠席等について必要な連絡を行うこと。</li>
+            <li>利用施設の規則を遵守すること。</li>
+            <li>他の参加者の身体的・精神的特性に配慮すること。</li>
+            <li>安全上必要な運営者の指示に従うこと。</li>
+        </ul>
+
+
+        <h4>2. 禁止事項</h4>
+
+        <ul>
+            <li>暴力、暴言、脅迫、威嚇その他他人の安全を害する行為</li>
+            <li>ハラスメント行為</li>
+            <li>差別的言動</li>
+            <li>他の会員への著しい迷惑行為</li>
+            <li>施設規則に反する飲酒、喫煙その他の行為</li>
+            <li>必要な登録手続を完了せず活動へ参加する行為</li>
+            <li>非公開として案内された会場情報等を正当な理由なく公開する行為</li>
+            <li>重要事項について故意に虚偽の申告を行う行為</li>
+
+            <li>
+                <strong>
+                    正当な理由なく会費、参加費、物品代その他の支払いを拒否する行為
+                </strong>
+            </li>
+
+            <li>
+                <strong>
+                    支払義務があるにもかかわらず、
+                    正当な理由なく督促を反復して無視する行為
+                </strong>
+            </li>
+
+            <li>
+                チーム又は他の会員の信用、名誉、安全又は活動を著しく害する行為
+            </li>
+        </ul>
+
+
+        <h3>第8条（安全及び健康管理）</h3>
+
+        <h4>1. 健康管理</h4>
+
+        <ul>
+            <li>
+                自身の健康状態を確認し、
+                体調不良その他運動に適さない状態にある場合は参加を控えること。
+            </li>
+
+            <li>
+                安全上特に配慮が必要な事項がある場合は、
+                本人の判断により必要な範囲で運営者へ伝えることができる。
+            </li>
+
+            <li>
+                自身の身体状況及び技能に応じて無理のない範囲で参加すること。
+            </li>
+        </ul>
+
+
+        <h4>2. 保険</h4>
+
+        <p>
+            チームが保険加入を参加条件として指定した活動については、
+            指定された方法で加入手続を行うものとする。
+        </p>
+
+
+        <h4>3. 怪我・事故</h4>
+
+        <ul>
+            <li>
+                怪我又は事故が発生した場合は、
+                速やかに幹事、副幹事その他スタッフへ報告すること。
+            </li>
+
+            <li>
+                必要に応じて応急処置、119番通報、緊急連絡先への連絡等を行う。
+            </li>
+        </ul>
+
+
+        <h3>第9条（大会参加）</h3>
+
+        <h4>1. 参加資格</h4>
+
+        <ul>
+            <li>大会主催者の規則及び本規約を遵守すること。</li>
+
+            <li>
+                会費その他の未払いがある場合、
+                幹事会は大会参加を認めないことができる。
+            </li>
+        </ul>
+
+
+        <h4>2. 費用</h4>
+
+        <ul>
+            <li>
+                大会参加費は大会ごとに定め、
+                原則として事前徴収する。
+            </li>
+
+            <li>
+                <strong>
+                    参加申込み後、チームが主催者等へ費用を支払った後に
+                    本人都合でキャンセルした場合、
+                    返金不能な実費について本人へ請求することができる。
+                </strong>
+            </li>
+        </ul>
+
+
+        <h3>第10条（規約違反及び処分）</h3>
+
+        <h4>1. 処分対象</h4>
+
+        <ul>
+            <li>本規約に違反した場合</li>
+            <li>施設規則又は大会規則に重大な違反をした場合</li>
+            <li>他の参加者の安全を害する行為を行った場合</li>
+            <li>暴力、脅迫、重大なハラスメント等を行った場合</li>
+            <li>チーム又は他の会員へ重大な損害を与えた場合</li>
+
+            <li>
+                <strong>
+                    支払義務のある会費、参加費、物品代等について、
+                    正当な理由なく支払期限を経過し、
+                    督促後も未払いを継続した場合
+                </strong>
+            </li>
+
+            <li>
+                <strong>
+                    複数回の督促を正当な理由なく無視し、
+                    支払い又は連絡を行わない状態を継続した場合
+                </strong>
+            </li>
+        </ul>
+
+
+        <h4>2. 処分の種類</h4>
+
+        <p>
+            幹事会は、行為の内容、重大性、反復性、故意性、
+            本人の説明及び改善状況等を考慮して、
+            次の措置を行うことができる。
+        </p>
+
+        <ol>
+            <li>注意</li>
+            <li>書面又は電子的手段による警告</li>
+            <li>最終警告</li>
+            <li>一時的な活動参加停止</li>
+            <li>大会又はイベントへの参加停止</li>
+            <li>物品購入その他の申込み制限</li>
+            <li>会員資格停止</li>
+            <li>除名</li>
+        </ol>
+
+
+        <h4>3. 金銭未払いに対する措置</h4>
+
+        <div class="important-rule">
+
+            <p>
+                支払期限経過後、
+                幹事又は副幹事から督促を行ったにもかかわらず
+                支払いが確認できない場合、
+                未払いが解消されるまで活動への参加を停止することができる。
+            </p>
+
+            <p>
+                正当な理由なく複数回の督促を無視した場合、
+                又は故意に支払いを拒絶していると合理的に判断される場合は、
+                会員資格停止又は除名の対象とすることができる。
+            </p>
+
+        </div>
+
+
+        <h4>4. 緊急的な参加停止</h4>
+
+        <p>
+            他の参加者の生命、身体、安全又はチーム運営に
+            重大な危険又は支障が生じるおそれがある場合、
+            幹事又は副幹事は、
+            幹事会による正式決定までの間、
+            緊急的に当該者の参加を停止することができる。
+        </p>
+
+
+        <h4>5. 除名</h4>
+
+        <ul>
+            <li>重大な規約違反を行った場合</li>
+            <li>注意、警告又は参加停止後も同様の違反を繰り返した場合</li>
+
+            <li>
+                <strong>
+                    支払能力の有無とは別に、
+                    支払義務が明らかであるにもかかわらず、
+                    正当な理由なく意図的な支払拒否又は督促無視を継続した場合
+                </strong>
+            </li>
+
+            <li>重大な暴力、脅迫又はハラスメント行為を行った場合</li>
+
+            <li>
+                その他、客観的事情に照らして
+                会員としての活動継続が著しく困難であると
+                幹事会が合理的に判断した場合
+            </li>
+        </ul>
+
+
+        <h4>6. 処分手続</h4>
+
+        <ul>
+            <li>
+                原則として、重大な処分については幹事会で協議して決定する。
+            </li>
+
+            <li>
+                可能な範囲で、
+                本人へ違反内容を伝え、説明又は意見を述べる機会を設ける。
+                ただし、緊急の安全確保措置についてはこの限りでない。
+            </li>
+
+            <li>
+                処分は、メール、LINEその他本人へ到達可能な方法により通知する。
+            </li>
+
+            <li>
+                <strong>
+                    参加停止、資格停止又は除名となった場合であっても、
+                    既に発生した金銭債務は消滅しない。
+                </strong>
+            </li>
+        </ul>
+
+
+        <h3>第11条（未払金の請求及び法的措置）</h3>
+
+        <h4>1. 未払債務の存続</h4>
+
+        <div class="important-rule">
+
+            <p>
+                会費、参加費、物品代、施設利用料、立替金その他
+                本人が負担することとなった金銭について、
+                その支払義務は、
+                活動停止、資格停止、退会又は除名によって消滅しない。
+            </p>
+
+        </div>
+
+        <ul>
+            <li>
+                退会又は除名後であっても、
+                それ以前に発生した未払金については、
+                法令上支払義務が存続する範囲で請求を行うことができる。
+            </li>
+        </ul>
+
+
+        <h4>2. 督促</h4>
+
+        <ul>
+            <li>
+                支払期限までに支払いが確認できない場合、
+                幹事又は副幹事は、
+                LINE、メール、電話、書面その他適切な方法により督促することができる。
+            </li>
+
+            <li>
+                督促に際しては、
+                原則として請求原因、請求金額、支払期限及び支払方法を明示する。
+            </li>
+        </ul>
+
+
+        <h4>3. 最終催告</h4>
+
+        <ul>
+            <li>
+                督促後も支払い又は合理的な連絡がない場合、
+                チームは新たな期限を設定して最終催告を行うことができる。
+            </li>
+
+            <li>
+                <strong>
+                    必要に応じて、
+                    内容証明郵便その他請求及び到達の事実を確認しやすい方法で
+                    催告を行うことができる。
+                </strong>
+            </li>
+        </ul>
+
+
+        <h4>4. 民事上の法的手続</h4>
+
+        <div class="important-rule">
+
+            <p>
+                最終催告後も正当な理由なく支払いが行われない場合、
+                チーム又は当該債権を有する者は、
+                法令に従い、
+                支払督促、民事調停、少額訴訟、通常訴訟その他
+                適切な民事上の手続により未払金を請求することができる。
+            </p>
+
+        </div>
+
+        <ul>
+            <li>
+                手続の種類は、請求金額、証拠、争いの有無その他の事情に応じて選択する。
+            </li>
+
+            <li>
+                少額訴訟その他の制度については、
+                利用時点における法令及び裁判所の定める要件に従う。
+            </li>
+        </ul>
+
+
+        <h4>5. 強制執行</h4>
+
+        <div class="important-rule">
+
+            <p>
+                確定判決、仮執行宣言付支払督促、和解調書、
+                調停調書その他法令上強制執行を行うことのできる債務名義を取得し、
+                なお支払いがなされない場合は、
+                法令及び裁判所の手続に従い、
+                預金、給与その他の財産について
+                強制執行を申し立てる場合がある。
+            </p>
+
+        </div>
+
+        <ul>
+            <li>
+                チーム又は運営者が、
+                裁判所等の適法な手続を経ずに
+                本人の財産を取り上げ、処分又は差し押さえることはしない。
+            </li>
+        </ul>
+
+
+        <h4>6. 遅延損害金</h4>
+
+        <ul>
+            <li>
+                支払期限を経過した金銭については、
+                法令又は当事者間の有効な合意により認められる範囲で、
+                遅延損害金を請求することができる。
+            </li>
+
+            <li>
+                特別な合意がない場合は、
+                当該債権に適用される法令上の取扱いによる。
+            </li>
+        </ul>
+
+
+        <h4>7. 費用</h4>
+
+        <ul>
+            <li>
+                支払督促、訴訟、強制執行その他の法的手続に要した費用については、
+                <strong>
+                    法令、裁判所の判断その他適法に請求できる範囲で
+                    相手方に請求することがある。
+                </strong>
+            </li>
+
+            <li>
+                弁護士費用その他の費用については、
+                本規約のみを理由として当然に全額を相手方負担とするものではなく、
+                法令、裁判所の判断又は有効な合意による。
+            </li>
+        </ul>
+
+
+        <h4>8. 証拠及び記録</h4>
+
+        <ul>
+            <li>
+                チームは、支払義務の確認、会計管理及び必要な請求手続のため、
+                法令上認められる範囲で、
+                注文記録、申込記録、発注記録、領収書、振込記録、
+                メール、LINEその他の連絡記録を保存することができる。
+            </li>
+
+            <li>
+                <strong>
+                    チームウェア、Tシャツその他の物品については、
+                    本人の購入希望、サイズ指定、金額への同意、
+                    発注及び受領等を確認できる記録を保存することがある。
+                </strong>
+            </li>
+        </ul>
+
+
+        <h4>9. 処分との関係</h4>
+
+        <div class="important-rule">
+
+            <p>
+                本条に基づく金銭請求及び法的措置は、
+                第10条に基づく参加停止、資格停止又は除名とは別個の手続として行うことができる。
+            </p>
+
+            <p>
+                除名されたことを理由として、
+                既に発生した金銭の支払義務が当然に免除されるものではない。
+            </p>
+
+        </div>
+
+
+        <h3>第12条（個人情報の取扱い）</h3>
+
+        <h4>1. 利用目的</h4>
+
+        <ul>
+            <li>参加登録及び本人確認</li>
+            <li>活動日程等の連絡</li>
+            <li>施設利用に必要な手続</li>
+            <li>保険加入その他必要な事務手続</li>
+            <li>緊急時対応</li>
+            <li>会費その他金銭の管理</li>
+            <li>規約違反、未払いその他運営上必要な事項への対応</li>
+        </ul>
+
+
+        <h4>2. 管理</h4>
+
+        <ul>
+            <li>
+                個人情報は幹事、副幹事その他必要な担当者が適切に管理する。
+            </li>
+
+            <li>
+                運営上必要な目的を超えて利用しない。
+            </li>
+        </ul>
+
+
+        <h4>3. 第三者提供</h4>
+
+        <ul>
+            <li>
+                法令に基づく場合、
+                本人の同意がある場合、
+                緊急時に生命・身体の保護のため必要な場合その他
+                法令上認められる場合を除き、
+                不必要な第三者提供を行わない。
+            </li>
+        </ul>
+
+
+        <h4>4. 登録情報の変更</h4>
+
+        <ul>
+            <li>
+                氏名、住所、連絡先等の重要な登録内容に変更が生じた場合、
+                必要に応じて速やかに幹事又は副幹事へ届け出るものとする。
+            </li>
+        </ul>
+
+
+        <h3>第13条（フォーム登録義務）</h3>
+
+        <ul>
+            <li>
+                <strong>
+                    チームが事前登録を必要とする活動へ参加する者は、
+                    所定のフォームによる登録を完了しなければならない。
+                </strong>
+            </li>
+
+            <li>
+                見学についても、安全管理又は施設管理上必要な場合は事前登録を求める。
+            </li>
+        </ul>
+
+
+        <h3>第14条（登録情報の正確性）</h3>
+
+        <ul>
+            <li>
+                参加者は、参加登録に必要な氏名、住所、連絡先等について、
+                正確な情報を提供するものとする。
+            </li>
+
+            <li>
+                <strong>
+                    処分回避、本人確認の妨害その他不正な目的で
+                    故意に重要事項について虚偽申告をした場合は、
+                    規約違反として処分対象となる場合がある。
+                </strong>
+            </li>
+        </ul>
+
+
+        <h3>第15条（規約の改訂）</h3>
+
+        <ol>
+            <li>
+                チーム運営上必要がある場合、
+                幹事会は本規約を改訂することができる。
+            </li>
+
+            <li>
+                重要な改訂を行った場合は、
+                ウェブサイト、メール、LINEその他適切な方法で会員へ周知する。
+            </li>
+
+            <li>
+                改訂後の規約について、
+                必要に応じて改めて同意を求めることがある。
+            </li>
+
+            <li>
+                <strong>
+                    規約改訂前に既に発生している権利義務については、
+                    当該権利義務が発生した時点の契約、合意及び法令等に基づいて判断する。
+                </strong>
+            </li>
+        </ol>
+
+
+        <h3>附則</h3>
+
+        <ol>
+            <li>初回施行：2025年6月17日</li>
+            <li>改訂：2026年4月1日</li>
+            <li>改訂：2026年8月21日</li>
+        </ol>
+
+
+        <div class="important-rule">
+
+            <p>
+                私は、本規約の内容を確認し、
+                チーム活動に参加する場合はこれを遵守するとともに、
+                自らの申込み、注文又は承諾等により発生した
+                会費、参加費、物品代その他の支払義務について、
+                指定された期限までに支払うことを確認します。
+            </p>
+
+        </div>
+
+    </section>
+
+</section>
+
+</main>
+
+
+<div id="agreement-page" style="display:none;">
+
+    <div class="agreement-header">
+
+        <h1 style="color:white;font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem;">
+            規約と同意書
+        </h1>
+
+        <p style="color:rgba(255,255,255,0.9);font-size:1.2rem;">
+            チームマーメイドの活動参加に必要な書類を確認ください
+        </p>
+
+    </div>
+
+    <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
+
+        <div class="agreement-notice">
+
+            <p style="display:flex;align-items:center;justify-content:center;gap:1rem;margin:0;">
+                <span style="font-size:1.5rem;">📋</span>
+                <span>参加にはフォーム登録が必須です（住所申告必須）</span>
+            </p>
+
+            <p style="margin-top:0.5rem;font-size:0.9rem;">
+                ⚠️ フォーム送信後、必ず返信メールに「参加同意」のご返信が必要です。
+            </p>
+
+        </div>
+
+        <div class="pdf-loading" id="pdf-loading">
+
+            <div class="loading-spinner"></div>
+            <p>PDFを準備中...</p>
+
+        </div>
+
+        <div class="doc-grid">
+
+            <div class="doc-card">
+
+                <div class="doc-icon">📋</div>
+
+                <h3>利用規約</h3>
+
+                <p>
+                    チームマーメイドの活動に参加する際のルールと規約です。
                 </p>
-            </div>
 
-            <!-- 参加申込フォーム -->
-            <div class="participation-form">
-                <h3>📝 参加申込フォーム</h3>
-                <div class="reply-required-note">
-                    <strong>⚠️ 重要：参加登録の完了について</strong><br>
-                    フォーム送信後、自動返信メールが届きます。その返信メールに対して、<strong>「参加同意」の旨を必ずご返信ください。</strong><br>
-                    返信がない場合、参加同意とみなされず、登録は完了しません。必ず返信をお願いいたします。
-                </div>
-                <div class="success-message" id="successMessage">
-                    ✅ 送信準備が完了しました。メールアプリで送信してください。<br>
-                    <strong>【重要】送信後、自動返信メールが届きます。また、幹事もしくは副幹事から詳細に対しての返信が届きます。必ず返信をお願いします。返信がない場合は参加登録が完了しません。</strong>
-                </div>
-                <form id="participation-form">
-                    <div class="form-group">
-                        <label>お名前（本名） <span class="required-mark">必須</span></label>
-                        <input type="text" id="name" required placeholder="例：山田 太郎">
-                    </div>
-                    <div class="form-group">
-                        <label>ご住所 <span class="required-mark">必須</span></label>
-                        <input type="text" id="address" required placeholder="例：千葉県八千代市勝田台1-1-1">
-                    </div>
-                    <div class="form-group">
-                        <label>メールアドレス <span class="required-mark">必須</span></label>
-                        <input type="email" id="email" required placeholder="example@email.com">
-                    </div>
-                    <div class="form-group">
-                        <label>電話番号 <span class="required-mark">必須</span></label>
-                        <input type="tel" id="phone" required placeholder="090-1234-5678">
-                    </div>
-                    <div class="form-group">
-                        <label>緊急連絡先（ご家族など） <span class="required-mark">必須</span></label>
-                        <input type="text" id="emergency" required placeholder="名前/続柄/電話番号">
-                    </div>
-                    <div class="form-group">
-                        <label>生年月日 <span class="required-mark">必須</span></label>
-                        <input type="text" id="birth" required placeholder="例：1990年1月1日">
-                    </div>
-                    <div class="form-group">
-                        <label>健康状態・アレルギー等（任意）</label>
-                        <textarea id="health" placeholder="特記事項があれば記入してください"></textarea>
-                    </div>
-                    <div class="form-group">
-                        <label>参加希望日 <span class="required-mark">必須</span></label>
-                        <input type="text" id="event-date" required placeholder="例：2026年3月21日">
-                    </div>
-                    <div class="form-group">
-                        <label>参加状況 <span class="required-mark">必須</span></label>
-                        <select id="status" required>
-                            <option value="">選択してください</option>
-                            <option value="参加">参加</option>
-                            <option value="不参加">不参加</option>
-                            <option value="未定">未定</option>
-                        </select>
-                    </div>
-                    <p style="color:#d32f2f; font-size:0.9rem; margin:1rem 0; text-align:center;">
-                        ※虚偽申告は即時参加禁止対象となります
-                    </p>
-                    <div class="agreement-checkbox">
-                        <input type="checkbox" id="agree-all" required>
-                        <label for="agree-all">
-                            私はチームマーメイドの<strong>利用規約</strong>、<strong>1日保険加入＆同意書</strong>、<strong>団体スポーツ保険加入同意書</strong>の内容を全て読み、理解し、同意します。<span class="required-check">【必須】</span>
-                        </label>
-                    </div>
-                    <div id="agree-error" class="error-message">
-                        ※規約・同意書への同意が必要です。チェックを入れてください。
-                    </div>
-                    <div class="simple-send-box">
-                        <button type="submit" class="simple-send-btn">
-                            <span>📧</span> 送信準備（メールアプリを開く）
-                        </button>
-                        <p class="simple-note">
-                            ※メールアプリが自動的に開きます。内容をご確認の上、送信してください。<br>
-                            <strong>【重要】送信後、自動返信メールが届きます。また、幹事もしくは副幹事から詳細に対しての返信が届きます。必ず返信をお願いします。返信がない場合は参加登録が完了しません。</strong><br>
-                            内容を変更した場合は、再度フォームから送信し直してください。
-                        </p>
-                    </div>
-                </form>
-                <div id="manualEmailArea" class="manual-email-area">
-                    <p style="font-weight:600; margin-bottom:0.5rem;">📋 メールアプリが自動的に開かない場合は、以下の内容をご利用ください</p>
-                    <p><strong>宛先:</strong> mermaidnomail1125@gmail.com (Bcc: zznjip@gmail.com)</p>
-                    <p><strong>件名:</strong> <span id="manualSubject"></span></p>
-                    <textarea id="manualBody" rows="8" readonly></textarea>
-                    <button class="copy-btn" onclick="copyManualBody()">内容をコピー</button>
-                    <p style="font-size:0.85rem; margin-top:0.5rem; color:#d32f2f;">
-                        ※内容を変更せずに、そのままメールアプリで送信してください。<br>
-                        変更した場合は、再度フォームから送信し直してください。<br>
-                        <strong>【重要】送信後、自動返信メールが届きます。また、幹事もしくは副幹事から詳細に対しての返信が届きます。必ず返信をお願いします。返信がない場合は参加登録が完了しません。</strong>
-                    </p>
-                </div>
-            </div>
+                <div class="btn-group">
 
-            <!-- ギャラリー -->
-            <section id="gallery" class="animate-on-scroll">
-                <h2>ギャラリー</h2>
-                <div class="gallery" id="gallery-grid"></div>
-            </section>
-
-            <!-- イベント -->
-            <section id="events" class="animate-on-scroll">
-                <h2>イベント情報</h2>
-                <div id="event-list"></div>
-                <div class="archive-toggle" onclick="document.getElementById('archive-container').classList.toggle('show')">
-                    過去の練習会アーカイブを見る（クリックで開閉）
-                </div>
-                <div id="archive-container">
-                    <div id="past-events"></div>
-                </div>
-            </section>
-
-            <!-- 連絡先 -->
-            <section id="contact" class="animate-on-scroll">
-                <h2>連絡先</h2>
-                <p>Email: <a href="mailto:mermaidnomail1125@gmail.com">mermaidnomail1125@gmail.com</a></p>
-                <h2>問い合わせフォーム</h2>
-                <form class="contact-form" id="contact-form" onsubmit="return false;">
-                    <input type="text" name="name" id="contact-name" placeholder="お名前" required>
-                    <input type="email" name="email" id="contact-email" placeholder="メールアドレス" required>
-                    <textarea name="message" id="contact-message" placeholder="メッセージ" required></textarea>
-                    <button type="button" onclick="sendContactMail()">送信</button>
-                </form>
-                <div id="contact-error" style="color: #d32f2f; font-size:0.9rem; margin-top:0.5rem; display:none;"></div>
-                <div class="contact-note">
-                    もしメールアプリが開かない場合は、<a href="mailto:mermaidnomail1125@gmail.com">mermaidnomail1125@gmail.com</a> まで直接ご連絡ください。
-                </div>
-                <div class="qr-code">
-                    <img src="https://api.qrserver.com/v1/create-qr-code/?data=https://fri3789.github.io/marmaid/&size=150x150" alt="サイトQRコード">
-                    <p>サイトにアクセス</p>
-                </div>
-            </section>
-
-            <!-- 利用規約（全文） -->
-            <section id="terms" class="animate-on-scroll terms">
-                <h2>チームマーメイド利用規約</h2>
-                <p>制定日: 2026年04月01日（適宜改訂あり）</p>
-                <div class="important-rule">
-                    <p>⚠️ 本規約は法的拘束力を持ち、全項目に従うものとする</p>
-                </div>
-                <div class="notice-box">
-                    <p>📌 参加にはフォームからの事前登録が必須です</p>
-                    <p>📌 会場借用のため、住所・氏名の正確な提供が義務付けられます</p>
-                    <p>📌 フォーム送信後、自動返信メールが届きます。また、幹事もしくは副幹事から詳細に対しての返信が届きます。必ず返信をお願いします。返信がない場合は参加登録が完了しません。</p>
-                </div>
-                <div style="text-align:center;margin:2rem 0;padding:1.5rem;background:#fff;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);">
-                    <p style="margin-bottom:1rem;font-weight:600;color:#1e40af;">活動参加には以下の同意書への同意が必要です</p>
-                    <button onclick="showAgreementPage()" style="display:inline-flex;align-items:center;gap:0.5rem;padding:1rem 2rem;background:linear-gradient(135deg,#007aff,#5856d6);color:white;border:none;border-radius:10px;font-weight:600;cursor:pointer;font-size:1rem;min-height:48px;touch-action:manipulation;">
-                        <span>規約と同意書を確認</span><span>→</span>
+                    <button class="doc-btn view" data-type="terms">
+                        <span>規約を確認</span>
+                        <span>→</span>
                     </button>
-                </div>
-                <h3>第1条（目的）</h3>
-                <p>障がい者と健常者がソフトバレーを通じて心身を健康にし、相互理解と地域貢献を目指す。障がい者スポーツの普及を推進することを目的とする。</p>
-                <h3>第2条（チーム概要）</h3>
-                <ol>
-                    <li>名称: マーメイド</li>
-                    <li>設立: 2025年1月12日</li>
-                    <li>活動拠点: 千葉県内（詳細住所はフォーム登録者にのみ通知）</li>
-                    <li>競技種目: ソフトバレーボール（男女混合）</li>
-                </ol>
-                <h3>第3条（会員資格）</h3>
-                <h4>1. 加入条件（全項目必須）:</h4>
-                <ul>
-                    <li>18歳以下の場合は、親もしくは責任を持てる親族と同伴とし、同伴者も別途フォームにて登録する必要があります。</li>
-                    <li>ソフトバレーを楽しむ意欲とチーム目的への賛同。</li>
-                    <li><strong>本規約に同意し、フォームによる事前登録を行っていること（未登録者の参加は一切認めない）。</strong></li>
-                    <li><strong>日本語での円滑なコミュニケーションが可能であること（安全確保のため）。</strong></li>
-                    <li><strong>本名・現住所・緊急連絡先の正確な情報を提供できること。虚偽申告は即時参加禁止とする。</strong></li>
-                </ul>
-                <h4>2. 入会手続き:</h4>
-                <ul>
-                    <li>代表者に申告し、健康・障がい情報を正確に提供すること。</li>
-                    <li><strong>フォームに必要事項を入力し送信すること。</strong></li>
-                    <li><strong>フォーム送信後、自動返信メールが届きます。その返信メールに対して「参加同意」の旨を必ずご返信ください。返信がない場合、参加同意とみなされず、登録は完了しません。</strong></li>
-                    <li>初回参加時、本人確認書類（運転免許証・マイナンバーカード等）の提示を求める場合がある。</li>
-                </ul>
-                <h4>3. 退会:</h4>
-                <ul>
-                    <li>代表者に通知。規約違反時は退会手続きが制限される場合あり。</li>
-                </ul>
-                <h3>第4条（活動内容と会場情報の管理）</h3>
-                <h4>1. 練習:</h4>
-                <ul>
-                    <li>日程: 随時決定（メールにて通知）</li>
-                    <li>場所: 随時決定。会場の詳細住所はフォーム登録者にのみ通知する。</li>
-                    <li><strong>【厳守】会場住所の無断公開・SNS投稿を固く禁じる。違反した場合は即時参加禁止とする。</strong></li>
-                    <li>内容: 基本練習、試合形式、障がい調整</li>
-                </ul>
-                <h4>2. 試合: 未定</h4>
-                <h3>第5条（会費）</h3>
-                <h4>1. 会費:</h4>
-                <ul>
-                    <li>1回400円（変動あり）。施設利用料の変動に応じて変更する場合あり。</li>
-                    <li>入館時現金支払い。お釣りのないよう準備すること。</li>
-                </ul>
-                <h4>2. 使途:</h4>
-                <ul>
-                    <li>施設使用料、備品購入など</li>
-                </ul>
-                <h4>3. 遅延対応:</h4>
-                <ul>
-                    <li>未納時は参加不可。2回以上の未納で参加禁止対象とする。</li>
-                </ul>
-                <h3>第6条（組織と役割）</h3>
-                <h4>1. 運営体制:</h4>
-                <ul>
-                    <li>幹事、副幹事（財務・情報発信）</li>
-                </ul>
-                <h4>2. 連絡体制:</h4>
-                <ul>
-                    <li><strong>メールを公式連絡手段とする。</strong></li>
-                    <li>電話は補助的手段とする。</li>
-                    <li>障がいに配慮した連絡</li>
-                </ul>
-                <h3>第7条（ルールとマナー）</h3>
-                <h4>1. 練習ルール:</h4>
-                <ul>
-                    <li>出席確認、遅刻・欠席連絡は必須。</li>
-                    <li>施設ルール厳守。</li>
-                    <li>障がいに配慮した行動。差別的言動は即時参加禁止対象。</li>
-                </ul>
-                <h4>2. 禁止事項:</h4>
-                <ul>
-                    <li>暴力、暴言、ハラスメント行為</li>
-                    <li>飲酒、喫煙（施設内全面禁煙）</li>
-                    <li><strong>フォーム未登録での会場参加</strong></li>
-                    <li><strong>会場住所の無断公開</strong></li>
-                    <li><strong>虚偽の申告（住所・氏名・健康状態等）</strong></li>
-                </ul>
-                <h3>第8条（安全と健康管理）</h3>
-                <h4>1. 健康管理:</h4>
-                <ul>
-                    <li><strong>健康・障がい情報を正確に提供すること。虚偽申告による事故は全責任を負う。</strong></li>
-                    <li>体調不良時は参加控え。</li>
-                </ul>
-                <h4>2. 保険: 各自加入推奨</h4>
-                <h4>3. 怪我対応:</h4>
-                <ul>
-                    <li>119番通報、応急処置を行う。</li>
-                </ul>
-                <h3>第9条（大会参加）</h3>
-                <h4>1. 参加資格:</h4>
-                <ul>
-                    <li>大会ルールに従うこと。</li>
-                </ul>
-                <h4>2. 費用:</h4>
-                <ul>
-                    <li>1大会800円（事前徴収）</li>
-                </ul>
-                <h3>第10条（規約違反と処分）</h3>
-                <h4>1. 違反行為（即時参加禁止対象）:</h4>
-                <ul>
-                    <li>会費未納が2回以上</li>
-                    <li>マナー違反（他の参加者への迷惑行為）</li>
-                    <li><strong>フォーム未登録での参加試み</strong></li>
-                    <li><strong>会場住所の無断公開</strong></li>
-                    <li><strong>虚偽申告（住所・氏名・健康状態等）</strong></li>
-                </ul>
-                <h4>2. 懲戒:</h4>
-                <ul>
-                    <li>警告、停止、除名。除名の場合は即時効力を持つ。</li>
-                </ul>
-                <h3>第11条（個人情報保護と管理）</h3>
-                <h4>1. 情報管理:</h4>
-                <ul>
-                    <li>幹事・副幹事が管理。情報の取り扱いは細心の注意を払う。</li>
-                    <li>運営目的以外使用禁止。</li>
-                </ul>
-                <h4>2. 情報提供義務:</h4>
-                <ul>
-                    <li><strong>会場借用のため、参加者は正確な住所・氏名・連絡先を提供する義務を負う。</strong></li>
-                    <li><strong>提供された情報に虚偽があった場合、即時参加禁止とする。</strong></li>
-                </ul>
-                <h4>3. 住所変更の届出義務:</h4>
-                <ul>
-                    <li>住所に変更があった場合は、1週間以内に幹事または副幹事にメールで報告すること。</li>
-                </ul>
-                <h3>第12条（フォーム登録義務）</h3>
-                <h4>1. フォーム必須条項:</h4>
-                <ul>
-                    <li><strong>本チームの全ての活動参加者は、所定のフォームに必要情報を入力し送信していなければならない。</strong></li>
-                    <li><strong>フォーム未登録者の会場参加は一切認めない。</strong></li>
-                    <li><strong>見学希望者も事前にフォーム登録が必要。</strong></li>
-                </ul>
-                <h3>第13条（住所提供義務）</h3>
-                <h4>1. 住所提供の義務:</h4>
-                <ul>
-                    <li><strong>会場借用の法的要件のため、参加者は現住所を正確に提供しなければならない。</strong></li>
-                    <li><strong>提供された住所は会場借用申請および緊急時連絡のみに使用する。</strong></li>
-                </ul>
-                <h4>2. 虚偽申告の罰則:</h4>
-                <ul>
-                    <li><strong>住所・氏名に虚偽があった場合は、即時参加禁止とする。</strong></li>
-                </ul>
-                <h3>附則</h3>
-                <ol>
-                    <li>施行: 2025年6月17日</li>
-                </ol>
-                <div class="important-rule">
-                    <p>私は上記規約の全項目を理解し、真実の情報を提供することを誓約します</p>
-                </div>
-            </section>
-        </section>
-    </main>
 
-    <!-- 規約ページ -->
-    <div id="agreement-page" style="display: none;">
-        <div class="agreement-header">
-            <h1 style="color:white;font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem;">規約と同意書</h1>
-            <p style="color:rgba(255,255,255,0.9);font-size:1.2rem;">チームマーメイドの活動参加に必要な書類を確認ください</p>
-        </div>
-        <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
-            <div class="agreement-notice">
-                <p style="display:flex;align-items:center;justify-content:center;gap:1rem;margin:0;">
-                    <span style="font-size:1.5rem;">📋</span>
-                    <span>参加にはフォーム登録が必須です（住所申告必須）</span>
+                    <button class="doc-btn pdf" data-type="terms">
+                        <span>PDFで保存</span>
+                        <span>↓</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="doc-card">
+
+                <div class="doc-icon">📄</div>
+
+                <h3>1日保険加入書</h3>
+
+                <p>
+                    当日保険に加入するための同意書です。
                 </p>
-                <p style="margin-top:0.5rem;font-size:0.9rem;">⚠️ フォーム送信後、必ず返信メールに「参加同意」のご返信が必要です。</p>
-            </div>
-            <div class="pdf-loading" id="pdf-loading">
-                <div class="loading-spinner"></div>
-                <p>PDFを準備中...</p>
-            </div>
-            <div class="doc-grid">
-                <div class="doc-card">
-                    <div class="doc-icon">📋</div>
-                    <h3>利用規約</h3>
-                    <p>チームマーメイドの活動に参加する際のルールと規約です。</p>
-                    <div class="btn-group">
-                        <button class="doc-btn view" data-type="terms"><span>規約を確認</span><span>→</span></button>
-                        <button class="doc-btn pdf" data-type="terms"><span>PDFで保存</span><span>↓</span></button>
-                    </div>
+
+                <div class="btn-group">
+
+                    <button class="doc-btn view" data-type="insurance">
+                        <span>同意書を確認</span>
+                        <span>→</span>
+                    </button>
+
+                    <button class="doc-btn pdf" data-type="insurance">
+                        <span>PDFで保存</span>
+                        <span>↓</span>
+                    </button>
+
                 </div>
-                <div class="doc-card">
-                    <div class="doc-icon">📄</div>
-                    <h3>1日保険加入書</h3>
-                    <p>当日保険に加入するための同意書です。</p>
-                    <div class="btn-group">
-                        <button class="doc-btn view" data-type="insurance"><span>同意書を確認</span><span>→</span></button>
-                        <button class="doc-btn pdf" data-type="insurance"><span>PDFで保存</span><span>↓</span></button>
-                    </div>
+
+            </div>
+
+
+            <div class="doc-card">
+
+                <div class="doc-icon">✍️</div>
+
+                <h3>スポーツ保険同意書</h3>
+
+                <p>
+                    団体スポーツ保険に加入するための書類です。
+                </p>
+
+                <div class="btn-group">
+
+                    <button class="doc-btn view" data-type="sports">
+                        <span>同意書を確認</span>
+                        <span>→</span>
+                    </button>
+
+                    <button class="doc-btn pdf" data-type="sports">
+                        <span>PDFで保存</span>
+                        <span>↓</span>
+                    </button>
+
                 </div>
-                <div class="doc-card">
-                    <div class="doc-icon">✍️</div>
-                    <h3>スポーツ保険同意書</h3>
-                    <p>団体スポーツ保険に加入するための書類です。</p>
-                    <div class="btn-group">
-                        <button class="doc-btn view" data-type="sports"><span>同意書を確認</span><span>→</span></button>
-                        <button class="doc-btn pdf" data-type="sports"><span>PDFで保存</span><span>↓</span></button>
-                    </div>
-                </div>
+
             </div>
-            <div style="text-align:center;">
-                <a href="#" class="back-to-home" onclick="showHome(); return false;">
-                    <span>←</span><span>メインページに戻る</span>
-                </a>
-            </div>
+
         </div>
+
+        <div style="text-align:center;">
+
+            <a href="#"
+               class="back-to-home"
+               onclick="showHome(); return false;">
+
+                <span>←</span>
+                <span>メインページに戻る</span>
+
+            </a>
+
+        </div>
+
     </div>
 
-    <!-- PDF表示 -->
-    <div class="pdf-container" id="pdf-container">
-        <div class="pdf-toolbar">
-            <h3 id="pdf-title"></h3>
-            <div class="pdf-actions">
-                <button class="pdf-action-btn download" onclick="downloadPDF()"><span>⬇️</span><span>PDF保存</span></button>
-                <button class="pdf-action-btn print" onclick="printPDF()"><span>🖨️</span><span>印刷</span></button>
-                <button class="pdf-action-btn close-pdf" onclick="closePDF()"><span>✕</span><span>閉じる</span></button>
+</div>
+
+
+<div class="pdf-container" id="pdf-container">
+
+    <div class="pdf-toolbar">
+
+        <h3 id="pdf-title"></h3>
+
+        <div class="pdf-actions">
+
+            <button class="pdf-action-btn download" onclick="downloadPDF()">
+                <span>⬇️</span>
+                <span>PDF保存</span>
+            </button>
+
+            <button class="pdf-action-btn print" onclick="printPDF()">
+                <span>🖨️</span>
+                <span>印刷</span>
+            </button>
+
+            <button class="pdf-action-btn close-pdf" onclick="closePDF()">
+                <span>✕</span>
+                <span>閉じる</span>
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="mobile-pdf-actions" id="mobile-pdf-actions">
+
+        <button class="pdf-action-btn download" onclick="downloadPDF()">
+            <span>⬇️</span>
+            <span>PDF保存</span>
+        </button>
+
+        <button class="pdf-action-btn print" onclick="printPDF()">
+            <span>🖨️</span>
+            <span>印刷</span>
+        </button>
+
+        <button class="pdf-action-btn close-pdf" onclick="closePDF()">
+            <span>✕</span>
+            <span>閉じる</span>
+        </button>
+
+    </div>
+
+    <div class="pdf-content" id="pdf-content"></div>
+
+</div>
+
+
+<div id="lightbox"
+     class="lightbox"
+     onclick="closeLightbox()">
+
+    <span class="lightbox-close"
+          onclick="closeLightbox(event)">
+        &times;
+    </span>
+
+    <span class="lightbox-prev"
+          onclick="prevImage(event)">
+        &#10094;
+    </span>
+
+    <span class="lightbox-next"
+          onclick="nextImage(event)">
+        &#10095;
+    </span>
+
+    <div class="lightbox-content"
+         onclick="event.stopPropagation()">
+
+        <img id="lightbox-img"
+             src=""
+             alt="">
+
+        <div class="lightbox-counter"
+             id="lightbox-counter"></div>
+
+    </div>
+
+</div>
+
+
+<div class="modal" id="status-modal">
+
+    <div class="modal-content">
+
+        <span class="modal-close"
+              onclick="closeModal('status')">
+            &times;
+        </span>
+
+        <h3 id="status-title">
+            練習会参加状況を選択
+        </h3>
+
+        <button class="status-btn" data-status="参加">参加</button>
+        <button class="status-btn" data-status="不参加">不参加</button>
+        <button class="status-btn" data-status="未定">未定</button>
+
+    </div>
+
+</div>
+
+
+<div class="modal" id="form-modal">
+
+    <div class="modal-content">
+
+        <span class="modal-close"
+              onclick="closeModal('form')">
+            &times;
+        </span>
+
+        <h3 id="form-title">
+            練習会登録情報入力
+        </h3>
+
+        <form id="register-form" class="event-form">
+
+            <div>
+                <label for="modal-name">名前:</label>
+                <input type="text" id="modal-name" required>
             </div>
-        </div>
-        <div class="mobile-pdf-actions" id="mobile-pdf-actions">
-            <button class="pdf-action-btn download" onclick="downloadPDF()"><span>⬇️</span><span>PDF保存</span></button>
-            <button class="pdf-action-btn print" onclick="printPDF()"><span>🖨️</span><span>印刷</span></button>
-            <button class="pdf-action-btn close-pdf" onclick="closePDF()"><span>✕</span><span>閉じる</span></button>
-        </div>
-        <div class="pdf-content" id="pdf-content"></div>
-    </div>
 
-    <!-- ライトボックス -->
-    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
-        <span class="lightbox-prev" onclick="prevImage(event)">&#10094;</span>
-        <span class="lightbox-next" onclick="nextImage(event)">&#10095;</span>
-        <div class="lightbox-content" onclick="event.stopPropagation()">
-            <img id="lightbox-img" src="" alt="">
-            <div class="lightbox-counter" id="lightbox-counter"></div>
-        </div>
-    </div>
-
-    <!-- モーダル -->
-    <div class="modal" id="status-modal">
-        <div class="modal-content">
-            <span class="modal-close" onclick="closeModal('status')">&times;</span>
-            <h3 id="status-title">練習会参加状況を選択</h3>
-            <button class="status-btn" data-status="参加">参加</button>
-            <button class="status-btn" data-status="不参加">不参加</button>
-            <button class="status-btn" data-status="未定">未定</button>
-        </div>
-    </div>
-
-    <div class="modal" id="form-modal">
-        <div class="modal-content">
-            <span class="modal-close" onclick="closeModal('form')">&times;</span>
-            <h3 id="form-title">練習会登録情報入力</h3>
-            <form id="register-form" class="event-form">
-                <div><label for="modal-name">名前:</label><input type="text" id="modal-name" required></div>
-                <div><label for="modal-address">住所:</label><input type="text" id="modal-address" required placeholder="例：千葉県八千代市勝田台1-1-1"></div>
-                <div><label for="modal-email">メールアドレス:</label><input type="email" id="modal-email" required></div>
-                <div><label for="modal-phone">電話番号:</label><input type="tel" id="modal-phone" required></div>
-                <div><label for="modal-emergency">緊急連絡先:</label><input type="text" id="modal-emergency" required placeholder="家族・親族の名前/続柄/電話番号"></div>
-                <div><label for="modal-birth">生年月日:</label><input type="text" id="modal-birth" required placeholder="例：1990年1月1日"></div>
-                <input type="hidden" id="modal-status">
-                <input type="hidden" id="modal-event-date">
-                <p style="color:#d32f2f; font-size:0.9rem; margin:1rem 0;">※虚偽申告は即時参加禁止対象となります</p>
-                <div class="reply-required-note" style="margin:0.5rem 0;">
-                    <strong>⚠️ 重要：</strong>送信後、自動返信メールが届きます。必ず「参加同意」の返信をお願いします。
-                </div>
-                <button type="submit">送信</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- 規約モーダル -->
-    <div id="terms-modal-agreement" class="agreement-modal">
-        <div class="agreement-modal-content">
-            <div class="agreement-modal-header">
-                <h3>チームマーメイド利用規約</h3>
-                <button class="agreement-close-btn" data-close="terms">×</button>
+            <div>
+                <label for="modal-address">住所:</label>
+                <input type="text"
+                       id="modal-address"
+                       required
+                       placeholder="例：千葉県八千代市勝田台1-1-1">
             </div>
-            <div class="agreement-modal-body"></div>
-        </div>
+
+            <div>
+                <label for="modal-email">メールアドレス:</label>
+                <input type="email"
+                       id="modal-email"
+                       required>
+            </div>
+
+            <div>
+                <label for="modal-phone">電話番号:</label>
+                <input type="tel"
+                       id="modal-phone"
+                       required>
+            </div>
+
+            <div>
+                <label for="modal-emergency">緊急連絡先:</label>
+                <input type="text"
+                       id="modal-emergency"
+                       required
+                       placeholder="家族・親族の名前/続柄/電話番号">
+            </div>
+
+            <div>
+                <label for="modal-birth">生年月日:</label>
+                <input type="text"
+                       id="modal-birth"
+                       required
+                       placeholder="例：1990年1月1日">
+            </div>
+
+            <input type="hidden" id="modal-status">
+            <input type="hidden" id="modal-event-date">
+
+            <p style="color:#d32f2f;font-size:0.9rem;margin:1rem 0;">
+                ※重要事項について故意の虚偽申告が確認された場合、参加停止・除名等の対象となる場合があります
+            </p>
+
+            <div class="reply-required-note"
+                 style="margin:0.5rem 0;">
+
+                <strong>⚠️ 重要：</strong>
+                送信後、自動返信メールが届きます。
+                必ず「参加同意」の返信をお願いします。
+
+            </div>
+
+            <button type="submit">送信</button>
+
+        </form>
+
     </div>
 
-    <div id="insurance-modal-agreement" class="agreement-modal">
-        <div class="agreement-modal-content">
-            <div class="agreement-modal-header">
-                <h3>1日保険加入＆同意書</h3>
-                <button class="agreement-close-btn" data-close="insurance">×</button>
-            </div>
-            <div class="agreement-modal-body">
-                <p><strong>（チームマーメイド 当日その場で加入用）</strong></p>
-                <p>─── ここから下は当日その場でご記入ください ───</p>
-                <h4>基本情報</h4>
-                <p><strong>生年月日:</strong> 　　年　　月　　日</p>
-                <p><strong>氏名:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
-                <p><strong>住所:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
-                <p><strong>電話番号:</strong> ＿＿＿−＿＿＿＿−＿＿＿＿</p>
-                <h4>加入確認事項</h4>
-                <ul>
-                    <li>□ 今、スマホでURLにアクセスして「1日スポーツ保険」に加入手続きを完了した</li>
-                    <li>□ 重要事項説明書・約款を全て読み、内容を理解した</li>
-                    <li>□ 加入完了画面をスタッフに提示した</li>
-                </ul>
-                <p><strong>加入完了時刻:</strong> 年 月 日 時 分</p>
-                <h4>保険内容</h4>
-                <ul>
-                    <li>保険会社: アクサダイレクト損害保険株式会社</li>
-                    <li>商品名: 1日スポーツ保険「レクリエーションサポート」</li>
-                    <li>URL: https://www.axa-direct.co.jp/leisure/</li>
-                </ul>
-                <p><strong>署名:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
-                <p><strong>記入日:</strong> 2025年 月 日</p>
-            </div>
+</div>
+
+
+<div id="terms-modal-agreement"
+     class="agreement-modal">
+
+    <div class="agreement-modal-content">
+
+        <div class="agreement-modal-header">
+
+            <h3>チームマーメイド利用規約</h3>
+
+            <button class="agreement-close-btn"
+                    data-close="terms">
+                ×
+            </button>
+
         </div>
+
+        <div class="agreement-modal-body"></div>
+
     </div>
 
-    <div id="sports-modal-agreement" class="agreement-modal">
-        <div class="agreement-modal-content">
-            <div class="agreement-modal-header">
-                <h3>団体スポーツ保険加入同意書</h3>
-                <button class="agreement-close-btn" data-close="sports">×</button>
-            </div>
-            <div class="agreement-modal-body">
-                <p><strong>（チームマーメイド 団体スポーツ保険加入用）</strong></p>
-                <p>─── ここから下は当日その場でご記入ください ───</p>
-                <h4>参加者情報</h4>
-                <p><strong>生年月日:</strong> 　　年　　月　　日</p>
-                <p><strong>年齢:</strong> 　　歳</p>
-                <p><strong>氏名:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
-                <p><strong>住所:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
-                <p><strong>電話番号:</strong> ＿＿＿−＿＿＿＿−＿＿＿＿</p>
-                <h4>加入手続き確認</h4>
-                <ul>
-                    <li>□ 保険加入サイトにアクセスし、団体スポーツ保険の加入手続きを完了した</li>
-                    <li>□ 重要事項説明書・約款を全て読み、内容を理解した</li>
-                    <li>□ 加入完了画面をスタッフに提示した</li>
-                </ul>
-                <p><strong>加入完了時刻:</strong> 年 月 日 時 分</p>
-                <p><strong>署名:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
-                <p><strong>日付:</strong> 　　年　　月　　日</p>
-            </div>
+</div>
+
+
+<div id="insurance-modal-agreement"
+     class="agreement-modal">
+
+    <div class="agreement-modal-content">
+
+        <div class="agreement-modal-header">
+
+            <h3>1日保険加入＆同意書</h3>
+
+            <button class="agreement-close-btn"
+                    data-close="insurance">
+                ×
+            </button>
+
         </div>
+
+        <div class="agreement-modal-body">
+
+            <p><strong>（チームマーメイド 当日その場で加入用）</strong></p>
+
+            <p>─── ここから下は当日その場でご記入ください ───</p>
+
+            <h4>基本情報</h4>
+
+            <p><strong>生年月日:</strong> 　　年　　月　　日</p>
+
+            <p><strong>氏名:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
+
+            <p><strong>住所:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
+
+            <p><strong>電話番号:</strong> ＿＿＿−＿＿＿＿−＿＿＿＿</p>
+
+            <h4>加入確認事項</h4>
+
+            <ul>
+                <li>□ スマホ等で指定された保険加入手続きを完了した</li>
+                <li>□ 重要事項説明書・約款等を読み、内容を確認した</li>
+                <li>□ 必要に応じて加入完了画面をスタッフに提示した</li>
+            </ul>
+
+            <p><strong>加入完了時刻:</strong> 年 月 日 時 分</p>
+
+            <h4>保険内容</h4>
+
+            <p>
+                ※加入する保険商品、保険会社、補償内容等については、
+                実際に加入する際の保険会社の案内、重要事項説明書及び約款等を確認してください。
+            </p>
+
+            <p><strong>署名:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
+
+            <p><strong>記入日:</strong> 　　年　　月　　日</p>
+
+        </div>
+
     </div>
 
-    <footer>
-        <p>© 2026 チームマーメイド. Mayumi Huzimitu Kaito Saito YAMADA, All rights reserved.</p>
-    </footer>
+</div>
 
-    <script>
-        // ========== スプレッドシート設定 ==========
-        const SPREADSHEET_ID = '1GZFw_bDHW-0S3210Nu5KsFZZIR1n4489tGrmm_gIcoA';
 
-        const fallbackEvents = [
-            { date: '2025-10-04', display: '10/04', venue: '勝田台中央小体育館', time: '13:00～15:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day.jpg', notes: '' },
-            { date: '2025-10-18', display: '10/18', venue: '勝田台中央小体育館', time: '13:00～15:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day10_18.jpg', notes: '' },
-            { date: '2025-11-08', display: '11/08', venue: '勝田台中央小体育館', time: '13:00～15:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day11_08.jpg', notes: '' },
-            { date: '2025-11-22', display: '11/22', venue: '勝田台中央小体育館', time: '13:00～15:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day11_22.jpg', notes: '' },
-            { date: '2025-12-13', display: '12/13', venue: '勝田台小体育館', time: '15:00～17:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day12_13.jpg', notes: '' },
-            { date: '2025-12-20', display: '12/20', venue: 'ふれあいプラザ', time: '18:00～21:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day12_20.jpg', notes: '' },
-            { date: '2026-01-10', display: '1/10', venue: '勝田台中央小体育館', time: '15:00～17:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day1_10.jpg', notes: '' },
-            { date: '2026-01-17', display: '1/17', venue: 'ふれあいプラザ', time: '18:00～21:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day1_17.jpg', notes: '' },
-            { date: '2026-01-24', display: '1/24', venue: '勝田台小体育館', time: '15:00～17:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day1_24.jpg', notes: '' },
-            { date: '2026-02-21', display: '2/21', venue: '勝田台小体育館', time: '13:00～17:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day2_21.jpg', notes: '' },
-            { date: '2026-02-28', display: '2/28', venue: 'ふれあいプラザ', time: '13:00～17:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day2_28.jpg', notes: '' },
-            { date: '2026-03-14', display: '03/14', venue: 'ふれあいプラザ', time: '13:00～17:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day03_14.jpg', notes: '' },
-            { date: '2026-03-21', display: '3/21', venue: '勝田台小体育館', time: '13:00～17:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day3_21.jpg', notes: '' },
-            { date: '2026-04-18', display: '4/18', venue: '勝田台小体育館', time: '13:00～15:00', img: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day4_18.jpg', notes: '体験会同時開催' }
-        ];
+<div id="sports-modal-agreement"
+     class="agreement-modal">
 
-        function escapeForJs(str) {
-            if (!str) return '';
-            return str.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    <div class="agreement-modal-content">
+
+        <div class="agreement-modal-header">
+
+            <h3>団体スポーツ保険加入同意書</h3>
+
+            <button class="agreement-close-btn"
+                    data-close="sports">
+                ×
+            </button>
+
+        </div>
+
+        <div class="agreement-modal-body">
+
+            <p><strong>（チームマーメイド 団体スポーツ保険加入用）</strong></p>
+
+            <p>─── ここから下は当日その場でご記入ください ───</p>
+
+            <h4>参加者情報</h4>
+
+            <p><strong>生年月日:</strong> 　　年　　月　　日</p>
+
+            <p><strong>年齢:</strong> 　　歳</p>
+
+            <p><strong>氏名:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
+
+            <p><strong>住所:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
+
+            <p><strong>電話番号:</strong> ＿＿＿−＿＿＿＿−＿＿＿＿</p>
+
+            <h4>加入手続き確認</h4>
+
+            <ul>
+                <li>□ 指定された保険加入手続きを完了した</li>
+                <li>□ 重要事項説明書・約款等を読み、内容を確認した</li>
+                <li>□ 必要に応じて加入状況をスタッフに提示した</li>
+            </ul>
+
+            <p><strong>加入完了時刻:</strong> 年 月 日 時 分</p>
+
+            <p><strong>署名:</strong> ＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p>
+
+            <p><strong>日付:</strong> 　　年　　月　　日</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<footer>
+    <p>
+        © 2026 チームマーメイド.
+        Mayumi Huzimitu Kaito Saito YAMADA,
+        All rights reserved.
+    </p>
+</footer>
+
+
+<script>
+
+    const SPREADSHEET_ID =
+        '1GZFw_bDHW-0S3210Nu5KsFZZIR1n4489tGrmm_gIcoA';
+
+    const fallbackEvents = [
+
+        {
+            date:'2025-10-04',
+            display:'10/04',
+            venue:'勝田台中央小体育館',
+            time:'13:00～15:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day.jpg',
+            notes:''
+        },
+
+        {
+            date:'2025-10-18',
+            display:'10/18',
+            venue:'勝田台中央小体育館',
+            time:'13:00～15:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day10_18.jpg',
+            notes:''
+        },
+
+        {
+            date:'2025-11-08',
+            display:'11/08',
+            venue:'勝田台中央小体育館',
+            time:'13:00～15:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day11_08.jpg',
+            notes:''
+        },
+
+        {
+            date:'2025-11-22',
+            display:'11/22',
+            venue:'勝田台中央小体育館',
+            time:'13:00～15:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day11_22.jpg',
+            notes:''
+        },
+
+        {
+            date:'2025-12-13',
+            display:'12/13',
+            venue:'勝田台小体育館',
+            time:'15:00～17:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day12_13.jpg',
+            notes:''
+        },
+
+        {
+            date:'2025-12-20',
+            display:'12/20',
+            venue:'ふれあいプラザ',
+            time:'18:00～21:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day12_20.jpg',
+            notes:''
+        },
+
+        {
+            date:'2026-01-10',
+            display:'1/10',
+            venue:'勝田台中央小体育館',
+            time:'15:00～17:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day1_10.jpg',
+            notes:''
+        },
+
+        {
+            date:'2026-01-17',
+            display:'1/17',
+            venue:'ふれあいプラザ',
+            time:'18:00～21:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day1_17.jpg',
+            notes:''
+        },
+
+        {
+            date:'2026-01-24',
+            display:'1/24',
+            venue:'勝田台小体育館',
+            time:'15:00～17:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day1_24.jpg',
+            notes:''
+        },
+
+        {
+            date:'2026-02-21',
+            display:'2/21',
+            venue:'勝田台小体育館',
+            time:'13:00～17:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day2_21.jpg',
+            notes:''
+        },
+
+        {
+            date:'2026-02-28',
+            display:'2/28',
+            venue:'ふれあいプラザ',
+            time:'13:00～17:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day2_28.jpg',
+            notes:''
+        },
+
+        {
+            date:'2026-03-14',
+            display:'03/14',
+            venue:'ふれあいプラザ',
+            time:'13:00～17:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day03_14.jpg',
+            notes:''
+        },
+
+        {
+            date:'2026-03-21',
+            display:'3/21',
+            venue:'勝田台小体育館',
+            time:'13:00～17:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day3_21.jpg',
+            notes:''
+        },
+
+        {
+            date:'2026-04-18',
+            display:'4/18',
+            venue:'勝田台小体育館',
+            time:'13:00～15:00',
+            img:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/day4_18.jpg',
+            notes:'体験会同時開催'
         }
 
-        async function loadEvents() {
-            try {
-                const url = `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:csv`;
-                const res = await fetch(url);
-                if (!res.ok) throw new Error(`HTTP ${res.status}`);
-                const csvText = await res.text();
-                const lines = csvText.trim().split('\n');
-                if (lines.length < 2) throw new Error('データがありません');
-                const headers = lines[0].split(',').map(h => h.replace(/^"|"$/g, ''));
-                const events = lines.slice(1).map(line => {
-                    const values = [];
-                    let inQuote = false, current = '';
-                    for (let ch of line) {
-                        if (ch === '"') inQuote = !inQuote;
-                        else if (ch === ',' && !inQuote) { values.push(current); current = ''; }
-                        else current += ch;
-                    }
-                    values.push(current);
-                    const ev = {};
-                    headers.forEach((h, idx) => { ev[h] = values[idx] ? values[idx].replace(/^"|"$/g, '').trim() : ''; });
-                    return ev;
-                });
-                if (events.length === 0) throw new Error('イベントが0件');
-                renderEvents(events);
-            } catch (err) {
-                console.warn('スプレッドシート読み込み失敗、フォールバック使用:', err);
-                renderEvents(fallbackEvents);
-                const eventSection = document.getElementById('events');
-                if (eventSection && !document.getElementById('fallback-notice')) {
-                    const notice = document.createElement('p');
-                    notice.id = 'fallback-notice';
-                    notice.style.cssText = 'color:orange; margin-bottom:1rem;';
-                    notice.textContent = '※ 現在イベント情報はバックアップデータを表示しています。';
-                    eventSection.insertBefore(notice, eventSection.firstChild);
-                }
+    ];
+
+
+    function escapeForJs(str) {
+
+        if (!str) return '';
+
+        return str
+            .replace(/\\/g,'\\\\')
+            .replace(/'/g,"\\'");
+
+    }
+
+
+    async function loadEvents() {
+
+        try {
+
+            const url =
+                `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:csv`;
+
+            const res =
+                await fetch(url);
+
+            if (!res.ok) {
+                throw new Error(`HTTP ${res.status}`);
             }
+
+            const csvText =
+                await res.text();
+
+            const lines =
+                csvText
+                    .trim()
+                    .split('\n');
+
+            if (lines.length < 2) {
+                throw new Error('データがありません');
+            }
+
+            const headers =
+                lines[0]
+                    .split(',')
+                    .map(
+                        h =>
+                            h.replace(/^"|"$/g,'')
+                    );
+
+            const events =
+                lines
+                    .slice(1)
+                    .map(
+                        line => {
+
+                            const values = [];
+
+                            let inQuote = false;
+                            let current = '';
+
+                            for (let ch of line) {
+
+                                if (ch === '"') {
+
+                                    inQuote = !inQuote;
+
+                                } else if (
+                                    ch === ',' &&
+                                    !inQuote
+                                ) {
+
+                                    values.push(current);
+
+                                    current = '';
+
+                                } else {
+
+                                    current += ch;
+
+                                }
+
+                            }
+
+                            values.push(current);
+
+                            const ev = {};
+
+                            headers.forEach(
+                                (h,idx) => {
+
+                                    ev[h] =
+                                        values[idx]
+                                            ? values[idx]
+                                                .replace(/^"|"$/g,'')
+                                                .trim()
+                                            : '';
+
+                                }
+                            );
+
+                            return ev;
+
+                        }
+                    );
+
+            if (events.length === 0) {
+                throw new Error('イベントが0件');
+            }
+
+            renderEvents(events);
+
+        } catch (err) {
+
+            console.warn(
+                'スプレッドシート読み込み失敗、フォールバック使用:',
+                err
+            );
+
+            renderEvents(fallbackEvents);
+
+            const eventSection =
+                document
+                    .getElementById('events');
+
+            if (
+                eventSection &&
+                !document.getElementById('fallback-notice')
+            ) {
+
+                const notice =
+                    document.createElement('p');
+
+                notice.id =
+                    'fallback-notice';
+
+                notice.style.cssText =
+                    'color:orange; margin-bottom:1rem;';
+
+                notice.textContent =
+                    '※ 現在イベント情報はバックアップデータを表示しています。';
+
+                eventSection.insertBefore(
+                    notice,
+                    eventSection.firstChild
+                );
+
+            }
+
         }
 
-        function renderEvents(events) {
-            const today = new Date();
-            today.setHours(0,0,0,0);
-            const mainList = document.getElementById('event-list');
-            const pastList = document.getElementById('past-events');
-            if (!mainList || !pastList) return;
+    }
 
-            events.sort((a,b) => new Date(a.date) - new Date(b.date));
-            mainList.innerHTML = '';
-            pastList.innerHTML = '';
 
-            events.forEach((ev, idx) => {
-                const eventDate = new Date(ev.date + 'T00:00:00+09:00');
-                const isPast = eventDate < today;
-                const nextEvent = events[idx+1];
-                const nextDisplay = nextEvent ? nextEvent.display : '未定';
+    function renderEvents(events) {
+
+        const today =
+            new Date();
+
+        today.setHours(0,0,0,0);
+
+        const mainList =
+            document.getElementById('event-list');
+
+        const pastList =
+            document.getElementById('past-events');
+
+        if (!mainList || !pastList) return;
+
+        events.sort(
+            (a,b) =>
+                new Date(a.date) -
+                new Date(b.date)
+        );
+
+        mainList.innerHTML = '';
+        pastList.innerHTML = '';
+
+        events.forEach(
+            (ev,idx) => {
+
+                const eventDate =
+                    new Date(
+                        ev.date +
+                        'T00:00:00+09:00'
+                    );
+
+                const isPast =
+                    eventDate < today;
+
+                const nextEvent =
+                    events[idx+1];
+
+                const nextDisplay =
+                    nextEvent
+                        ? nextEvent.display
+                        : '未定';
+
                 let nextPracticeText = '';
+
                 if (isPast) {
-                    nextPracticeText = nextEvent
-                        ? `${ev.display}に終了しました。次回は${nextDisplay}です。`
-                        : `${ev.display}に終了しました。`;
+
+                    nextPracticeText =
+                        nextEvent
+                            ? `${ev.display}に終了しました。次回は${nextDisplay}です。`
+                            : `${ev.display}に終了しました。`;
+
                 } else {
-                    nextPracticeText = nextEvent
-                        ? `${ev.display}に開催予定。次回は${nextDisplay}です。`
-                        : `${ev.display}に開催予定。`;
+
+                    nextPracticeText =
+                        nextEvent
+                            ? `${ev.display}に開催予定。次回は${nextDisplay}です。`
+                            : `${ev.display}に開催予定。`;
+
                 }
-                const notesHtml = ev.notes && ev.notes.trim() !== '' ? `<div class="event-notes">${ev.notes}</div>` : '';
-                const item = document.createElement('div');
-                item.className = `event-item ${isPast ? 'past' : ''}`;
-                
-                const hasValidImage = ev.img && ev.img.trim() !== '' && (ev.img.trim().startsWith('http://') || ev.img.trim().startsWith('https://'));
-                const safeDisplay = escapeForJs(ev.display);
-                
+
+                const notesHtml =
+                    ev.notes &&
+                    ev.notes.trim() !== ''
+                        ? `<div class="event-notes">${ev.notes}</div>`
+                        : '';
+
+                const item =
+                    document.createElement('div');
+
+                item.className =
+                    `event-item ${isPast ? 'past' : ''}`;
+
+                const hasValidImage =
+                    ev.img &&
+                    ev.img.trim() !== '' &&
+                    (
+                        ev.img.trim().startsWith('http://') ||
+                        ev.img.trim().startsWith('https://')
+                    );
+
+                const safeDisplay =
+                    escapeForJs(ev.display);
+
                 let mediaHtml = '';
+
                 if (hasValidImage) {
-                    mediaHtml = `<img src="${ev.img}" alt="${ev.display}練習会" loading="lazy"
-                                 ${isPast ? '' : `onclick="openStatus('${safeDisplay}')" style="cursor:pointer;"`}
-                                 onerror="handleImgError(this, '${safeDisplay}', ${isPast})">`;
+
+                    mediaHtml =
+                        `<img src="${ev.img}"
+                              alt="${ev.display}練習会"
+                              loading="lazy"
+                              ${isPast ? '' : `onclick="openStatus('${safeDisplay}')" style="cursor:pointer;"`}
+                              onerror="handleImgError(this,'${safeDisplay}',${isPast})">`;
+
                 } else {
-                    mediaHtml = isPast
-                        ? `<button class="event-button" disabled>（終了）</button>`
-                        : `<button class="event-button" onclick="openStatus('${safeDisplay}')">📝 参加申込</button>`;
+
+                    mediaHtml =
+                        isPast
+                            ? `<button class="event-button" disabled>（終了）</button>`
+                            : `<button class="event-button" onclick="openStatus('${safeDisplay}')">📝 参加申込</button>`;
+
                 }
-                
+
                 item.innerHTML = `
-                    <h3>${ev.display} バレーボール練習会${isPast ? ' <small style="color:#999;">（終了）</small>' : ''}</h3>
-                    <p><strong>開催時間→</strong> ${ev.time}</p>
-                    <p><strong>場所→</strong> ${ev.venue}</p>
-                    <p>${nextPracticeText}</p>
+
+                    <h3>
+                        ${ev.display} バレーボール練習会
+                        ${isPast ? ' <small style="color:#999;">（終了）</small>' : ''}
+                    </h3>
+
+                    <p>
+                        <strong>開催時間→</strong>
+                        ${ev.time}
+                    </p>
+
+                    <p>
+                        <strong>場所→</strong>
+                        ${ev.venue}
+                    </p>
+
+                    <p>
+                        ${nextPracticeText}
+                    </p>
+
                     ${notesHtml}
+
                     ${mediaHtml}
+
                 `;
-                if (isPast) pastList.appendChild(item);
-                else mainList.appendChild(item);
-            });
-        }
 
-        window.handleImgError = function(imgEl, display, isPast) {
-            const btn = document.createElement('button');
-            btn.className = 'event-button';
-            if (isPast) {
-                btn.disabled = true;
-                btn.textContent = '（終了）';
-            } else {
-                btn.textContent = '📝 参加申込';
-                btn.onclick = () => openStatus(display);
-            }
-            imgEl.parentNode.replaceChild(btn, imgEl);
-        };
+                if (isPast) {
 
-        const galleryImages = [
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250602_250925_1.jpg', caption: '練習風景①' },
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250602_250925_3.jpg', caption: '練習風景②' },
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250623_250925_12.jpg', caption: '練習風景③' },
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250623_250925_14.jpg', caption: '練習風景④' },
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_22.jpg', caption: '大会風景①' },
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_25.jpg', caption: '大会風景②' },
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_28.jpg', caption: '大会風景③' },
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_3.jpg', caption: '大会風景④' },
-            { src: 'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_5.jpg', caption: '大会風景⑤' }
-        ];
+                    pastList.appendChild(item);
 
-        function renderGallery() {
-            const gallery = document.getElementById('gallery-grid');
-            if (!gallery) return;
-            gallery.innerHTML = '';
-            galleryImages.forEach((img, index) => {
-                const item = document.createElement('div');
-                item.className = 'gallery-item';
-                item.setAttribute('data-index', index);
-                item.innerHTML = `<img src="${img.src}" alt="${img.caption}" loading="lazy" onerror="this.src='https://via.placeholder.com/300?text=画像エラー'"><div class="gallery-caption">${img.caption}</div>`;
-                item.addEventListener('click', () => openLightbox(index));
-                gallery.appendChild(item);
-            });
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-            }, { threshold: 0.1 });
-            document.querySelectorAll('.gallery-item').forEach(item => observer.observe(item));
-        }
+                } else {
 
-        let currentIndex = 0;
-        window.openLightbox = function(index) {
-            currentIndex = index;
-            const img = galleryImages[index];
-            document.getElementById('lightbox-img').src = img.src;
-            document.getElementById('lightbox-img').alt = img.caption;
-            updateCounter();
-            document.getElementById('lightbox').classList.add('active');
-        };
-        window.closeLightbox = function(e) { if (e) e.stopPropagation(); document.getElementById('lightbox').classList.remove('active'); };
-        window.prevImage = function(e) { e.stopPropagation(); currentIndex = (currentIndex - 1 + galleryImages.length) % galleryImages.length; const img = galleryImages[currentIndex]; document.getElementById('lightbox-img').src = img.src; document.getElementById('lightbox-img').alt = img.caption; updateCounter(); };
-        window.nextImage = function(e) { e.stopPropagation(); currentIndex = (currentIndex + 1) % galleryImages.length; const img = galleryImages[currentIndex]; document.getElementById('lightbox-img').src = img.src; document.getElementById('lightbox-img').alt = img.caption; updateCounter(); };
-        function updateCounter() { document.getElementById('lightbox-counter').textContent = `${currentIndex+1} / ${galleryImages.length}`; }
+                    mainList.appendChild(item);
 
-        window.showHome = function() {
-            var agreementPage = document.getElementById('agreement-page');
-            var mainContent = document.getElementById('main-content');
-            var pdfContainer = document.getElementById('pdf-container');
-            var mobilePdfActions = document.getElementById('mobile-pdf-actions');
-            if (agreementPage) agreementPage.style.display = 'none';
-            if (mainContent) mainContent.style.display = 'block';
-            if (pdfContainer) pdfContainer.classList.remove('active');
-            if (mobilePdfActions) mobilePdfActions.classList.remove('active');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        };
-        window.showSection = function(sectionId) {
-            showHome();
-            setTimeout(function() {
-                var section = document.getElementById(sectionId);
-                if (section) {
-                    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }
-            }, 100);
-        };
-        window.showAgreementPage = function() {
-            var mainContent = document.getElementById('main-content');
-            var agreementPage = document.getElementById('agreement-page');
-            if (mainContent) mainContent.style.display = 'none';
-            if (agreementPage) agreementPage.style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        };
-        function toggleNav() { document.getElementById('nav-menu').classList.toggle('active'); }
 
-        function validateEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-        function validatePhone(phone) { return /^[0-9\-+\s()]+$/.test(phone) && phone.replace(/\D/g, '').length >= 10; }
-        function validateBirth(birth) { return /^\d{4}年\d{1,2}月\d{1,2}日$/.test(birth) || /^\d{4}-\d{2}-\d{2}$/.test(birth); }
-
-        document.getElementById('participation-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            if (!document.getElementById('agree-all').checked) {
-                document.getElementById('agree-error').style.display = 'block';
-                return;
             }
-            document.getElementById('agree-error').style.display = 'none';
+        );
 
-            const name = document.getElementById('name').value.trim();
-            const address = document.getElementById('address').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const phone = document.getElementById('phone').value.trim();
-            const emergency = document.getElementById('emergency').value.trim();
-            const birth = document.getElementById('birth').value.trim();
-            const health = document.getElementById('health').value.trim() || '特記事項なし';
-            const eventDate = document.getElementById('event-date').value.trim();
-            const status = document.getElementById('status').value;
+    }
 
-            if (!name || !address || !email || !phone || !emergency || !birth || !eventDate || !status) {
-                alert('全ての必須項目を入力してください。'); return;
+
+    window.handleImgError =
+        function(
+            imgEl,
+            display,
+            isPast
+        ) {
+
+            const btn =
+                document.createElement('button');
+
+            btn.className =
+                'event-button';
+
+            if (isPast) {
+
+                btn.disabled = true;
+
+                btn.textContent =
+                    '（終了）';
+
+            } else {
+
+                btn.textContent =
+                    '📝 参加申込';
+
+                btn.onclick =
+                    () => openStatus(display);
+
             }
-            if (!validateEmail(email)) { alert('正しいメールアドレスを入力してください。'); return; }
-            if (!validatePhone(phone)) { alert('電話番号は10桁以上の数字、ハイフン、括弧のみ使用できます。'); return; }
-            if (!validateBirth(birth)) { alert('生年月日は「YYYY年MM月DD日」または「YYYY-MM-DD」形式で入力してください。'); return; }
 
-            const body = `【チームマーメイド参加申込】
+            imgEl.parentNode.replaceChild(
+                btn,
+                imgEl
+            );
+
+        };
+
+
+    const galleryImages = [
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250602_250925_1.jpg',
+            caption:'練習風景①'
+        },
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250602_250925_3.jpg',
+            caption:'練習風景②'
+        },
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250623_250925_12.jpg',
+            caption:'練習風景③'
+        },
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250623_250925_14.jpg',
+            caption:'練習風景④'
+        },
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_22.jpg',
+            caption:'大会風景①'
+        },
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_25.jpg',
+            caption:'大会風景②'
+        },
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_28.jpg',
+            caption:'大会風景③'
+        },
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_3.jpg',
+            caption:'大会風景④'
+        },
+
+        {
+            src:'https://raw.githubusercontent.com/fri3789/marmaid/main/images/LINE_ALBUM_20250906大会_250925_5.jpg',
+            caption:'大会風景⑤'
+        }
+
+    ];
+
+
+    function renderGallery() {
+
+        const gallery =
+            document.getElementById('gallery-grid');
+
+        if (!gallery) return;
+
+        gallery.innerHTML = '';
+
+        galleryImages.forEach(
+            (img,index) => {
+
+                const item =
+                    document.createElement('div');
+
+                item.className =
+                    'gallery-item';
+
+                item.setAttribute(
+                    'data-index',
+                    index
+                );
+
+                item.innerHTML = `
+
+                    <img
+                        src="${img.src}"
+                        alt="${img.caption}"
+                        loading="lazy"
+                        onerror="this.src='https://via.placeholder.com/300?text=画像エラー'">
+
+                    <div class="gallery-caption">
+                        ${img.caption}
+                    </div>
+
+                `;
+
+                item.addEventListener(
+                    'click',
+                    () => openLightbox(index)
+                );
+
+                gallery.appendChild(item);
+
+            }
+        );
+
+        const observer =
+            new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(
+                        entry => {
+
+                            if (entry.isIntersecting) {
+
+                                entry.target
+                                    .classList
+                                    .add('visible');
+
+                            }
+
+                        }
+                    );
+
+                },
+                {
+                    threshold:0.1
+                }
+            );
+
+        document
+            .querySelectorAll('.gallery-item')
+            .forEach(
+                item =>
+                    observer.observe(item)
+            );
+
+    }
+
+
+    let currentIndex = 0;
+
+
+    window.openLightbox =
+        function(index) {
+
+            currentIndex = index;
+
+            const img =
+                galleryImages[index];
+
+            document
+                .getElementById('lightbox-img')
+                .src =
+                img.src;
+
+            document
+                .getElementById('lightbox-img')
+                .alt =
+                img.caption;
+
+            updateCounter();
+
+            document
+                .getElementById('lightbox')
+                .classList
+                .add('active');
+
+        };
+
+
+    window.closeLightbox =
+        function(e) {
+
+            if (e) e.stopPropagation();
+
+            document
+                .getElementById('lightbox')
+                .classList
+                .remove('active');
+
+        };
+
+
+    window.prevImage =
+        function(e) {
+
+            e.stopPropagation();
+
+            currentIndex =
+                (
+                    currentIndex -
+                    1 +
+                    galleryImages.length
+                ) %
+                galleryImages.length;
+
+            const img =
+                galleryImages[currentIndex];
+
+            document
+                .getElementById('lightbox-img')
+                .src =
+                img.src;
+
+            document
+                .getElementById('lightbox-img')
+                .alt =
+                img.caption;
+
+            updateCounter();
+
+        };
+
+
+    window.nextImage =
+        function(e) {
+
+            e.stopPropagation();
+
+            currentIndex =
+                (
+                    currentIndex +
+                    1
+                ) %
+                galleryImages.length;
+
+            const img =
+                galleryImages[currentIndex];
+
+            document
+                .getElementById('lightbox-img')
+                .src =
+                img.src;
+
+            document
+                .getElementById('lightbox-img')
+                .alt =
+                img.caption;
+
+            updateCounter();
+
+        };
+
+
+    function updateCounter() {
+
+        document
+            .getElementById('lightbox-counter')
+            .textContent =
+            `${currentIndex+1} / ${galleryImages.length}`;
+
+    }
+
+
+    window.showHome =
+        function() {
+
+            var agreementPage =
+                document.getElementById('agreement-page');
+
+            var mainContent =
+                document.getElementById('main-content');
+
+            var pdfContainer =
+                document.getElementById('pdf-container');
+
+            var mobilePdfActions =
+                document.getElementById('mobile-pdf-actions');
+
+            if (agreementPage) {
+                agreementPage.style.display =
+                    'none';
+            }
+
+            if (mainContent) {
+                mainContent.style.display =
+                    'block';
+            }
+
+            if (pdfContainer) {
+                pdfContainer
+                    .classList
+                    .remove('active');
+            }
+
+            if (mobilePdfActions) {
+                mobilePdfActions
+                    .classList
+                    .remove('active');
+            }
+
+            window.scrollTo({
+                top:0,
+                behavior:'smooth'
+            });
+
+        };
+
+
+    window.showSection =
+        function(sectionId) {
+
+            showHome();
+
+            setTimeout(
+                function() {
+
+                    var section =
+                        document
+                            .getElementById(sectionId);
+
+                    if (section) {
+
+                        section.scrollIntoView({
+                            behavior:'smooth',
+                            block:'start'
+                        });
+
+                    }
+
+                },
+                100
+            );
+
+        };
+
+
+    window.showAgreementPage =
+        function() {
+
+            var mainContent =
+                document.getElementById('main-content');
+
+            var agreementPage =
+                document.getElementById('agreement-page');
+
+            if (mainContent) {
+                mainContent.style.display =
+                    'none';
+            }
+
+            if (agreementPage) {
+                agreementPage.style.display =
+                    'block';
+            }
+
+            window.scrollTo({
+                top:0,
+                behavior:'smooth'
+            });
+
+        };
+
+
+    function toggleNav() {
+
+        document
+            .getElementById('nav-menu')
+            .classList
+            .toggle('active');
+
+    }
+
+
+    function validateEmail(email) {
+
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+            .test(email);
+
+    }
+
+
+    function validatePhone(phone) {
+
+        return (
+            /^[0-9\-+\s()]+$/.test(phone) &&
+            phone
+                .replace(/\D/g,'')
+                .length >= 10
+        );
+
+    }
+
+
+    function validateBirth(birth) {
+
+        return (
+            /^\d{4}年\d{1,2}月\d{1,2}日$/
+                .test(birth) ||
+            /^\d{4}-\d{2}-\d{2}$/
+                .test(birth)
+        );
+
+    }
+
+
+    document
+        .getElementById('participation-form')
+        .addEventListener(
+            'submit',
+            function(e) {
+
+                e.preventDefault();
+
+                if (
+                    !document
+                        .getElementById('agree-all')
+                        .checked
+                ) {
+
+                    document
+                        .getElementById('agree-error')
+                        .style
+                        .display =
+                        'block';
+
+                    return;
+
+                }
+
+                document
+                    .getElementById('agree-error')
+                    .style
+                    .display =
+                    'none';
+
+                const name =
+                    document
+                        .getElementById('name')
+                        .value
+                        .trim();
+
+                const address =
+                    document
+                        .getElementById('address')
+                        .value
+                        .trim();
+
+                const email =
+                    document
+                        .getElementById('email')
+                        .value
+                        .trim();
+
+                const phone =
+                    document
+                        .getElementById('phone')
+                        .value
+                        .trim();
+
+                const emergency =
+                    document
+                        .getElementById('emergency')
+                        .value
+                        .trim();
+
+                const birth =
+                    document
+                        .getElementById('birth')
+                        .value
+                        .trim();
+
+                const health =
+                    document
+                        .getElementById('health')
+                        .value
+                        .trim() ||
+                    '特記事項なし';
+
+                const eventDate =
+                    document
+                        .getElementById('event-date')
+                        .value
+                        .trim();
+
+                const status =
+                    document
+                        .getElementById('status')
+                        .value;
+
+                if (
+                    !name ||
+                    !address ||
+                    !email ||
+                    !phone ||
+                    !emergency ||
+                    !birth ||
+                    !eventDate ||
+                    !status
+                ) {
+
+                    alert(
+                        '全ての必須項目を入力してください。'
+                    );
+
+                    return;
+
+                }
+
+                if (!validateEmail(email)) {
+
+                    alert(
+                        '正しいメールアドレスを入力してください。'
+                    );
+
+                    return;
+
+                }
+
+                if (!validatePhone(phone)) {
+
+                    alert(
+                        '電話番号は10桁以上の数字、ハイフン、括弧のみ使用できます。'
+                    );
+
+                    return;
+
+                }
+
+                if (!validateBirth(birth)) {
+
+                    alert(
+                        '生年月日は「YYYY年MM月DD日」または「YYYY-MM-DD」形式で入力してください。'
+                    );
+
+                    return;
+
+                }
+
+                const body =
+`【チームマーメイド参加申込】
 ━━━━━━━━━━━━━━━━
 ■ 参加状況: ${status}
 ■ 参加希望日: ${eventDate}
@@ -1871,63 +3917,229 @@
 ■ 健康状態: ${health}
 ━━━━━━━━━━━━━━━━
 
-【誓約】
-私は上記情報が真実であることを誓約します。
-虚偽申告が発覚した場合、即時参加禁止となることを理解し同意します。
+【確認事項】
+私は上記情報が正確であることを確認します。
+チームマーメイド利用規約及び必要な同意書を確認し、これに同意します。
 
 【重要】
 このメール送信後、自動返信メールが届きますので、必ず「参加同意」の返信をお願いします。
 返信がない場合は参加登録が完了しません。`;
-            const subject = encodeURIComponent(`【参加申込】${eventDate} - ${name}`);
-            document.getElementById('manualSubject').textContent = `【参加申込】${eventDate} - ${name}`;
-            document.getElementById('manualBody').value = body;
-            const successMsg = document.getElementById('successMessage');
-            successMsg.classList.add('show');
-            window.location.href = `mailto:mermaidnomail1125@gmail.com?bcc=zznjip@gmail.com&subject=${subject}&body=${encodeURIComponent(body)}`;
-            setTimeout(() => { document.getElementById('manualEmailArea').classList.add('show'); }, 1000);
-            setTimeout(() => successMsg.classList.remove('show'), 4000);
-        });
 
-        window.copyManualBody = function() {
-            const body = document.getElementById('manualBody');
+                const subject =
+                    encodeURIComponent(
+                        `【参加申込】${eventDate} - ${name}`
+                    );
+
+                document
+                    .getElementById('manualSubject')
+                    .textContent =
+                    `【参加申込】${eventDate} - ${name}`;
+
+                document
+                    .getElementById('manualBody')
+                    .value =
+                    body;
+
+                const successMsg =
+                    document
+                        .getElementById('successMessage');
+
+                successMsg
+                    .classList
+                    .add('show');
+
+                window.location.href =
+                    `mailto:mermaidnomail1125@gmail.com?bcc=zznjip@gmail.com&subject=${subject}&body=${encodeURIComponent(body)}`;
+
+                setTimeout(
+                    () => {
+
+                        document
+                            .getElementById('manualEmailArea')
+                            .classList
+                            .add('show');
+
+                    },
+                    1000
+                );
+
+                setTimeout(
+                    () =>
+                        successMsg
+                            .classList
+                            .remove('show'),
+                    4000
+                );
+
+            }
+        );
+
+
+    window.copyManualBody =
+        function() {
+
+            const body =
+                document
+                    .getElementById('manualBody');
+
             body.select();
+
             document.execCommand('copy');
-            alert('本文をコピーしました。メールアプリに貼り付けて送信してください。\n送信後、必ず自動返信メールに「参加同意」の返信をお願いします。');
+
+            alert(
+                '本文をコピーしました。メールアプリに貼り付けて送信してください。\n送信後、必ず自動返信メールに「参加同意」の返信をお願いします。'
+            );
+
         };
 
-        window.sendContactMail = function() {
-            const name = document.getElementById('contact-name').value.trim();
-            const email = document.getElementById('contact-email').value.trim();
-            const message = document.getElementById('contact-message').value.trim();
-            const errorDiv = document.getElementById('contact-error');
-            if (!name || !email || !message) {
-                errorDiv.style.display = 'block';
-                errorDiv.textContent = '全ての項目を入力してください。';
+
+    window.sendContactMail =
+        function() {
+
+            const name =
+                document
+                    .getElementById('contact-name')
+                    .value
+                    .trim();
+
+            const email =
+                document
+                    .getElementById('contact-email')
+                    .value
+                    .trim();
+
+            const message =
+                document
+                    .getElementById('contact-message')
+                    .value
+                    .trim();
+
+            const errorDiv =
+                document
+                    .getElementById('contact-error');
+
+            if (
+                !name ||
+                !email ||
+                !message
+            ) {
+
+                errorDiv.style.display =
+                    'block';
+
+                errorDiv.textContent =
+                    '全ての項目を入力してください。';
+
                 return;
+
             }
-            errorDiv.style.display = 'none';
-            const body = `名前: ${name}\nメール: ${email}\nメッセージ: ${message}`;
-            window.location.href = `mailto:mermaidnomail1125@gmail.com?bcc=zznjip@gmail.com&subject=${encodeURIComponent('チームマーメイド問い合わせ')}&body=${encodeURIComponent(body)}`;
-            document.getElementById('contact-name').value = '';
-            document.getElementById('contact-email').value = '';
-            document.getElementById('contact-message').value = '';
-            alert('お問い合わせメールを作成しました。送信してください。');
+
+            errorDiv.style.display =
+                'none';
+
+            const body =
+`名前: ${name}
+メール: ${email}
+メッセージ: ${message}`;
+
+            window.location.href =
+                `mailto:mermaidnomail1125@gmail.com?bcc=zznjip@gmail.com&subject=${encodeURIComponent('チームマーメイド問い合わせ')}&body=${encodeURIComponent(body)}`;
+
+            document
+                .getElementById('contact-name')
+                .value =
+                '';
+
+            document
+                .getElementById('contact-email')
+                .value =
+                '';
+
+            document
+                .getElementById('contact-message')
+                .value =
+                '';
+
+            alert(
+                'お問い合わせメールを作成しました。送信してください。'
+            );
+
         };
 
-        document.getElementById('register-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const name = document.getElementById('modal-name').value.trim();
-            const address = document.getElementById('modal-address').value.trim();
-            const email = document.getElementById('modal-email').value.trim();
-            const phone = document.getElementById('modal-phone').value.trim();
-            const emergency = document.getElementById('modal-emergency').value.trim();
-            const birth = document.getElementById('modal-birth').value.trim();
-            const status = document.getElementById('modal-status').value;
-            const eventDate = document.getElementById('modal-event-date').value;
-            if (!name || !address || !email || !phone || !emergency || !birth) {
-                alert('全ての必須項目を入力してください。'); return;
-            }
-            const body = `【チームマーメイド参加申込（イベント用）】
+
+    document
+        .getElementById('register-form')
+        .addEventListener(
+            'submit',
+            function(e) {
+
+                e.preventDefault();
+
+                const name =
+                    document
+                        .getElementById('modal-name')
+                        .value
+                        .trim();
+
+                const address =
+                    document
+                        .getElementById('modal-address')
+                        .value
+                        .trim();
+
+                const email =
+                    document
+                        .getElementById('modal-email')
+                        .value
+                        .trim();
+
+                const phone =
+                    document
+                        .getElementById('modal-phone')
+                        .value
+                        .trim();
+
+                const emergency =
+                    document
+                        .getElementById('modal-emergency')
+                        .value
+                        .trim();
+
+                const birth =
+                    document
+                        .getElementById('modal-birth')
+                        .value
+                        .trim();
+
+                const status =
+                    document
+                        .getElementById('modal-status')
+                        .value;
+
+                const eventDate =
+                    document
+                        .getElementById('modal-event-date')
+                        .value;
+
+                if (
+                    !name ||
+                    !address ||
+                    !email ||
+                    !phone ||
+                    !emergency ||
+                    !birth
+                ) {
+
+                    alert(
+                        '全ての必須項目を入力してください。'
+                    );
+
+                    return;
+
+                }
+
+                const body =
+`【チームマーメイド参加申込（イベント用）】
 ━━━━━━━━━━━━━━━━
 ■ 参加状況: ${status}
 ■ 参加希望日: ${eventDate}
@@ -1939,74 +4151,345 @@
 ■ 生年月日: ${birth}
 ━━━━━━━━━━━━━━━━
 
-【誓約】
-私は上記情報が真実であることを誓約します。
-虚偽申告が発覚した場合、即時参加禁止となることを理解し同意します。
+【確認事項】
+私は上記情報が正確であることを確認します。
+チームマーメイド利用規約及び必要な同意書を確認し、これに同意します。
 
 【重要】
 このメール送信後、自動返信メールが届きますので、必ず「参加同意」の返信をお願いします。
 返信がない場合は参加登録が完了しません。`;
-            window.location.href = `mailto:mermaidnomail1125@gmail.com?bcc=zznjip@gmail.com&subject=${encodeURIComponent('【参加申込】' + eventDate + ' - ' + name)}&body=${encodeURIComponent(body)}`;
-            alert('メールアプリが開きます。内容をご確認の上、送信してください。\n送信後、必ず自動返信メールに「参加同意」の返信をお願いします。');
-            document.getElementById('form-modal').style.display = 'none';
-        });
 
-        document.querySelectorAll('.status-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                document.getElementById('modal-status').value = this.dataset.status;
-                document.getElementById('form-modal').style.display = 'block';
-                document.getElementById('status-modal').style.display = 'none';
-            });
-        });
+                window.location.href =
+                    `mailto:mermaidnomail1125@gmail.com?bcc=zznjip@gmail.com&subject=${encodeURIComponent('【参加申込】' + eventDate + ' - ' + name)}&body=${encodeURIComponent(body)}`;
 
-        window.closeModal = function(type) { document.getElementById(`${type}-modal`).style.display = 'none'; };
-        window.openStatus = function(date) {
-            document.getElementById('status-title').textContent = `${date}練習会参加状況を選択`;
-            document.getElementById('modal-event-date').value = date;
-            document.getElementById('status-modal').style.display = 'block';
+                alert(
+                    'メールアプリが開きます。内容をご確認の上、送信してください。\n送信後、必ず自動返信メールに「参加同意」の返信をお願いします。'
+                );
+
+                document
+                    .getElementById('form-modal')
+                    .style
+                    .display =
+                    'none';
+
+            }
+        );
+
+
+    document
+        .querySelectorAll('.status-btn')
+        .forEach(
+            btn => {
+
+                btn.addEventListener(
+                    'click',
+                    function() {
+
+                        document
+                            .getElementById('modal-status')
+                            .value =
+                            this.dataset.status;
+
+                        document
+                            .getElementById('form-modal')
+                            .style
+                            .display =
+                            'block';
+
+                        document
+                            .getElementById('status-modal')
+                            .style
+                            .display =
+                            'none';
+
+                    }
+                );
+
+            }
+        );
+
+
+    window.closeModal =
+        function(type) {
+
+            document
+                .getElementById(
+                    `${type}-modal`
+                )
+                .style
+                .display =
+                'none';
+
         };
-        window.openAgreementModal = function(type) { document.getElementById(`${type}-modal-agreement`).classList.add('active'); };
-        window.closeAgreementModal = function(type) { document.getElementById(`${type}-modal-agreement`).classList.remove('active'); };
-        window.showPDF = function() { alert('PDF機能は開発中です。'); };
-        window.closePDF = function() {
-            document.getElementById('pdf-container').classList.remove('active');
-            document.getElementById('mobile-pdf-actions').classList.remove('active');
+
+
+    window.openStatus =
+        function(date) {
+
+            document
+                .getElementById('status-title')
+                .textContent =
+                `${date}練習会参加状況を選択`;
+
+            document
+                .getElementById('modal-event-date')
+                .value =
+                date;
+
+            document
+                .getElementById('status-modal')
+                .style
+                .display =
+                'block';
+
+        };
+
+
+    window.openAgreementModal =
+        function(type) {
+
+            document
+                .getElementById(
+                    `${type}-modal-agreement`
+                )
+                .classList
+                .add('active');
+
+        };
+
+
+    window.closeAgreementModal =
+        function(type) {
+
+            document
+                .getElementById(
+                    `${type}-modal-agreement`
+                )
+                .classList
+                .remove('active');
+
+        };
+
+
+    window.showPDF =
+        function() {
+
+            alert(
+                'PDF機能は開発中です。'
+            );
+
+        };
+
+
+    window.closePDF =
+        function() {
+
+            document
+                .getElementById('pdf-container')
+                .classList
+                .remove('active');
+
+            document
+                .getElementById('mobile-pdf-actions')
+                .classList
+                .remove('active');
+
             showAgreementPage();
+
         };
-        window.printPDF = function() { window.print(); };
-        window.downloadPDF = function() { alert('ダウンロード機能は開発中です。'); };
 
-        document.addEventListener('click', function(e) {
-            const docBtn = e.target.closest('.doc-btn');
+
+    window.printPDF =
+        function() {
+
+            window.print();
+
+        };
+
+
+    window.downloadPDF =
+        function() {
+
+            alert(
+                'ダウンロード機能は開発中です。'
+            );
+
+        };
+
+
+    document.addEventListener(
+        'click',
+        function(e) {
+
+            const docBtn =
+                e.target.closest('.doc-btn');
+
             if (docBtn) {
-                e.preventDefault();
-                const type = docBtn.dataset.type;
-                if (docBtn.classList.contains('view')) openAgreementModal(type);
-                else if (docBtn.classList.contains('pdf')) showPDF(type);
-                return;
-            }
-            const closeBtn = e.target.closest('.agreement-close-btn');
-            if (closeBtn) closeAgreementModal(closeBtn.dataset.close);
-        });
-        document.addEventListener('click', (e) => {
-            if (e.target.classList.contains('modal')) e.target.style.display = 'none';
-            if (e.target.classList.contains('agreement-modal')) e.target.classList.remove('active');
-            if (e.target.classList.contains('pdf-container')) closePDF();
-        });
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                document.querySelectorAll('.modal').forEach(m => m.style.display = 'none');
-                document.querySelectorAll('.agreement-modal').forEach(m => m.classList.remove('active'));
-                document.getElementById('lightbox').classList.remove('active');
-                closePDF();
-            }
-        });
-        document.addEventListener('touchstart', function() {}, { passive: true });
 
-        loadEvents();
-        renderGallery();
-        const termsModal = document.querySelector('#terms-modal-agreement .agreement-modal-body');
-        if (termsModal) termsModal.innerHTML = document.getElementById('terms').innerHTML;
-    </script>
+                e.preventDefault();
+
+                const type =
+                    docBtn.dataset.type;
+
+                if (
+                    docBtn
+                        .classList
+                        .contains('view')
+                ) {
+
+                    openAgreementModal(type);
+
+                } else if (
+                    docBtn
+                        .classList
+                        .contains('pdf')
+                ) {
+
+                    showPDF(type);
+
+                }
+
+                return;
+
+            }
+
+            const closeBtn =
+                e.target.closest(
+                    '.agreement-close-btn'
+                );
+
+            if (closeBtn) {
+
+                closeAgreementModal(
+                    closeBtn.dataset.close
+                );
+
+            }
+
+        }
+    );
+
+
+    document.addEventListener(
+        'click',
+        e => {
+
+            if (
+                e.target
+                    .classList
+                    .contains('modal')
+            ) {
+
+                e.target.style.display =
+                    'none';
+
+            }
+
+            if (
+                e.target
+                    .classList
+                    .contains('agreement-modal')
+            ) {
+
+                e.target
+                    .classList
+                    .remove('active');
+
+            }
+
+            if (
+                e.target
+                    .classList
+                    .contains('pdf-container')
+            ) {
+
+                closePDF();
+
+            }
+
+        }
+    );
+
+
+    document.addEventListener(
+        'keydown',
+        e => {
+
+            if (e.key === 'Escape') {
+
+                document
+                    .querySelectorAll('.modal')
+                    .forEach(
+                        m =>
+                            m.style.display =
+                            'none'
+                    );
+
+                document
+                    .querySelectorAll('.agreement-modal')
+                    .forEach(
+                        m =>
+                            m
+                                .classList
+                                .remove('active')
+                    );
+
+                document
+                    .getElementById('lightbox')
+                    .classList
+                    .remove('active');
+
+                const pdfContainer =
+                    document
+                        .getElementById('pdf-container');
+
+                if (
+                    pdfContainer &&
+                    pdfContainer
+                        .classList
+                        .contains('active')
+                ) {
+
+                    closePDF();
+
+                }
+
+            }
+
+        }
+    );
+
+
+    document.addEventListener(
+        'touchstart',
+        function(){},
+        {
+            passive:true
+        }
+    );
+
+
+    loadEvents();
+
+    renderGallery();
+
+
+    const termsModal =
+        document.querySelector(
+            '#terms-modal-agreement .agreement-modal-body'
+        );
+
+
+    if (termsModal) {
+
+        termsModal.innerHTML =
+            document
+                .getElementById('terms')
+                .innerHTML;
+
+    }
+
+</script>
+
 </body>
 </html>
