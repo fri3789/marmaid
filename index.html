@@ -1278,6 +1278,220 @@
             color: #b71c1c;
         }
     </style>
+
+    <style id="christmas-theme">
+        :root {
+            --primary-color: #b8323c;
+            --secondary-color: #176447;
+            --text-color: #28483b;
+            --bg-light: #f7f3e8;
+            --bg-card: #fffdf7;
+            --border-color: #e6c98a;
+            --nav-bg: rgba(255, 252, 242, 0.94);
+            --important-bg: #fff0ed;
+            --important-border: #c83b45;
+            --success-bg: #287a55;
+            --warning-bg: #fff5d8;
+            --warning-border: #d6a63b;
+            --input-bg: #fffefa;
+            --shadow: 0 8px 24px rgba(63, 49, 28, 0.12);
+        }
+
+        body {
+            background:
+                radial-gradient(ellipse at 8% 8%, rgba(255,255,255,.95) 0 2px, transparent 3px),
+                radial-gradient(ellipse at 90% 24%, rgba(255,255,255,.75) 0 2px, transparent 3px),
+                linear-gradient(145deg, #f4f8f2 0%, #fff9ed 48%, #f4f7f1 100%);
+            background-size: 120px 120px, 170px 170px, auto;
+            color: var(--text-color);
+        }
+
+        header {
+            background:
+                radial-gradient(circle at 15% 20%, rgba(255,255,255,.13), transparent 25%),
+                radial-gradient(circle at 85% 80%, rgba(224,183,94,.18), transparent 28%),
+                linear-gradient(135deg, #123f32 0%, #176447 52%, #8d2936 100%);
+            border-bottom: 5px solid #d9b76c;
+        }
+
+        header::before {
+            background:
+                linear-gradient(135deg, rgba(8, 39, 31, .18), rgba(120, 24, 37, .2));
+        }
+
+        header::after {
+            content: "✦  ❄  ✧  🎄  ✧  ❄  ✦";
+            position: absolute;
+            z-index: 2;
+            left: 0;
+            right: 0;
+            bottom: 1.2rem;
+            color: #ffe7a3;
+            font-size: clamp(1rem, 2.5vw, 1.6rem);
+            letter-spacing: .45em;
+            text-shadow: 0 2px 10px rgba(0,0,0,.25);
+            pointer-events: none;
+        }
+
+        h1 {
+            text-shadow: 0 3px 18px rgba(0,0,0,.35);
+        }
+
+        nav {
+            border-bottom: 1px solid rgba(190, 153, 76, .35);
+        }
+
+        nav a:hover { color: #b8323c; }
+
+        section, .participation-form {
+            border: 1px solid rgba(202, 165, 91, .35);
+        }
+
+        h2, .event-item h3, .terms h2, .terms h3 {
+            color: #176447;
+        }
+
+        h2::after {
+            background: linear-gradient(to right, #b8323c, #d9b76c, #176447);
+        }
+
+        .event-item img, .gallery-item {
+            border-color: #d9b76c;
+        }
+
+        .event-item .event-button,
+        .contact-form button,
+        .event-form button,
+        .status-btn {
+            background: linear-gradient(135deg, #b8323c, #176447);
+            border-color: #d9b76c;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #123f32, #176447 55%, #8d2936);
+            border-top: 4px solid #d9b76c;
+        }
+
+        .snowfall-layer {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 5000;
+            contain: strict;
+        }
+
+        .snowflake {
+            position: absolute;
+            top: -12vh;
+            color: #fff;
+            opacity: .95;
+            text-shadow:
+                0 0 2px rgba(255,255,255,.95),
+                0 1px 5px rgba(24,55,45,.75),
+                0 0 9px rgba(255,255,255,.8);
+            filter: drop-shadow(0 1px 2px rgba(20,40,35,.55));
+            user-select: none;
+            will-change: transform;
+            animation-name: christmasSnowfall;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes christmasSnowfall {
+            0% { transform: translate3d(0, -5vh, 0) rotate(0deg); }
+            100% { transform: translate3d(var(--drift), 115vh, 0) rotate(360deg); }
+        }
+
+
+        /* 文字の上に雪がふんわり積もるエフェクト */
+        .snow-dusted-text {
+            position: relative !important;
+            isolation: isolate;
+        }
+        .snow-dust {
+            position: absolute;
+            z-index: 6;
+            top: -4px;
+            height: 7px;
+            min-width: 9px;
+            pointer-events: none;
+            border-radius: 60% 45% 35% 30%;
+            background: linear-gradient(180deg, #fff 0%, #f7fdff 65%, rgba(220,240,248,.9) 100%);
+            box-shadow: 0 1px 2px rgba(30,55,70,.35), 0 0 4px rgba(255,255,255,.9);
+            transform: rotate(var(--snow-tilt, 0deg));
+        }
+        .snow-dust::after {
+            content: "";
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            right: 1px;
+            top: 3px;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: -4px -1px 0 0 rgba(255,255,255,.95);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .snowflake { animation: none; display: none; }
+            header::before, .header-content, h1 { animation: none; }
+        }
+    </style>
+
+
+<style id="text-snow-overlay-css">
+/* 文字そのものの手前に雪を重ねる */
+.text-snow-host {
+    position: relative !important;
+    isolation: isolate;
+}
+.text-snow-overlay {
+    position: absolute;
+    inset: -3px -2px 0;
+    z-index: 30;
+    display: block;
+    overflow: visible;
+    pointer-events: none;
+    color: #fff;
+}
+.text-snow-particle {
+    position: absolute;
+    top: -12px;
+    color: #fff !important;
+    line-height: 1;
+    opacity: 0;
+    font-weight: 900;
+    text-shadow: 0 0 2px #18304d, 0 0 5px rgba(15, 35, 60, .95), 0 1px 2px #18304d;
+    animation-name: textSnowFall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+.text-snow-cap {
+    position: absolute;
+    top: -2px;
+    height: 4px;
+    border-radius: 5px 5px 3px 3px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(20, 42, 65, .85), 0 0 5px rgba(255,255,255,.95);
+    animation: snowCapPulse 2.8s ease-in-out infinite alternate;
+}
+@keyframes textSnowFall {
+    0% { transform: translate3d(0, -8px, 0) rotate(0deg); opacity: 0; }
+    12% { opacity: 1; }
+    88% { opacity: .95; }
+    100% { transform: translate3d(12px, 38px, 0) rotate(160deg); opacity: 0; }
+}
+@keyframes snowCapPulse {
+    from { transform: translateY(0); opacity: .88; }
+    to { transform: translateY(1px); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .text-snow-particle, .text-snow-cap { animation: none !important; opacity: 1; }
+    .text-snow-particle { top: 0; }
+}
+</style>
+
 </head>
 
 <body>
@@ -2905,8 +3119,7 @@
 <footer>
     <p>
         © 2026 チームマーメイド.
-        Mayumi Huzimitu Kaito Saito YAMADA,
-        All rights reserved.
+        Manami Huzimitu Kaito Saito, All rights reserved.
     </p>
 </footer>
 
@@ -4489,6 +4702,81 @@
 
     }
 
+</script>
+
+
+<script id="christmas-snow-script">
+(function () {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    // 画面全体の雪に加え、文字の上を通過する雪を各テキスト要素に重ねる
+    const layer = document.createElement('div');
+    layer.className = 'snowfall-layer';
+    layer.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(layer);
+
+    const symbols = ['❄', '❅', '✻'];
+    const count = window.innerWidth < 600 ? 14 : 24;
+    for (let i = 0; i < count; i++) {
+        const flake = document.createElement('span');
+        flake.className = 'snowflake';
+        flake.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        flake.style.left = (Math.random() * 100) + '%';
+        flake.style.fontSize = (10 + Math.random() * 12) + 'px';
+        flake.style.opacity = (0.45 + Math.random() * 0.25).toFixed(2);
+        flake.style.animationDuration = (13 + Math.random() * 12) + 's';
+        flake.style.animationDelay = (-Math.random() * 18) + 's';
+        flake.style.setProperty('--drift', (Math.random() * 90 - 45) + 'px');
+        layer.appendChild(flake);
+    }
+
+    function addSnowDirectlyOverText() {
+        const targets = document.querySelectorAll('h1, h2, h3, nav a, button, .section-title');
+        targets.forEach((target) => {
+            if (target.dataset.textSnow === '1') return;
+            if (!(target.textContent || '').trim()) return;
+            const rect = target.getBoundingClientRect();
+            if (rect.width < 24 || rect.height < 12) return;
+
+            target.dataset.textSnow = '1';
+            target.classList.add('text-snow-host');
+
+            const overlay = document.createElement('span');
+            overlay.className = 'text-snow-overlay';
+            overlay.setAttribute('aria-hidden', 'true');
+
+            // 文字の幅全体に雪の粒を散らし、文字面の上を通過させる
+            const pieces = Math.max(1, Math.min(4, Math.ceil(rect.width / 150)));
+            for (let j = 0; j < pieces; j++) {
+                const particle = document.createElement('span');
+                particle.className = 'text-snow-particle';
+                particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                particle.style.left = (3 + Math.random() * 94) + '%';
+                particle.style.animationDelay = (-Math.random() * 4) + 's';
+                particle.style.animationDuration = (4 + Math.random() * 3) + 's';
+                particle.style.fontSize = (8 + Math.random() * 5) + 'px';
+                overlay.appendChild(particle);
+            }
+
+            // 文字の上端には、積もった雪の白い小さな雪庇を作る
+            const capCount = Math.max(1, Math.min(3, Math.ceil(rect.width / 180)));
+            for (let j = 0; j < capCount; j++) {
+                const cap = document.createElement('i');
+                cap.className = 'text-snow-cap';
+                cap.style.left = (2 + (j / capCount) * 94 + Math.random() * 3) + '%';
+                cap.style.width = (7 + Math.random() * 11) + 'px';
+                cap.style.animationDelay = (-Math.random() * 2) + 's';
+                overlay.appendChild(cap);
+            }
+            target.appendChild(overlay);
+        });
+    }
+
+    addSnowDirectlyOverText();
+    // 後から描画される見出しにも演出を付ける
+    const observer = new MutationObserver(() => addSnowDirectlyOverText());
+    observer.observe(document.body, { childList: true, subtree: true });
+})();
 </script>
 
 </body>
