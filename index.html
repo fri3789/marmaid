@@ -1492,30 +1492,170 @@
 }
 </style>
 
-</head>
+
+<style id="mermaid-renewal">
+:root{--primary-color:#087e91;--secondary-color:#6552a5;--text-color:#19354a;--bg-light:#f3f8fb;--bg-card:#fff;--border-color:#cbdde6;--nav-bg:rgba(255,255,255,.88);--shadow:0 18px 65px #25445b12;--border-radius:28px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans",sans-serif;background:radial-gradient(ellipse at top left,#e0f8f4,transparent 45%),#f4f7fb;line-height:1.85}header{min-height: min(780px,85svh);display:grid;place-items:center;padding:80px 20px;background:radial-gradient(ellipse at 20% 25%,#a6f2df99,transparent 48%),radial-gradient(ellipse at 85% 70%,#b8a5fbaa,transparent 50%),linear-gradient(135deg,#07566d,#173c77 60%,#514c91);border:0;isolation:isolate}header::before{inset:-30%;background:conic-gradient(from 40deg,transparent,#b8fff944,transparent,#e6caff55,transparent);animation:aurora 22s linear infinite;pointer-events:none}header::after{content:'✧';font-size:80px;letter-spacing:0;bottom:5%;opacity:.45;color:white} @keyframes aurora{to{transform:rotate(360deg)}}.header-content{animation:heroEnter 1.3s cubic-bezier(.2,.8,.2,1) both;max-width:1000px} @keyframes heroEnter{from{opacity:0;transform:translateY(55px) scale(.93)}to{opacity:1;transform:none}}h1{font-size:clamp(2.5rem,7vw,6rem);line-height:1.15;letter-spacing:-.055em;text-shadow:none;animation:none} .hero-kicker{color:#d7fff8;font-weight:700;letter-spacing:.2em;margin-bottom:24px}.hero-sub{color:white;font-size:clamp(1rem,2.4vw,1.6rem);margin:28px 0}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.hero-actions a{background:white;color:#16485c;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;min-height:48px}.hero-actions a+ a{background:#ffffff20;color:white;border:1px solid #ffffff88}nav{min-height:64px;padding:6px 20px;border:0;box-shadow:0 4px 24px #18354a10;backdrop-filter:blur(22px)}nav ul{gap:clamp(10px,3vw,42px)}nav a{padding:4px 8px;font-size:15px}main{width:min(1180px,94%);max-width:none;padding:0;margin:48px auto}section{opacity:1;animation:none;padding:clamp(20px,5vw,64px);margin-bottom:32px;border:1px solid #ffffff;box-shadow:var(--shadow);scroll-margin-top:80px}h2,.event-item h3,.terms h2,.terms h3{color:#19354a}h2{font-size:clamp(2rem,5vw,3.6rem);letter-spacing:-.04em;line-height:1.25;margin-bottom:28px}h2::after{height:4px;width:48px;bottom:-10px;border-radius:10px;background:linear-gradient(90deg,#53cbbf,#a99be8)}.participation-form{border:0;background:#f8fbfd;padding:clamp(16px,4vw,40px);box-shadow:none}.form-group input,.form-group textarea,.form-group select{border:1px solid #cbdde6}.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gallery-item{opacity:1;transform:none;aspect-ratio:4/3;border:0;background:#e4edf2;display:block;width:100%;padding:0;position:relative}.gallery-item img{width:100%;height:100%;object-fit:cover}.gallery-caption{transform:none;backdrop-filter:none;pointer-events:none}.event-item{background:#f5f9fc;padding:24px;border-radius:24px;margin-bottom:20px}.event-item img{width:min(100%,420px);border:0}.event-item .event-button,.status-btn,.contact-form button,.event-form button,.simple-send-btn{background:linear-gradient(120deg,#087e91,#6552a5);border:0;border-radius:999px;min-height:48px;padding:12px 24px;color:white}.event-item .event-button{width:min(100%,420px)}button,a,input,select,textarea{touch-action:manipulation}button{font:inherit;cursor:pointer}button:disabled{cursor:not-allowed}button:focus-visible,a:focus-visible{outline:3px solid #b29cf2;outline-offset:4px}button:active:not(:disabled),.hero-actions a:active{scale:.97}.modal{overflow:auto;padding:20px;overscroll-behavior:contain}.modal-content{position:relative;width:min(100%,540px);max-width:none;margin:5vh auto;padding:30px 22px;max-height:85dvh;overflow:auto}.modal-close{position:sticky;float:right;top:0;border:0}.agreement-modal-content{max-height:90dvh}.agreement-modal-body{min-height:0}.doc-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}.btn-group{flex-wrap:wrap}.doc-card{padding:24px}.agreement-header{border-radius:30px;background:linear-gradient(135deg,#087e91,#6552a5)}.terms{background:white}.terms ul,.terms ol{padding-left:1.5em}.terms h3{margin-top:2em}.terms h4{margin-top:1.2em}.terms li{margin:.35em 0}.snowfall-layer{z-index:3}.snow-dust,.text-snow-overlay{display:none!important}footer{background:#19354a;border:0;padding:40px 20px}.reveal-in{animation:revealIn .9s cubic-bezier(.2,.75,.2,1) both}@keyframes revealIn{from{transform:translateY(35px) scale(.985);opacity:.65}to{transform:none;opacity:1}}.image-failure{position:absolute;inset:0;display:grid;place-items:center;color:#19354a;padding:20px}.lightbox-prev,.lightbox-next,.lightbox-close{border:0}.pdf-toolbar{flex-wrap:wrap;gap:10px}.pdf-content{overflow-wrap:anywhere}.policy-review{border:1px solid #b8dcd9;background:#f0faf8;padding:20px;border-radius:16px;margin:20px 0}.archive-toggle{width:100%;border:1px solid #b9d5e1;border-radius:18px}.mobile-pdf-actions.active{display:none}
+@media(max-width:768px){nav{display:flex;align-items:center;justify-content:flex-end}.nav-toggle{position:static;display:block}nav ul{top:100%;padding:12px;max-height:75dvh;overflow:auto;gap:0}nav a{font-size:16px;padding:5px 15px}header{min-height:70svh}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-item{min-height:120px}.gallery-caption{font-size:12px;padding:8px}.lightbox-prev,.lightbox-next{width:44px;height:44px;font-size:24px}.pdf-action-btn{font-size:13px;padding:8px}.pdf-content{padding:20px}.modal-content{margin:2vh auto}.event-item{padding:16px}}
+@media(max-width:380px){.gallery{grid-template-columns:1fr}.hero-actions a{width:100%}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}@media print{body>*{display:none!important}body>#pdf-container.active{display:block!important;position:static;overflow:visible}#pdf-container .pdf-toolbar,#pdf-container .mobile-pdf-actions{display:none!important}.pdf-content{max-width:none;padding:0;color:black}.pdf-content h3,.pdf-content h4{break-after:avoid}.pdf-content li{break-inside:avoid}}
+</style>
+<style>
+:root{--primary-color:#9c2440;--secondary-color:#00554e;--text-color:#102f34;--bg-light:#f3f6f5}
+body{background:#f4f7f6;overflow-wrap:anywhere}
+nav{background:#031d25f5;color:white;display:flex;justify-content:space-between;align-items:center;padding:8px 6%;box-shadow:none}
+nav a{color:inherit;font-size:14px;white-space:nowrap}
+nav a:hover,.nav-toggle{color:#ffe0a0}
+nav ul{gap:1.6vw}
+nav .brand{display:flex;align-items:center;gap:10px;font-size:19px;letter-spacing:-.5px;padding:0}
+header{display:flex;align-items:center;text-align:left;min-height:0;height:calc(100svh - 68px);max-height:990px;min-height:560px;padding:0 7%;background:radial-gradient(ellipse at 74% 58%,#11605c,transparent 49%),linear-gradient(#031d25,#022930 70%,#0a4241);color:#fffdf3;box-shadow:none}
+header:before,header:after,h2:after{display:none}
+header canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.header-content{animation:none;position:relative;width:52%;will-change:transform}
+.hero-kicker{color:#f6d596;font-size:clamp(11px,1vw,15px);letter-spacing:.23em;display:flex;align-items:center;gap:14px;margin:0 0 15px}
+.hero-kicker:before{content:"";width:38px;height:1px;background:currentColor}
+header h1{font-size:clamp(28px,4.35vw,86px);letter-spacing:-.055em;white-space:nowrap}
+#word{display:block;font:italic 10.8vw/1.14 "Times New Roman",serif;letter-spacing:-.06em;color:#ffedc6;width:max-content;padding-right:.08em;margin-left:-.025em}
+#jp span{display:inline-block}
+.hero-sub{font-size:clamp(15px,1.4vw,24px);margin:24px 0 32px;font-weight:500}
+.hero-actions{justify-content:flex-start}
+.hero-actions a{font-size:15px;padding:12px 26px;background:#bc2345;color:white;border:1px solid #ef6c8055;transition:.35s}
+.hero-actions a+a{background:#00161e33}
+.hero-actions a:hover{transform:translateY(-4px);box-shadow:0 6px 22px #ffde9455}
+#player{position:absolute;right:5%;bottom:24px;z-index:4;display:flex;gap:8px}
+#player button{border:1px solid #ffffff55;border-radius:50%;background:#06232da8;color:white;width:46px;height:46px;display:grid;place-items:center;font:21px Arial}
+#home{border:none;box-shadow:none}
+#home>div:first-child{box-shadow:none!important;background:none!important;padding:4vw 0!important;margin:0 auto 3vw!important}
+#home>div:first-child p{font-size:clamp(17px,2vw,28px)!important;letter-spacing:-.03em}
+#home>section,.participation-form{background:white;border-radius:28px;padding:clamp(20px,5vw,64px)}
+.participation-form h3{text-align:left;color:#10363a;font-size:clamp(24px,3.2vw,48px)}
+#participation-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+#participation-form>*:not(.form-group),#participation-form>.form-group:nth-child(7){grid-column:1/-1}
+.simple-send-box,.agreement-checkbox,.notice-box,.event-item{background:#f1f7f5;border:0}
+.simple-send-btn,.contact-form button,.event-form button,.status-btn,.event-item .event-button,.doc-btn.view,#terms button{background:#006154!important;border-radius:30px!important}
+.archive-toggle{color:#00584c}
+.gallery-item{border-radius:18px}
+.terms{max-width:950px;margin:auto}
+.terms h3{border-top:1px solid #dae6e3;padding-top:24px}
+.terms h4{color:#006154}
+footer,.agreement-header{background:#032b30}
+.agreement-notice{background:#006154}
+body:has(#agreement-page[style*="block"]) header{display:none}
+@media(max-width:900px){nav{padding:6px 4%}nav a{font-size:13px}nav ul{gap:4px}}
+@media(max-width:768px){
+nav ul{background:#032830;flex-wrap:nowrap;align-items:stretch;text-align:center}
+nav a{font-size:16px}
+header{height:calc(100svh - 60px);min-height:690px;max-height:1080px;justify-content:center;align-items:flex-start;text-align:center;padding:0;background:radial-gradient(ellipse at 50% 35%,#105753,transparent 46%),linear-gradient(#031d25,#022930)}
+.header-content{width:100%;position:absolute;bottom:74px}
+.hero-kicker,.hero-actions{justify-content:center}
+.hero-kicker{margin-bottom:6px;font-size:10px}
+.hero-kicker:before{display:none}
+#word{font-size:min(21vw,112px);margin:auto}
+header h1{font-size:min(9vw,48px)}
+.hero-sub{font-size:clamp(12px,3.5vw,16px);margin:14px 0 18px}
+.hero-actions a{width:auto;font-size:14px;padding:10px 18px}
+#player{bottom:14px}
+#participation-form{display:block}
+#home>div:first-child p{font-size:16px!important}
+#home>div:first-child{padding:24px 10px!important}
+#agreement-page>div:nth-child(2){padding:0 12px 40px!important}
+}
+@media print{body:has(#pdf-container.active){overflow:visible!important}#pdf-container.active{height:auto!important;max-height:none!important}#pdf-content{overflow:visible;height:auto;max-height:none}}
+</style>
+<style>
+[hidden]{display:none!important}
+html{scroll-behavior:auto;scroll-padding:0}
+nav{gap:14px;padding:9px 4%;min-height:68px}
+nav #nav-menu{gap:3px}
+nav #nav-menu a{display:block;padding:0 15px;line-height:42px;min-height:42px;border-radius:30px;color:#daebe8;font-size:14px}
+nav #nav-menu a:after{display:none}
+nav #nav-menu a[aria-current],nav #nav-menu a:hover{background:#ffffff1c;color:#ffdf9e}
+nav #nav-menu a[href="#join"]{color:white;background:#b81e42}
+.nav-toggle{transform:none!important;font-size:16px}
+header{height:calc(100svh - 68px);max-height:none}
+#home{margin:0}
+#home>div:first-child{padding:2rem 0!important}
+#main-content,#agreement-page{min-height:70vh;width:min(1080px,94%);margin:32px auto}
+#main-content>section,#join{margin:0;background:white;padding:clamp(20px,4vw,52px)}
+#main-content h2,#join h3,.agreement-header h1{font-size:clamp(26px,3.5vw,42px)!important}
+#main-content h2+div,#join h3{margin-top:0}
+#main-content>*:not([hidden]),#agreement-page:not([hidden]){animation:panel .48s cubic-bezier(.2,.8,.2,1)}
+@keyframes panel{from{opacity:.4;transform:translateY(20px) scale(.986)}to{opacity:1;transform:none}}
+.switches{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:#eaf1f0;border-radius:26px;width:fit-content;margin:0 auto 24px}
+.switches a,.switches button,.tiny{color:#164d48;font-weight:600;font-size:15px;padding:10px 18px;border:0;border-radius:24px;background:none;text-decoration:none;min-height:44px}
+.switches [aria-current],.switches [aria-pressed=true],.tiny{background:#055a51;color:white}
+#terms details{border-bottom:1px solid #dce8e6}
+summary{cursor:pointer;padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:bold;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'＋';color:#087463}
+details[open]>summary:after{content:'−'}
+details[open]>summary{color:#006154}
+details[open]{padding-bottom:22px}
+#terms details h4{margin-top:.55em}
+#terms .tiny{margin:15px 0}
+#terms>.notice-box{margin:14px 0}
+#agreement-page .agreement-header{padding:26px 16px}
+#agreement-page .agreement-notice{background:#e2f3ee;color:#004d43;box-shadow:none;padding:16px}
+#agreement-page .doc-grid{gap:14px}
+#agreement-page .doc-card{box-shadow:0 6px 24px #0d353810}
+.doc-card:before,.doc-icon{background:#00594e}
+#past-events,#event-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.event-item{margin:0}.event-item h3{font-size:20px}.event-item.past img{opacity:1;filter:none}
+#pages{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:18px}
+#pages button:disabled{opacity:.4}
+#join .agreement-checkbox{margin-bottom:6px}
+#contact{max-width:780px;margin:auto}
+#contact h2:nth-of-type(2){margin-top:18px;font-size:22px!important}
+footer{padding:20px;font-size:13px}
+#team{text-align:center}#team p{line-height:2.1}
+#word{font-family:"Times New Roman","Liberation Serif",serif}
+@media(max-width:1020px){.nav-toggle{display:block;position:static}nav ul#nav-menu{display:none;position:absolute;top:100%;left:0;background:#032830;flex-flow:column;width:100%;text-align:center;padding:10px 5% 18px;max-height:78svh;overflow:auto}nav ul#nav-menu.active{display:flex;animation:panel .28s ease}nav #nav-menu a{font-size:16px;line-height:46px}}
+@media(max-width:768px){#main-content,#agreement-page{margin:12px auto}.switches a,.switches button{padding:10px 12px;font-size:14px}.hero-sub{font-size:15px}#agreement-page>div:nth-child(3){padding:0 4px!important}#player{bottom:10px}}
+</style><style id="contrast">
+:root{color-scheme:light}
+header#home{background-color:#032b30;color:#fff}
+#home .header-content{text-shadow:0 2px 6px #00161ec9}
+#home h1,#home .hero-sub{color:#fff;text-shadow:0 2px 8px #001b24}
+#home .hero-actions a{background:#a9183a;color:white;text-shadow:none}
+#home .hero-actions a+a{background:#07373e;border-color:#adceca}
+#home .hero-actions a:hover{background:#80132d}
+#home .hero-actions a+a:hover{background:#00584e}
+#player button{background:#032b30}
+nav #nav-menu a[aria-current],nav #nav-menu a:hover{background:#164349;color:#ffe4a7}
+main,#agreement-page,.doc-card,.agreement-modal-content,.modal-content,#pdf-content{color:#143537}
+input:not([type=checkbox]),textarea,select,option{background-color:white;color:#102f34}
+input::placeholder,textarea::placeholder{color:#50636a;opacity:1}
+.event-item.past h3,.event-item.past p{color:#38545a!important}
+.event-item.past .event-button,#pages button:disabled{opacity:1;filter:none;background:#dce8e6!important;color:#344f54}
+#terms button,.success-message,.copy-btn,.pdf-toolbar,.pdf-action-btn.download{background:#055a51!important;color:white}
+.doc-btn.pdf,.pdf-action-btn.close-pdf{background:#a9183a;color:white}
+.pdf-action-btn.print{background:#19354a;color:white}
+.gallery-caption{background:linear-gradient(transparent,#031d25e8 35%);padding-top:28px;color:white}
+.gallery-item .image-failure{background:#e4edf2;color:#143537}
+.agreement-modal-body p,.agreement-modal-body li,.simple-note,.contact-note{color:#394e53}
+.switches button:not([aria-pressed=true]):hover,.switches a:not([aria-current]):hover{color:#07373e;background:#cde3df}
+:focus-visible{outline:3px solid #087269;outline-offset:3px}
+nav :focus-visible,#home :focus-visible{outline-color:#ffe4a7}
+</style></head>
 
 <body>
 
-<header>
-    <div class="header-content">
-        <h1>チームマーメイド<br>Soft Volleyball Mermaid</h1>
-    </div>
-</header>
-
-<nav>
-    <button class="nav-toggle" aria-label="メニューを開く" onclick="toggleNav()">☰</button>
-    <ul id="nav-menu">
-        <li><a href="#" onclick="showHome(); return false;">ホーム</a></li>
-        <li><a href="#gallery" onclick="showSection('gallery'); return false;">ギャラリー</a></li>
-        <li><a href="#events" onclick="showSection('events'); return false;">イベント</a></li>
-        <li><a href="#contact" onclick="showSection('contact'); return false;">連絡先</a></li>
-        <li><a href="#" onclick="showAgreementPage(); return false;">規約と同意書</a></li>
-    </ul>
+<nav><a class="brand" href="#" onclick="showHome();return false"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="#ffdf9e" stroke-width="1.5"><circle cx="16" cy="16" r="14"/><path id="seam" d="M16 16Q22 12 27 8M16 16Q10 10 12 3M8 5Q5 15 13 22"/><path d="M16 16Q13 21 5 24M16 16Q23 20 29 16M29 21Q20 25 13 21M9 29Q19 30 24 23"/></svg>Mermaid</a>
+    <button class="nav-toggle" aria-label="メニューを開く" onclick="toggleNav()">☰　メニュー</button>
+    <ul id="nav-menu"><li><a href="#home">ホーム</a></li><li><a href="#team">チーム紹介</a></li><li><a href="#events">イベント</a></li><li><a href="#gallery">ギャラリー</a></li><li><a href="#terms">規約・同意書</a></li><li><a href="#contact">お問い合わせ</a></li><li><a href="#join">参加申込</a></li></ul>
 </nav>
-
+<header id="home">
+<canvas id="winter" aria-hidden="true"></canvas>
+<div class="header-content">
+<p class="hero-kicker">CHIBA　/　SOFT VOLLEYBALL</p>
+<h1 aria-label="Soft Volleyball Mermaid チームマーメイド"><span id="word">Mermaid</span><span id="jp">チームマーメイド</span></h1>
+<p class="hero-sub">ひとりひとりの個性が、チームの力になる。</p>
+<div class="hero-actions"><a href="#join">参加する</a><a href="#events">イベントを見る</a></div>
+</div>
+<div id="player"><button id="again" aria-label="文字の演出をもう一度再生" title="もう一度再生">↻</button><button id="pause" aria-label="演出を停止">Ⅱ</button></div>
+</header>
 <main id="main-content">
 
-<section id="home" style="display:block;">
+<section id="team"><h2>チーム紹介</h2>
 
     <div style="background:var(--bg-card);padding:3rem 4vw;margin:2rem auto 4rem;border-radius:1rem;box-shadow:var(--shadow);text-align:center;">
         <p style="font-size:1.3rem;line-height:1.9;color:var(--text-color);font-weight:600;">
@@ -1525,8 +1665,8 @@
         </p>
     </div>
 
-    <div class="participation-form">
-        <h3>📝 参加申込フォーム</h3>
+    <a class="tiny" href="#gallery">活動写真を見る</a></section><div class="participation-form" id="join">
+        <h3>参加申込フォーム</h3>
 
         <div class="reply-required-note">
             <strong>⚠️ 重要：参加登録の完了について</strong><br>
@@ -1596,7 +1736,7 @@
                 ※重要事項について故意の虚偽申告が確認された場合、参加停止・除名等の対象となる場合があります
             </p>
 
-            <div class="agreement-checkbox">
+            <div><a href="#terms">利用規約</a>　<a href="#documents">保険同意書を確認</a></div><div class="agreement-checkbox">
                 <input type="checkbox" id="agree-all" required>
                 <label for="agree-all">
                     私はチームマーメイドの<strong>利用規約</strong>、
@@ -1650,21 +1790,14 @@
 
     <section id="gallery" class="animate-on-scroll">
         <h2>ギャラリー</h2>
-        <div class="gallery" id="gallery-grid"></div>
+        <div class="switches" id="photos"><button>すべて</button><button>練習</button><button>大会</button></div><div class="gallery" id="gallery-grid"></div>
     </section>
 
     <section id="events" class="animate-on-scroll">
 
         <h2>イベント情報</h2>
 
-        <div id="event-list"></div>
-
-        <div class="archive-toggle"
-             onclick="document.getElementById('archive-container').classList.toggle('show')">
-            過去の練習会アーカイブを見る（クリックで開閉）
-        </div>
-
-        <div id="archive-container">
+        <div class="switches" id="dates"><button>開催予定</button><button>過去の練習会</button></div><div id="event-list"></div><div id="archive-container"><div id="pages"><button class="tiny">前へ</button><span></span><button class="tiny">次へ</button></div>
             <div id="past-events"></div>
         </div>
 
@@ -1756,7 +1889,7 @@
             <button onclick="showAgreementPage()"
                     style="display:inline-flex;align-items:center;gap:0.5rem;padding:1rem 2rem;background:linear-gradient(135deg,#007aff,#5856d6);color:white;border:none;border-radius:10px;font-weight:600;cursor:pointer;font-size:1rem;min-height:48px;touch-action:manipulation;">
                 <span>規約と同意書を確認</span>
-                <span>→</span>
+                
             </button>
 
         </div>
@@ -2645,12 +2778,10 @@
 
     </section>
 
-</section>
-
 </main>
 
 
-<div id="agreement-page" style="display:none;">
+<div id="agreement-page" hidden>
 
     <div class="agreement-header">
 
@@ -2702,12 +2833,12 @@
 
                     <button class="doc-btn view" data-type="terms">
                         <span>規約を確認</span>
-                        <span>→</span>
+                        
                     </button>
 
                     <button class="doc-btn pdf" data-type="terms">
                         <span>PDFで保存</span>
-                        <span>↓</span>
+                        
                     </button>
 
                 </div>
@@ -2729,12 +2860,12 @@
 
                     <button class="doc-btn view" data-type="insurance">
                         <span>同意書を確認</span>
-                        <span>→</span>
+                        
                     </button>
 
                     <button class="doc-btn pdf" data-type="insurance">
                         <span>PDFで保存</span>
-                        <span>↓</span>
+                        
                     </button>
 
                 </div>
@@ -2756,12 +2887,12 @@
 
                     <button class="doc-btn view" data-type="sports">
                         <span>同意書を確認</span>
-                        <span>→</span>
+                        
                     </button>
 
                     <button class="doc-btn pdf" data-type="sports">
                         <span>PDFで保存</span>
-                        <span>↓</span>
+                        
                     </button>
 
                 </div>
@@ -2798,7 +2929,7 @@
 
             <button class="pdf-action-btn download" onclick="downloadPDF()">
                 <span>⬇️</span>
-                <span>PDF保存</span>
+                <span>PDF保存（印刷画面）</span>
             </button>
 
             <button class="pdf-action-btn print" onclick="printPDF()">
@@ -2819,7 +2950,7 @@
 
         <button class="pdf-action-btn download" onclick="downloadPDF()">
             <span>⬇️</span>
-            <span>PDF保存</span>
+            <span>PDF保存（印刷画面）</span>
         </button>
 
         <button class="pdf-action-btn print" onclick="printPDF()">
@@ -2969,7 +3100,7 @@
 
             </div>
 
-            <button type="submit">送信</button>
+            <div class="agreement-checkbox"><input type="checkbox" id="modal-agree" required><label for="modal-agree">利用規約・1日保険加入＆同意書・団体スポーツ保険加入同意書を読み、同意します。</label></div><button type="button" onclick="openAgreementModal('terms')">利用規約を確認</button><button type="submit">メール作成</button>
 
         </form>
 
@@ -3279,7 +3410,7 @@
                 `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:csv`;
 
             const res =
-                await fetch(url);
+                await fetch(url, {signal: AbortSignal.timeout ? AbortSignal.timeout(10000) : undefined});
 
             if (!res.ok) {
                 throw new Error(`HTTP ${res.status}`);
@@ -3361,7 +3492,7 @@
                         }
                     );
 
-            if (events.length === 0) {
+            if (!events.some(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.date))) {
                 throw new Error('イベントが0件');
             }
 
@@ -3409,153 +3540,7 @@
     }
 
 
-    function renderEvents(events) {
-
-        const today =
-            new Date();
-
-        today.setHours(0,0,0,0);
-
-        const mainList =
-            document.getElementById('event-list');
-
-        const pastList =
-            document.getElementById('past-events');
-
-        if (!mainList || !pastList) return;
-
-        events.sort(
-            (a,b) =>
-                new Date(a.date) -
-                new Date(b.date)
-        );
-
-        mainList.innerHTML = '';
-        pastList.innerHTML = '';
-
-        events.forEach(
-            (ev,idx) => {
-
-                const eventDate =
-                    new Date(
-                        ev.date +
-                        'T00:00:00+09:00'
-                    );
-
-                const isPast =
-                    eventDate < today;
-
-                const nextEvent =
-                    events[idx+1];
-
-                const nextDisplay =
-                    nextEvent
-                        ? nextEvent.display
-                        : '未定';
-
-                let nextPracticeText = '';
-
-                if (isPast) {
-
-                    nextPracticeText =
-                        nextEvent
-                            ? `${ev.display}に終了しました。次回は${nextDisplay}です。`
-                            : `${ev.display}に終了しました。`;
-
-                } else {
-
-                    nextPracticeText =
-                        nextEvent
-                            ? `${ev.display}に開催予定。次回は${nextDisplay}です。`
-                            : `${ev.display}に開催予定。`;
-
-                }
-
-                const notesHtml =
-                    ev.notes &&
-                    ev.notes.trim() !== ''
-                        ? `<div class="event-notes">${ev.notes}</div>`
-                        : '';
-
-                const item =
-                    document.createElement('div');
-
-                item.className =
-                    `event-item ${isPast ? 'past' : ''}`;
-
-                const hasValidImage =
-                    ev.img &&
-                    ev.img.trim() !== '' &&
-                    (
-                        ev.img.trim().startsWith('http://') ||
-                        ev.img.trim().startsWith('https://')
-                    );
-
-                const safeDisplay =
-                    escapeForJs(ev.display);
-
-                let mediaHtml = '';
-
-                if (hasValidImage) {
-
-                    mediaHtml =
-                        `<img src="${ev.img}"
-                              alt="${ev.display}練習会"
-                              loading="lazy"
-                              ${isPast ? '' : `onclick="openStatus('${safeDisplay}')" style="cursor:pointer;"`}
-                              onerror="handleImgError(this,'${safeDisplay}',${isPast})">`;
-
-                } else {
-
-                    mediaHtml =
-                        isPast
-                            ? `<button class="event-button" disabled>（終了）</button>`
-                            : `<button class="event-button" onclick="openStatus('${safeDisplay}')">📝 参加申込</button>`;
-
-                }
-
-                item.innerHTML = `
-
-                    <h3>
-                        ${ev.display} バレーボール練習会
-                        ${isPast ? ' <small style="color:#999;">（終了）</small>' : ''}
-                    </h3>
-
-                    <p>
-                        <strong>開催時間→</strong>
-                        ${ev.time}
-                    </p>
-
-                    <p>
-                        <strong>場所→</strong>
-                        ${ev.venue}
-                    </p>
-
-                    <p>
-                        ${nextPracticeText}
-                    </p>
-
-                    ${notesHtml}
-
-                    ${mediaHtml}
-
-                `;
-
-                if (isPast) {
-
-                    pastList.appendChild(item);
-
-                } else {
-
-                    mainList.appendChild(item);
-
-                }
-
-            }
-        );
-
-    }
-
+    function renderEvents(events){const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo'}).format(new Date());const main=document.getElementById('event-list'),past=document.getElementById('past-events');main.replaceChildren();past.replaceChildren();events=[...events,...fallbackEvents.filter(f=>f.date<today&&!events.some(e=>e.date===f.date))];events.filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.date)).sort((a,b)=>a.date.localeCompare(b.date)).forEach(ev=>{const ended=ev.date<today;const card=document.createElement('article');card.className='event-item'+(ended?' past':'');const add=(tag,text)=>{const el=document.createElement(tag);el.textContent=text;card.append(el);return el};add('h3',(ev.display||ev.date)+' バレーボール練習会'+(ended?'（終了）':''));add('p','開催時間 → '+(ev.time||'未定'));add('p','場所 → '+(ev.venue||'未定'));if(ev.notes)add('p',ev.notes).className='event-notes';let url=(ev.img||'').replace('https://github.com/fri3789/marmaid/blob/main/','https://raw.githubusercontent.com/fri3789/marmaid/main/');if(/^https:\/\/(raw\.githubusercontent\.com\/fri3789\/marmaid\/|fri3789\.github\.io\/marmaid\/)/.test(url)){const img=new Image();img.src=url;img.alt=(ev.display||ev.date)+' 練習会';img.loading='lazy';img.onerror=()=>{img.onerror=()=>img.remove();img.src=url.replace('raw.githubusercontent.com/fri3789/marmaid/main/','fri3789.github.io/marmaid/')};if(!ended){img.onclick=()=>openStatus(ev.date);}card.append(img);}const btn=add('button',ended?'開催終了':'参加状況を登録');btn.type='button';btn.className='event-button';btn.disabled=ended;if(!ended)btn.onclick=()=>openStatus(ev.date);(ended?past:main).append(card);});if(!main.children.length)main.textContent='現在公開されている今後の開催日程はありません。最新情報はお問い合わせください。';}
 
     window.handleImgError =
         function(
@@ -3645,86 +3630,7 @@
     ];
 
 
-    function renderGallery() {
-
-        const gallery =
-            document.getElementById('gallery-grid');
-
-        if (!gallery) return;
-
-        gallery.innerHTML = '';
-
-        galleryImages.forEach(
-            (img,index) => {
-
-                const item =
-                    document.createElement('div');
-
-                item.className =
-                    'gallery-item';
-
-                item.setAttribute(
-                    'data-index',
-                    index
-                );
-
-                item.innerHTML = `
-
-                    <img
-                        src="${img.src}"
-                        alt="${img.caption}"
-                        loading="lazy"
-                        onerror="this.src='https://via.placeholder.com/300?text=画像エラー'">
-
-                    <div class="gallery-caption">
-                        ${img.caption}
-                    </div>
-
-                `;
-
-                item.addEventListener(
-                    'click',
-                    () => openLightbox(index)
-                );
-
-                gallery.appendChild(item);
-
-            }
-        );
-
-        const observer =
-            new IntersectionObserver(
-                entries => {
-
-                    entries.forEach(
-                        entry => {
-
-                            if (entry.isIntersecting) {
-
-                                entry.target
-                                    .classList
-                                    .add('visible');
-
-                            }
-
-                        }
-                    );
-
-                },
-                {
-                    threshold:0.1
-                }
-            );
-
-        document
-            .querySelectorAll('.gallery-item')
-            .forEach(
-                item =>
-                    observer.observe(item)
-            );
-
-    }
-
+    function renderGallery(){const gallery=document.getElementById('gallery-grid'); if(!gallery)return;gallery.replaceChildren();galleryImages.forEach((data,index)=>{const item=document.createElement('button');item.type='button';item.className='gallery-item visible';item.setAttribute('aria-label',data.caption+'を拡大');const img=new Image();img.alt=data.caption;img.loading='eager';img.decoding='async';img.src=encodeURI(data.src);img.onerror=()=>{if(!img.dataset.retry){img.dataset.retry=1;img.src=img.src.replace("raw.githubusercontent.com/fri3789/marmaid/main/","fri3789.github.io/marmaid/");return}img.onerror=null;const fallback=document.createElement('span');fallback.className='image-failure';fallback.textContent='画像を読み込めません';item.append(fallback);};const caption=document.createElement('span');caption.className='gallery-caption';caption.textContent=data.caption;item.append(img,caption);item.onclick=()=>openLightbox(index);gallery.append(item);});}
 
     let currentIndex = 0;
 
@@ -3841,106 +3747,9 @@
     }
 
 
-    window.showHome =
-        function() {
-
-            var agreementPage =
-                document.getElementById('agreement-page');
-
-            var mainContent =
-                document.getElementById('main-content');
-
-            var pdfContainer =
-                document.getElementById('pdf-container');
-
-            var mobilePdfActions =
-                document.getElementById('mobile-pdf-actions');
-
-            if (agreementPage) {
-                agreementPage.style.display =
-                    'none';
-            }
-
-            if (mainContent) {
-                mainContent.style.display =
-                    'block';
-            }
-
-            if (pdfContainer) {
-                pdfContainer
-                    .classList
-                    .remove('active');
-            }
-
-            if (mobilePdfActions) {
-                mobilePdfActions
-                    .classList
-                    .remove('active');
-            }
-
-            window.scrollTo({
-                top:0,
-                behavior:'smooth'
-            });
-
-        };
-
-
-    window.showSection =
-        function(sectionId) {
-
-            showHome();
-
-            setTimeout(
-                function() {
-
-                    var section =
-                        document
-                            .getElementById(sectionId);
-
-                    if (section) {
-
-                        section.scrollIntoView({
-                            behavior:'smooth',
-                            block:'start'
-                        });
-
-                    }
-
-                },
-                100
-            );
-
-        };
-
-
-    window.showAgreementPage =
-        function() {
-
-            var mainContent =
-                document.getElementById('main-content');
-
-            var agreementPage =
-                document.getElementById('agreement-page');
-
-            if (mainContent) {
-                mainContent.style.display =
-                    'none';
-            }
-
-            if (agreementPage) {
-                agreementPage.style.display =
-                    'block';
-            }
-
-            window.scrollTo({
-                top:0,
-                behavior:'smooth'
-            });
-
-        };
-
-
+    window.showHome=()=>location.hash='home';
+    window.showSection=id=>location.hash=id;
+    window.showAgreementPage=()=>location.hash='documents';
     function toggleNav() {
 
         document
@@ -4258,20 +4067,11 @@
             window.location.href =
                 `mailto:mermaidnomail1125@gmail.com?bcc=zznjip@gmail.com&subject=${encodeURIComponent('チームマーメイド問い合わせ')}&body=${encodeURIComponent(body)}`;
 
-            document
-                .getElementById('contact-name')
-                .value =
-                '';
+            /* 入力内容を送信確認まで保持 */
 
-            document
-                .getElementById('contact-email')
-                .value =
-                '';
+            
 
-            document
-                .getElementById('contact-message')
-                .value =
-                '';
+            
 
             alert(
                 'お問い合わせメールを作成しました。送信してください。'
@@ -4484,14 +4284,7 @@
         };
 
 
-    window.showPDF =
-        function() {
-
-            alert(
-                'PDF機能は開発中です。'
-            );
-
-        };
+    window.showPDF=function(type){const modal=document.getElementById(type+'-modal-agreement');if(!modal)return;document.getElementById('pdf-title').textContent=modal.querySelector('h3').textContent;document.getElementById('pdf-content').innerHTML=modal.querySelector('.agreement-modal-body').innerHTML;document.getElementById('pdf-container').classList.add('active');};
 
 
     window.closePDF =
@@ -4520,14 +4313,7 @@
         };
 
 
-    window.downloadPDF =
-        function() {
-
-            alert(
-                'ダウンロード機能は開発中です。'
-            );
-
-        };
+    window.downloadPDF=function(){window.print();};
 
 
     document.addEventListener(
@@ -4682,6 +4468,7 @@
     );
 
 
+    renderEvents(fallbackEvents);
     loadEvents();
 
     renderGallery();
@@ -4696,88 +4483,140 @@
     if (termsModal) {
 
         termsModal.innerHTML =
-            document
-                .getElementById('terms')
-                .innerHTML;
+            document.getElementById('terms').innerHTML;
 
     }
 
 </script>
 
 
-<script id="christmas-snow-script">
-(function () {
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    // 画面全体の雪に加え、文字の上を通過する雪を各テキスト要素に重ねる
-    const layer = document.createElement('div');
-    layer.className = 'snowfall-layer';
-    layer.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(layer);
 
-    const symbols = ['❄', '❅', '✻'];
-    const count = window.innerWidth < 600 ? 14 : 24;
-    for (let i = 0; i < count; i++) {
-        const flake = document.createElement('span');
-        flake.className = 'snowflake';
-        flake.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-        flake.style.left = (Math.random() * 100) + '%';
-        flake.style.fontSize = (10 + Math.random() * 12) + 'px';
-        flake.style.opacity = (0.45 + Math.random() * 0.25).toFixed(2);
-        flake.style.animationDuration = (13 + Math.random() * 12) + 's';
-        flake.style.animationDelay = (-Math.random() * 18) + 's';
-        flake.style.setProperty('--drift', (Math.random() * 90 - 45) + 'px');
-        layer.appendChild(flake);
-    }
-
-    function addSnowDirectlyOverText() {
-        const targets = document.querySelectorAll('h1, h2, h3, nav a, button, .section-title');
-        targets.forEach((target) => {
-            if (target.dataset.textSnow === '1') return;
-            if (!(target.textContent || '').trim()) return;
-            const rect = target.getBoundingClientRect();
-            if (rect.width < 24 || rect.height < 12) return;
-
-            target.dataset.textSnow = '1';
-            target.classList.add('text-snow-host');
-
-            const overlay = document.createElement('span');
-            overlay.className = 'text-snow-overlay';
-            overlay.setAttribute('aria-hidden', 'true');
-
-            // 文字の幅全体に雪の粒を散らし、文字面の上を通過させる
-            const pieces = Math.max(1, Math.min(4, Math.ceil(rect.width / 150)));
-            for (let j = 0; j < pieces; j++) {
-                const particle = document.createElement('span');
-                particle.className = 'text-snow-particle';
-                particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-                particle.style.left = (3 + Math.random() * 94) + '%';
-                particle.style.animationDelay = (-Math.random() * 4) + 's';
-                particle.style.animationDuration = (4 + Math.random() * 3) + 's';
-                particle.style.fontSize = (8 + Math.random() * 5) + 'px';
-                overlay.appendChild(particle);
-            }
-
-            // 文字の上端には、積もった雪の白い小さな雪庇を作る
-            const capCount = Math.max(1, Math.min(3, Math.ceil(rect.width / 180)));
-            for (let j = 0; j < capCount; j++) {
-                const cap = document.createElement('i');
-                cap.className = 'text-snow-cap';
-                cap.style.left = (2 + (j / capCount) * 94 + Math.random() * 3) + '%';
-                cap.style.width = (7 + Math.random() * 11) + 'px';
-                cap.style.animationDelay = (-Math.random() * 2) + 's';
-                overlay.appendChild(cap);
-            }
-            target.appendChild(overlay);
-        });
-    }
-
-    addSnowDirectlyOverText();
-    // 後から描画される見出しにも演出を付ける
-    const observer = new MutationObserver(() => addSnowDirectlyOverText());
-    observer.observe(document.body, { childList: true, subtree: true });
+<script>
+(()=>{const nav=document.getElementById('nav-menu'),toggle=document.querySelector('.nav-toggle');toggle.setAttribute('aria-controls','nav-menu');toggle.setAttribute('aria-expanded','false');toggle.addEventListener('click',()=>toggle.setAttribute('aria-expanded',String(nav.classList.contains('active'))));nav.addEventListener('click',()=>{nav.classList.remove('active');toggle.setAttribute('aria-expanded','false')});document.querySelectorAll('.form-group').forEach(g=>{const label=g.querySelector('label'),field=g.querySelector('input,select,textarea');if(label&&field)label.htmlFor=field.id});document.querySelectorAll('span.modal-close,span.lightbox-close,span.lightbox-prev,span.lightbox-next').forEach(el=>{el.setAttribute('role','button');el.tabIndex=0;el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}})});if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('reveal-in');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('main section,.doc-card,.participation-form').forEach(el=>observer.observe(el))}const box=document.getElementById('lightbox');let x=0;box.addEventListener('touchstart',e=>x=e.changedTouches[0].clientX,{passive:true});box.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>45)(dx>0?prevImage:nextImage)(e)},{passive:true});document.addEventListener('keydown',e=>{if(box.classList.contains('active')){if(e.key==='ArrowLeft')prevImage(e);if(e.key==='ArrowRight')nextImage(e)}});const update=()=>{const active=[...document.querySelectorAll('.modal,.agreement-modal,.lightbox,.pdf-container')].some(el=>getComputedStyle(el).display!=='none');document.body.style.overflow=active?'hidden':''};const mo=new MutationObserver(update);document.querySelectorAll('.modal,.agreement-modal,.lightbox,.pdf-container').forEach(el=>mo.observe(el,{attributes:true,attributeFilter:['class','style']}));update();})();
+</script><script>
+(()=>{
+const $=s=>document.querySelector(s), canvas=$('#winter'),ctx=canvas.getContext('2d'),hero=$('header'),title=$('#word'),jp=$('#jp'),copy=$('.header-content'),pause=$('#pause'),again=$('#again');
+if(!ctx)return;
+const letters=[...jp.textContent].map(s=>{let a=document.createElement('span');a.textContent=s;return a});jp.replaceChildren(...letters);
+const {sin,cos,random:r,PI}=Math,clamp=x=>Math.min(1,Math.max(0,x)),reduced=matchMedia('(prefers-reduced-motion:reduce)');
+let w,h,cx,top,size,small,dpr,tree,dots,snow,clock=0,age=0,prev=0,raf=0,stop=reduced.matches,px=-999,py=-999,tilt=0;
+const inks=['#fffbe6','#ffd279','#ffb550','#95fbce','#36cfa8','#ff4059'];
+const lights=inks.map(color=>{let a=document.createElement('canvas');a.width=a.height=64;let b=a.getContext('2d'),g=b.createRadialGradient(32,32,0,32,32,32);for(let [x,v] of [[0,'ff'],[.09,'ed'],[.19,'70'],[.45,'24'],[1,'00']])g.addColorStop(x,color+v);b.fillStyle=g;b.fillRect(0,0,64,64);return a});
+function glow(x,y,k,i){ctx.drawImage(lights[i],x-k,y-k,k*2,k*2)}
+function star(x,y,k){glow(x,y,k*2.4,1);ctx.beginPath();for(let i=0;i<16;i++){let f=i*PI/8,d=i%2?k*.13:i%4?k*.46:k;ctx.lineTo(x+cos(f)*d,y+sin(f)*d)}ctx.fillStyle='#fff9df';ctx.fill()}
+function setup(){
+copy.style.transform='';const box=hero.getBoundingClientRect();w=hero.clientWidth;h=hero.clientHeight;small=w<=768;dpr=Math.min(devicePixelRatio,1.75);canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+cx=w*(small?.5:.742);size=small?Math.min(copy.offsetTop-68,w*.98):Math.min(w*.525,h*.77);top=small?(copy.offsetTop-size)/2+8:(h-size)/2;
+snow=Array.from({length:small?130:320},()=>[r()*w,r()*h,.25+r(),r()*7]);
+tree=Array.from({length:small?1950:4500},(_,i)=>{
+let u=Math.sqrt(r()),a=r()*PI*2,f=u*(.38+.62*Math.sqrt(r()))*(.92+.08*sin(u*34)),ink=r()<.22?1:r()<.44?3:4;
+if(i%4===0){a=u*31+.07*r();f=u*1.06+r()*.025;ink=i%8?0:1}
+if(i%53===0){f=u*1.015;ink=5}
+return [u,a,f,ink,r(),i%4===0]});
+const b=title.getBoundingClientRect(),mask=document.createElement('canvas');mask.width=Math.ceil(b.width+20);mask.height=Math.ceil(b.height);const m=mask.getContext('2d'),cs=getComputedStyle(title);
+m.font='italic '+cs.fontSize+' '+cs.fontFamily;m.letterSpacing=cs.letterSpacing;m.textBaseline='middle';m.fillText(title.textContent,8,mask.height*.53);
+const data=m.getImageData(0,0,mask.width,mask.height).data;dots=[];
+for(let y=0;y<mask.height;y+=small?2:3)for(let x=0;x<mask.width;x+=small?2:3)if(data[4*(y*mask.width+x)+3]>85)dots.push([x+b.left-box.left-8,y+b.top-box.top,r(),r()*6.28]);
+draw()
+}
+function draw(){
+let t=clock,scroll=stop?0:clamp(-hero.getBoundingClientRect().top/h),p=stop?5:age,fade=clamp((p-1.44)*2.5)*(1-clamp((scroll-.12)*4));
+ctx.clearRect(0,0,w,h);
+for(const [x,y,z,q] of snow){let yy=(y+t*z*24)%h,xx=x+sin(q+t*.55)*15;ctx.globalAlpha=.55+.35*sin(q+t*1.4);if(z>1.2)star(xx,yy,4);else{ctx.fillStyle='#edfffd';ctx.beginPath();ctx.arc(xx,yy,z*1.35,0,7);ctx.fill()}}
+ctx.globalAlpha=1;ctx.save();ctx.translate(cx+tilt*size*.04,top+size*.5+scroll*size*.24);ctx.scale(1+scroll*.53,1+scroll*.53);ctx.translate(0,-size*.5);
+ctx.globalCompositeOperation='lighter';
+for(let i=0;i<3;i++){
+ctx.strokeStyle=['#86ead956','#ffda9266','#d4e2ce40'][i];ctx.beginPath();ctx.ellipse(0,size*.96,size*(.39+i*.046),size*(.044+i*.012),0,0,PI*2);ctx.stroke()}
+for(const [u,a,f,ink,v,ribbon] of tree){
+let angle=a+t*.32,depth=cos(angle),x=sin(angle)*size*f*.365,y=size*(u*.94+depth*u*.067),k=(.5+v)*(size/520)**.55;
+ctx.globalAlpha=(.55+.36*depth)*(.74+.26*sin(v*45+t*2.4));
+if(ink===5||ribbon||v>.93)glow(x,y,k*(ink===5?19:ribbon?7:11),ink);
+else{ctx.fillStyle=inks[ink];ctx.fillRect(x,y,k*1.45,k*1.45)}
+if(v>.993&&depth>0)star(x,y,k*4)}
+ctx.globalAlpha=1;star(0,0,size*(.061+.005*cos(t*2)));
+ctx.restore();
+copy.style.transform='translateY('+scroll*h*.18+'px)';
+title.style.opacity=fade;
+letters.forEach((el,i)=>{let a=1-clamp((p-.45-i*.068)/.88);el.style.opacity=1-a;el.style.transform='translateY('+(55*a*a+(stop?0:sin(t*2-i*.62)*2))+'px) rotate('+a*9+'deg)'});
+if(fade<1){
+for(const [x,y,v,q] of dots){
+let d=(1-clamp((p-v*.44)/1.04))**2+scroll*scroll*2,xx=x+cos(q)*w*.46*d,yy=y+sin(q)*h*.54*d+scroll*h*.18;
+ctx.globalAlpha=(1-fade)*(.65+v*.35);glow(xx,yy,5+v*5,v>.65?0:1)}
+ctx.globalAlpha=1}
+if(!stop&&py>0)for(let i=0;i<26;i++){let a=(t+i/26)%1;ctx.globalAlpha=1-a;glow(px+sin(i*9)*a*76,py-a*90,8,1)}ctx.globalAlpha=1;
+}
+function frame(now){raf=0;if(document.hidden||!hero.clientWidth||hero.getBoundingClientRect().bottom<=0)return;
+if(now-prev>=1000/(small?30:55)-1){let dt=Math.min(.07,(now-prev)/1000);prev=now;if(!stop){clock+=dt;age+=dt}draw()}
+if(!stop)wake()}
+function wake(){if(!raf&&!stop)raf=requestAnimationFrame(frame)}
+function state(){pause.textContent=stop?'▶':'Ⅱ';pause.setAttribute('aria-label',stop?'演出を再生':'演出を停止');if(stop)age=5;draw();wake()}
+pause.onclick=()=>{stop=!stop;state()};again.onclick=()=>{age=0;stop=false;state()};
+hero.onpointermove=e=>{px=e.clientX;py=e.clientY-hero.getBoundingClientRect().top;tilt=px/w-.5};
+hero.onpointerleave=()=>{py=-999;tilt=0};
+addEventListener('scroll',wake,{passive:true});document.addEventListener('visibilitychange',wake);reduced.onchange=()=>{stop=reduced.matches;state()};
+new ResizeObserver(()=>{if(hero.clientWidth){setup();wake()}}).observe(hero);
+setup();state();
 })();
 </script>
-
+<script>
+const big=document.querySelector('#lightbox-img');
+big.onerror=()=>{if(big.src.includes('raw.githubusercontent.com'))big.src=big.src.replace('raw.githubusercontent.com/fri3789/marmaid/main/','fri3789.github.io/marmaid/')};
+document.querySelector('.hero-actions').onclick=e=>{if(e.target.closest('a'))document.querySelector('#nav-menu').classList.remove('active')};
+</script><script>
+(()=>{
+const $=q=>document.querySelector(q),all=q=>Array.from(document.querySelectorAll(q));
+const rules=$('#terms'),docs=$('#agreement-page'),menu=$('#nav-menu'),toggle=$('.nav-toggle');
+for(const box of [rules,docs]){
+box.insertAdjacentHTML('afterbegin','<div class="switches"><a href="#terms">利用規約</a><a href="#documents">同意書・PDF</a></div>')
+}
+const hs=all('#terms>h3'),expand=document.createElement('button');
+expand.textContent='全条文を開く';expand.className='tiny';hs[0].before(expand);
+for(const h of hs){
+const d=document.createElement('details'),sum=document.createElement('summary');
+sum.textContent=h.textContent;d.append(sum);h.before(d);
+while(h.nextSibling&&h.nextSibling.nodeName!=='H3')d.append(h.nextSibling);
+h.remove()
+}
+const notices=$('#terms>.notice-box'),fold=document.createElement('details');
+fold.innerHTML='<summary>参加前の確認事項</summary>';notices.before(fold);fold.append(notices);
+const parts=all('#terms>details');
+function label(){expand.textContent=parts.every(d=>d.open)?'すべて閉じる':'全条文を開く'}
+parts.forEach(d=>d.ontoggle=label);
+expand.onclick=()=>{const open=!parts.every(d=>d.open);parts.forEach(d=>d.open=open);label()};
+function switcher(selector,fn){
+const buttons=all(selector+' button');
+const change=i=>{buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));fn(i)};
+buttons.forEach((b,i)=>b.onclick=()=>change(i));change(0)
+}
+switcher('#photos',i=>all('.gallery-item').forEach((el,j)=>el.hidden=!!i&&(i===1?j>=4:j<4)));
+let page=0;const past=$('#past-events'),pager=$('#pages');
+function paginate(){
+const items=Array.from(past.children).reverse(),total=Math.max(1,Math.ceil(items.length/3));page=Math.max(0,Math.min(page,total-1));
+items.forEach((el,i)=>{el.hidden=Math.floor(i/3)!==page;el.style.order=i});
+pager.querySelector('span').textContent=(page+1)+' / '+total;pager.firstElementChild.disabled=!page;pager.lastElementChild.disabled=page===total-1;
+pager.hidden=items.length<=3
+}
+pager.firstElementChild.onclick=()=>{page--;paginate()};pager.lastElementChild.onclick=()=>{page++;paginate()};
+new MutationObserver(paginate).observe(past,{childList:true});paginate();
+switcher('#dates',i=>{$('#event-list').hidden=!!i;$('#archive-container').classList.toggle('show',!!i)});
+function closeMenu(){menu.classList.remove('active');toggle.setAttribute('aria-expanded','false')}
+document.addEventListener('click',e=>{if(!toggle.contains(e.target))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+const panels={home:$('#home'),team:$('#team'),join:$('#join'),gallery:$('#gallery'),events:$('#events'),contact:$('#contact'),terms:rules,documents:docs};
+function route(){
+const key=Object.hasOwn(panels,location.hash.slice(1))?location.hash.slice(1):'home';
+for(const [id,node] of Object.entries(panels))node.hidden=id!==key;
+$('#main-content').hidden=['home','documents'].includes(key);
+for(const a of all('#nav-menu a,.switches a')){
+const active=a.hash==='#'+key||(key==='documents'&&a.closest('nav')&&a.hash==='#terms');
+if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
+}
+closeMenu();window.scrollTo(0,0);
+if(key==='home')window.dispatchEvent(new Event('scroll'));
+}
+window.addEventListener('hashchange',route);route()
+})();
+</script>
 </body>
 </
